@@ -1,0 +1,29 @@
+# vsim -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/lab4/DSD_Lab4_Completed/sim/out/native/EXTRA_BOARDS_Top_Levels.wlf work.tb_extra_boards 
+# Start time: 11:41:35 on Dec 30,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_extra_boards(fast)
+# Loading work.lab4_e1_top(fast)
+# Loading work.key_pulse(fast)
+# Loading work.flopenr(fast)
+# Loading work.hex7seg(fast)
+# Loading work.lab4_e2_top(fast)
+# Loading work.adder(fast)
+# Loading work.lab4_e4_top(fast)
+# Loading work.imem(fast)
+# Loading work.lab4_e6_top(fast)
+# Loading work.signext(fast)
+# Loading work.sl2(fast)
+# Loading work.mux2(fast)
+# Loading work.lab4_e8_top(fast)
+# Loading work.alu(fast)
+# Loading work.lab4_e10_top(fast)
+# Loading work.rtype_dp(fast)
+# Loading work.regfile(fast)
+# Loading work.dmem(fast)
+# extra_boards: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab4/DSD_Lab4_Completed/tb/tb_extra_boards.v(248)
+#    Time: 711 ns  Iteration: 0  Instance: /tb_extra_boards
+# Break in Module tb_extra_boards at C:/Users/ADMIN/Documents/DSD_lab/lab4/DSD_Lab4_Completed/tb/tb_extra_boards.v line 248
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab4/DSD_Lab4_Completed/tb/tb_extra_boards.v line 248

@@ -1,0 +1,31 @@
+# vsim -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/lab4/DSD_Lab4_Completed/sim/out/native/EXP05_Instruction_Fetch.wlf work.tb_fetch 
+# Start time: 11:41:18 on Dec 30,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_fetch(fast)
+# Loading work.fetch(fast)
+# Loading work.pc_inc(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.imem(fast)
+#   0  reset=1 en=1  pc=xxxxxxxx  instr=xxxxxxxx
+#   1  reset=1 en=1  pc=00000000  instr=20080020
+#   2  reset=1 en=1  pc=00000000  instr=20080020
+#   3  reset=0 en=1  pc=00000004  instr=20090037
+#   4  reset=0 en=1  pc=00000008  instr=01098024
+#   5  reset=0 en=1  pc=0000000c  instr=01098025
+#   6  reset=0 en=1  pc=00000010  instr=ac100004
+#   7  reset=0 en=0  pc=00000014  instr=ac080008
+#   8  reset=0 en=0  pc=00000014  instr=ac080008
+#   9  reset=0 en=1  pc=00000014  instr=ac080008
+#  10  reset=0 en=1  pc=00000018  instr=01098820
+#  11  reset=0 en=1  pc=0000001c  instr=01099022
+#  12  reset=0 en=1  pc=00000020  instr=12320009
+#  13  reset=0 en=1  pc=00000024  instr=8c110004
+#  14  reset=0 en=1  pc=00000028  instr=32320048
+# fetch: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab4/DSD_Lab4_Completed/tb/tb_fetch.v(25)
+#    Time: 140 ns  Iteration: 1  Instance: /tb_fetch
+# Break in Module tb_fetch at C:/Users/ADMIN/Documents/DSD_lab/lab4/DSD_Lab4_Completed/tb/tb_fetch.v line 25
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab4/DSD_Lab4_Completed/tb/tb_fetch.v line 25

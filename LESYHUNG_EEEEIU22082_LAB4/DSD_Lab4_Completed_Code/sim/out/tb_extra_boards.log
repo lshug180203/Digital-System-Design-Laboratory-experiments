@@ -1,0 +1,2 @@
+extra_boards: 0 errors -> PASS
+tb/tb_extra_boards.v:248: $finish called at 711000 (1ps)

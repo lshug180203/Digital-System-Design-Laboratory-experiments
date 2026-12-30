@@ -1,0 +1,21 @@
+BEGIN 1:lab4_e1_top:fast:work
+    q :  1:tb_boards:fast:work
+END 
+BEGIN 1:lab4_e10_top:fast:work
+    aluout :  1:tb_boards:fast:work
+    rdval :  1:tb_boards:fast:work
+END 
+BEGIN 1:lab4_e7_top:fast:work
+    rd2 :  1:tb_boards:fast:work
+    rd1 :  1:tb_boards:fast:work
+END 
+BEGIN 1:lab4_e5_top:fast:work
+    instr :  1:tb_boards:fast:work
+    pc :  1:tb_boards:fast:work
+END 
+BEGIN 1:lab4_e3_top:fast:work
+    pc :  1:tb_boards:fast:work
+END 
+BEGIN 1:lab4_e9_top:fast:work
+    rd :  1:tb_boards:fast:work
+END 

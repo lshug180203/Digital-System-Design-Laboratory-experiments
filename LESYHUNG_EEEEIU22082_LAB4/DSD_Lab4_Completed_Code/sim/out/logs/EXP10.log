@@ -1,0 +1,23 @@
+# vsim -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/lab4/DSD_Lab4_Completed/sim/out/native/EXP10_Register_File_ALU.wlf work.tb_rtype_dp 
+# Start time: 11:41:31 on Dec 30,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_rtype_dp(fast)
+# Loading work.rtype_dp(fast)
+# Loading work.regfile(fast)
+# Loading work.alu(fast)
+# Loading work.mux2(fast)
+# ok    op=000  R[16] = R[8] op R[9] = 00000020
+# ok    op=001  R[16] = R[8] op R[9] = 00000037
+# ok    op=010  R[17] = R[8] op R[9] = 00000057
+# ok    op=110  R[18] = R[8] op R[9] = ffffffe9
+# ok    op=111  R[20] = R[18] op R[17] = 00000001
+# ok    op=111  R[20] = R[17] op R[18] = 00000000
+# ok    op=110  R[21] = R[16] op R[16] = 00000000
+# ok    op=010  R[0] = R[8] op R[9] = 00000000
+# rtype_dp: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab4/DSD_Lab4_Completed/tb/tb_rtype_dp.v(40)
+#    Time: 201 ns  Iteration: 0  Instance: /tb_rtype_dp
+# Break in Module tb_rtype_dp at C:/Users/ADMIN/Documents/DSD_lab/lab4/DSD_Lab4_Completed/tb/tb_rtype_dp.v line 40
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab4/DSD_Lab4_Completed/tb/tb_rtype_dp.v line 40

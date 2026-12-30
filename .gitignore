@@ -1,0 +1,11 @@
+# Office / OS temporary lock & metadata files
+~$*
+Thumbs.db
+.DS_Store
+
+# Stray root QuestaSim scratch probe transcript
+/transcript
+
+# Simulator temporary lock files
+*__lock
+wlft*

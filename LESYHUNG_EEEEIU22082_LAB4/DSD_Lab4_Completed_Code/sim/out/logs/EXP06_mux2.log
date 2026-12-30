@@ -1,0 +1,12 @@
+# vsim -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/lab4/DSD_Lab4_Completed/sim/out/native/EXP06_MUX2.wlf work.tb_mux2 
+# Start time: 11:41:20 on Dec 30,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_mux2(fast)
+# Loading work.mux2(fast)
+# mux2: 512 tests, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab4/DSD_Lab4_Completed/tb/tb_mux2.v(21)
+#    Time: 512 ns  Iteration: 0  Instance: /tb_mux2
+# Break in Module tb_mux2 at C:/Users/ADMIN/Documents/DSD_lab/lab4/DSD_Lab4_Completed/tb/tb_mux2.v line 21
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab4/DSD_Lab4_Completed/tb/tb_mux2.v line 21
