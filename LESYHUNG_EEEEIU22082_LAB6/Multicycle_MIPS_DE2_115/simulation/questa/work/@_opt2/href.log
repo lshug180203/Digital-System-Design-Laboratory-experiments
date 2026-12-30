@@ -1,0 +1,10 @@
+BEGIN 1:cpu_board:fast:work
+    instr :  1:tb_top_de2_115:fast:work
+    adr :  1:tb_top_de2_115:fast:work
+    pc :  1:tb_top_de2_115:fast:work
+    aluout :  1:tb_top_de2_115:fast:work
+    writedata :  1:tb_top_de2_115:fast:work
+END 
+BEGIN 1:top_de2_115:fast:work
+    value :  1:tb_top_de2_115:fast:work
+END 

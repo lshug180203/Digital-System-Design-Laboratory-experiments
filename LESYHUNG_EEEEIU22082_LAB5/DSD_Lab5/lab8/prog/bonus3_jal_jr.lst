@@ -1,0 +1,34 @@
+addr      machine    assembly
+00000000  201d00f0   main:   addi $sp, $zero, 240          # initialize stack pointer near top of 64-word dmem (byte 240)
+00000004  20100063   addi $s0, $zero, 99           # caller value in callee-saved $s0 (must survive sum_sq!)
+00000008  20040004   addi $a0, $zero, 4            # argument n = 4
+0000000c  0c00000a   jal  sum_sq                   # call sum_sq(4); $ra = 0x10
+00000010  ac020050   sw   $v0, 80($zero)           # mem[80] = 30 (0x0000001e)
+00000014  ac100058   sw   $s0, 88($zero)           # mem[88] = 99 (0x00000063) -> proves $s0 preserved
+00000018  00504020   add  $t0, $v0, $s0            # 30 + 99 = 129
+0000001c  2109ff86   addi $t1, $t0, -122           # 129 - 122 = 7 (depends on BOTH $v0=30 and $s0=99!)
+00000020  ac090054   sw   $t1, 84($zero)           # mem[84] = 7 (PASS condition)
+00000024  08000009   end:    j    end
+00000028  23bdfff8   sum_sq: addi $sp, $sp, -8             # allocate 2 words on stack
+0000002c  afbf0004   sw   $ra, 4($sp)              # save caller return address ($ra)
+00000030  afb00000   sw   $s0, 0($sp)              # save caller's $s0 (= 99)
+00000034  20100000   addi $s0, $zero, 0            # acc = 0 (overwrites $s0 inside sum_sq)
+00000038  208c0000   addi $t4, $a0, 0              # k = n
+0000003c  11800005   sq_lp:  beq  $t4, $zero, sq_dn        # if k == 0, finish loop
+00000040  21840000   addi $a0, $t4, 0              # pass argument k in $a0
+00000044  0c00001a   jal  square                   # nested call: $v0 = k^2; overwrites $ra!
+00000048  02028020   add  $s0, $s0, $v0            # acc += k^2
+0000004c  218cffff   addi $t4, $t4, -1             # k--
+00000050  0800000f   j    sq_lp
+00000054  22020000   sq_dn:  addi $v0, $s0, 0              # return value $v0 = acc (= 30)
+00000058  8fb00000   lw   $s0, 0($sp)              # restore caller's $s0 (= 99)
+0000005c  8fbf0004   lw   $ra, 4($sp)              # restore caller's $ra (= 0x10)
+00000060  23bd0008   addi $sp, $sp, 8              # pop stack frame ($sp returns to 240)
+00000064  03e00008   jr   $ra                      # return to main (0x10)
+00000068  20020000   square: addi $v0, $zero, 0            # prod = 0
+0000006c  208d0000   addi $t5, $a0, 0              # cnt = k
+00000070  11a00003   mul_lp: beq  $t5, $zero, mul_dn
+00000074  00441020   add  $v0, $v0, $a0            # prod += k
+00000078  21adffff   addi $t5, $t5, -1             # cnt--
+0000007c  0800001c   j    mul_lp
+00000080  03e00008   mul_dn: jr   $ra                      # return to sum_sq

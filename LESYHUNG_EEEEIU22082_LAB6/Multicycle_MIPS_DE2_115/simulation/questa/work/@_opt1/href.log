@@ -1,0 +1,6 @@
+BEGIN 1:maindec:fast__1:work
+    state :  1:tb_bne_edge_and_fpga:fast:work
+END 
+BEGIN 1:top_de2_115:fast:work
+    value :  1:tb_bne_edge_and_fpga:fast:work
+END 

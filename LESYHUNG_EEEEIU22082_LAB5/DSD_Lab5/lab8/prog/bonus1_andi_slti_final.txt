@@ -1,0 +1,12 @@
+registers after the program (non-zero):
+  $8  ($t0  ) = 0xffffffec = -20
+  $9  ($t1  ) = 0x0000ffec = 65516
+  $10 ($t2  ) = 0x0000800c = 32780
+  $11 ($t3  ) = 0x00000001 = 1
+  $14 ($t6  ) = 0x00000001 = 1
+  $15 ($t7  ) = 0x00000007 = 7
+data memory (written words):
+  mem[ 80] (word 20) = 0x0000ffec = 65516
+  mem[ 84] (word 21) = 0x00000007 = 7
+  mem[ 88] (word 22) = 0x0000800c = 32780
+instructions executed: 16

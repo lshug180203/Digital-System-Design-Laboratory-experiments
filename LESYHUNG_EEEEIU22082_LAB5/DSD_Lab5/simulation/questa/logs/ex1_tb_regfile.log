@@ -1,0 +1,18 @@
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_regfile.log -voptargs=""+acc"" work_base.tb_regfile 
+# Start time: 03:15:27 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_regfile(fast)
+# Loading work.regfile(fast)
+# $0 = 00000000   $31 = 1f1f1f1f
+# regfile: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_regfile.v(33)
+#    Time: 358 ns  Iteration: 0  Instance: /tb_regfile
+# Break in Module tb_regfile at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_regfile.v line 33
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_regfile.v line 33
+# End time: 03:15:29 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex1_tb_regfile (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_regfile.log) <<<
+# 
+# >>> Running ex1_tb_alu (work_base.tb_alu ) <<<

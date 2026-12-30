@@ -1,0 +1,50 @@
+﻿=== COMPLETE CYCLE-BY-CYCLE SIGNAL PROBE: memfile.asm (Base CPU, 16 executed + NOP run-through) ===
+t= 25ns cyc= 0 PC=00 instr=20020005 | LEDR11_9=010 LEDR8_0=000000101 | srca=00000000 srcb=00000005 signimm=00000005 aluout=00000005 z=0 | wreg= 2 res=00000005 | mw=0 wd=00000005 rd=00000000
+t= 35ns cyc= 1 PC=04 instr=2003000c | LEDR11_9=010 LEDR8_0=000000101 | srca=00000000 srcb=0000000c signimm=0000000c aluout=0000000c z=0 | wreg= 3 res=0000000c | mw=0 wd=xxxxxxxx rd=00000000
+t= 45ns cyc= 2 PC=08 instr=2067fff7 | LEDR11_9=010 LEDR8_0=000000101 | srca=0000000c srcb=fffffff7 signimm=fffffff7 aluout=00000003 z=0 | wreg= 7 res=00000003 | mw=0 wd=xxxxxxxx rd=00000000
+t= 55ns cyc= 3 PC=0c instr=00e22025 | LEDR11_9=001 LEDR8_0=000000011 | srca=00000003 srcb=00000005 signimm=00002025 aluout=00000007 z=0 | wreg= 4 res=00000007 | mw=0 wd=00000005 rd=00000000
+t= 65ns cyc= 4 PC=10 instr=00642824 | LEDR11_9=000 LEDR8_0=000000011 | srca=0000000c srcb=00000007 signimm=00002824 aluout=00000004 z=0 | wreg= 5 res=00000004 | mw=0 wd=00000007 rd=00000000
+t= 75ns cyc= 5 PC=14 instr=00a42820 | LEDR11_9=010 LEDR8_0=000000011 | srca=00000004 srcb=00000007 signimm=00002820 aluout=0000000b z=0 | wreg= 5 res=0000000b | mw=0 wd=00000007 rd=00000000
+t= 85ns cyc= 6 PC=18 instr=10a7000a | LEDR11_9=110 LEDR8_0=000100000 | srca=0000000b srcb=00000003 signimm=0000000a aluout=00000008 z=0 | wreg= 7 res=00000008 | mw=0 wd=00000003 rd=00000000
+t= 95ns cyc= 7 PC=1c instr=0064202a | LEDR11_9=111 LEDR8_0=010000011 | srca=0000000c srcb=00000007 signimm=0000202a aluout=00000000 z=1 | wreg= 4 res=00000000 | mw=0 wd=00000007 rd=00000000
+t=105ns cyc= 8 PC=20 instr=10800001 | LEDR11_9=110 LEDR8_0=110100000 | srca=00000000 srcb=00000000 signimm=00000001 aluout=00000000 z=1 | wreg= 0 res=00000000 | mw=0 wd=00000000 rd=00000000
+t=115ns cyc= 9 PC=28 instr=00e2202a | LEDR11_9=111 LEDR8_0=000000011 | srca=00000003 srcb=00000005 signimm=0000202a aluout=00000001 z=0 | wreg= 4 res=00000001 | mw=0 wd=00000005 rd=00000000
+t=125ns cyc=10 PC=2c instr=00853820 | LEDR11_9=010 LEDR8_0=000000011 | srca=00000001 srcb=0000000b signimm=00003820 aluout=0000000c z=0 | wreg= 7 res=0000000c | mw=0 wd=0000000b rd=00000000
+t=135ns cyc=11 PC=30 instr=00e23822 | LEDR11_9=110 LEDR8_0=000000011 | srca=0000000c srcb=00000005 signimm=00003822 aluout=00000007 z=0 | wreg= 7 res=00000007 | mw=0 wd=00000005 rd=00000000
+t=145ns cyc=12 PC=34 instr=ac670044 | LEDR11_9=010 LEDR8_0=000001100 | srca=0000000c srcb=00000044 signimm=00000044 aluout=00000050 z=0 | wreg= 7 res=00000050 | mw=1 wd=00000007 rd=00000000
+t=155ns cyc=13 PC=38 instr=8c020050 | LEDR11_9=010 LEDR8_0=000010101 | srca=00000000 srcb=00000050 signimm=00000050 aluout=00000050 z=0 | wreg= 2 res=00000007 | mw=0 wd=00000005 rd=00000007
+t=165ns cyc=14 PC=3c instr=08000011 | LEDR11_9=010 LEDR8_0=011000000 | srca=00000000 srcb=00000000 signimm=00000011 aluout=00000000 z=1 | wreg= 0 res=00000000 | mw=0 wd=00000000 rd=00000000
+t=175ns cyc=15 PC=44 instr=ac020054 | LEDR11_9=010 LEDR8_0=000001100 | srca=00000000 srcb=00000054 signimm=00000054 aluout=00000054 z=0 | wreg= 2 res=00000054 | mw=1 wd=00000007 rd=00000000
+t=185ns cyc=16 PC=48 instr=00000000 | LEDR11_9=xxx LEDR8_0=010000011 | srca=00000000 srcb=00000000 signimm=00000000 aluout=00000000 z=1 | wreg= 0 res=00000000 | mw=0 wd=00000000 rd=00000000
+t=195ns cyc=17 PC=4c instr=00000000 | LEDR11_9=xxx LEDR8_0=010000011 | srca=00000000 srcb=00000000 signimm=00000000 aluout=00000000 z=1 | wreg= 0 res=00000000 | mw=0 wd=00000000 rd=00000000
+t=205ns cyc=18 PC=50 instr=00000000 | LEDR11_9=xxx LEDR8_0=010000011 | srca=00000000 srcb=00000000 signimm=00000000 aluout=00000000 z=1 | wreg= 0 res=00000000 | mw=0 wd=00000000 rd=00000000
+t=215ns cyc=19 PC=54 instr=00000000 | LEDR11_9=xxx LEDR8_0=010000011 | srca=00000000 srcb=00000000 signimm=00000000 aluout=00000000 z=1 | wreg= 0 res=00000000 | mw=0 wd=00000000 rd=00000000
+t=225ns cyc=20 PC=58 instr=00000000 | LEDR11_9=xxx LEDR8_0=010000011 | srca=00000000 srcb=00000000 signimm=00000000 aluout=00000000 z=1 | wreg= 0 res=00000000 | mw=0 wd=00000000 rd=00000000
+t=235ns cyc=21 PC=5c instr=00000000 | LEDR11_9=xxx LEDR8_0=010000011 | srca=00000000 srcb=00000000 signimm=00000000 aluout=00000000 z=1 | wreg= 0 res=00000000 | mw=0 wd=00000000 rd=00000000
+t=245ns cyc=22 PC=60 instr=00000000 | LEDR11_9=xxx LEDR8_0=010000011 | srca=00000000 srcb=00000000 signimm=00000000 aluout=00000000 z=1 | wreg= 0 res=00000000 | mw=0 wd=00000000 rd=00000000
+c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\sim\out\tb_signal_probe.v:19: $finish called at 245000 (1ps)
+=== COMPLETE CYCLE-BY-CYCLE SIGNAL PROBE: test_ext.asm (Exp6 CPU, 22 executed + j end halt) ===
+t= 25ns cyc= 0 PC=00 instr=34088001 | LEDR11_9=001 LEDR8_0=000000101 | srca=00000000 srcb=00008001 signimm=00008001 aluout=00008001 z=0 | wreg= 8 res=00008001 | mw=0 wd=00008001 rd=00000000
+t= 35ns cyc= 1 PC=04 instr=350900f0 | LEDR11_9=001 LEDR8_0=000000101 | srca=00008001 srcb=000000f0 signimm=000000f0 aluout=000080f1 z=0 | wreg= 9 res=000080f1 | mw=0 wd=xxxxxxxx rd=00000000
+t= 45ns cyc= 2 PC=08 instr=200a0005 | LEDR11_9=010 LEDR8_0=000000101 | srca=00000000 srcb=00000005 signimm=00000005 aluout=00000005 z=0 | wreg=10 res=00000005 | mw=0 wd=xxxxxxxx rd=00000000
+t= 55ns cyc= 3 PC=0c instr=200b0000 | LEDR11_9=010 LEDR8_0=010000101 | srca=00000000 srcb=00000000 signimm=00000000 aluout=00000000 z=1 | wreg=11 res=00000000 | mw=0 wd=xxxxxxxx rd=00000000
+t= 65ns cyc= 4 PC=10 instr=016a5820 | LEDR11_9=010 LEDR8_0=000000011 | srca=00000000 srcb=00000005 signimm=00005820 aluout=00000005 z=0 | wreg=11 res=00000005 | mw=0 wd=00000005 rd=00000000
+t= 75ns cyc= 5 PC=14 instr=214affff | LEDR11_9=010 LEDR8_0=000000101 | srca=00000005 srcb=ffffffff signimm=ffffffff aluout=00000004 z=0 | wreg=10 res=00000004 | mw=0 wd=00000005 rd=00000000
+t= 85ns cyc= 6 PC=18 instr=1540fffd | LEDR11_9=110 LEDR8_0=100000000 | srca=00000004 srcb=00000000 signimm=fffffffd aluout=00000004 z=0 | wreg= 0 res=00000004 | mw=0 wd=00000000 rd=00000000
+t= 95ns cyc= 7 PC=10 instr=016a5820 | LEDR11_9=010 LEDR8_0=000000011 | srca=00000005 srcb=00000004 signimm=00005820 aluout=00000009 z=0 | wreg=11 res=00000009 | mw=0 wd=00000004 rd=00000000
+t=105ns cyc= 8 PC=14 instr=214affff | LEDR11_9=010 LEDR8_0=000000101 | srca=00000004 srcb=ffffffff signimm=ffffffff aluout=00000003 z=0 | wreg=10 res=00000003 | mw=0 wd=00000004 rd=00000000
+t=115ns cyc= 9 PC=18 instr=1540fffd | LEDR11_9=110 LEDR8_0=100000000 | srca=00000003 srcb=00000000 signimm=fffffffd aluout=00000003 z=0 | wreg= 0 res=00000003 | mw=0 wd=00000000 rd=00000000
+t=125ns cyc=10 PC=10 instr=016a5820 | LEDR11_9=010 LEDR8_0=000000011 | srca=00000009 srcb=00000003 signimm=00005820 aluout=0000000c z=0 | wreg=11 res=0000000c | mw=0 wd=00000003 rd=00000000
+t=135ns cyc=11 PC=14 instr=214affff | LEDR11_9=010 LEDR8_0=000000101 | srca=00000003 srcb=ffffffff signimm=ffffffff aluout=00000002 z=0 | wreg=10 res=00000002 | mw=0 wd=00000003 rd=00000000
+t=145ns cyc=12 PC=18 instr=1540fffd | LEDR11_9=110 LEDR8_0=100000000 | srca=00000002 srcb=00000000 signimm=fffffffd aluout=00000002 z=0 | wreg= 0 res=00000002 | mw=0 wd=00000000 rd=00000000
+t=155ns cyc=13 PC=10 instr=016a5820 | LEDR11_9=010 LEDR8_0=000000011 | srca=0000000c srcb=00000002 signimm=00005820 aluout=0000000e z=0 | wreg=11 res=0000000e | mw=0 wd=00000002 rd=00000000
+t=165ns cyc=14 PC=14 instr=214affff | LEDR11_9=010 LEDR8_0=000000101 | srca=00000002 srcb=ffffffff signimm=ffffffff aluout=00000001 z=0 | wreg=10 res=00000001 | mw=0 wd=00000002 rd=00000000
+t=175ns cyc=15 PC=18 instr=1540fffd | LEDR11_9=110 LEDR8_0=100000000 | srca=00000001 srcb=00000000 signimm=fffffffd aluout=00000001 z=0 | wreg= 0 res=00000001 | mw=0 wd=00000000 rd=00000000
+t=185ns cyc=16 PC=10 instr=016a5820 | LEDR11_9=010 LEDR8_0=000000011 | srca=0000000e srcb=00000001 signimm=00005820 aluout=0000000f z=0 | wreg=11 res=0000000f | mw=0 wd=00000001 rd=00000000
+t=195ns cyc=17 PC=14 instr=214affff | LEDR11_9=010 LEDR8_0=010000101 | srca=00000001 srcb=ffffffff signimm=ffffffff aluout=00000000 z=1 | wreg=10 res=00000000 | mw=0 wd=00000001 rd=00000000
+t=205ns cyc=18 PC=18 instr=1540fffd | LEDR11_9=110 LEDR8_0=010000000 | srca=00000000 srcb=00000000 signimm=fffffffd aluout=00000000 z=1 | wreg= 0 res=00000000 | mw=0 wd=00000000 rd=00000000
+t=215ns cyc=19 PC=1c instr=ac0b0054 | LEDR11_9=010 LEDR8_0=000001100 | srca=00000000 srcb=00000054 signimm=00000054 aluout=00000054 z=0 | wreg=11 res=00000054 | mw=1 wd=0000000f rd=00000000
+t=225ns cyc=20 PC=20 instr=ac090058 | LEDR11_9=010 LEDR8_0=000001100 | srca=00000000 srcb=00000058 signimm=00000058 aluout=00000058 z=0 | wreg= 9 res=00000058 | mw=1 wd=000080f1 rd=00000000
+t=235ns cyc=21 PC=24 instr=08000009 | LEDR11_9=010 LEDR8_0=011000000 | srca=00000000 srcb=00000000 signimm=00000009 aluout=00000000 z=1 | wreg= 0 res=00000000 | mw=0 wd=00000000 rd=00000000
+t=245ns cyc=22 PC=24 instr=08000009 | LEDR11_9=010 LEDR8_0=011000000 | srca=00000000 srcb=00000000 signimm=00000009 aluout=00000000 z=1 | wreg= 0 res=00000000 | mw=0 wd=00000000 rd=00000000
+c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\sim\out\tb_signal_probe.v:19: $finish called at 245000 (1ps)

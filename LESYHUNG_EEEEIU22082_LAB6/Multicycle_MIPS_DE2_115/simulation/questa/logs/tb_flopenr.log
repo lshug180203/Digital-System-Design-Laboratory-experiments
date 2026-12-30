@@ -1,0 +1,18 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/waveforms/tb_flopenr.wlf work.tb_flopenr 
+# Start time: 22:36:50 on Dec 28,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_flopenr(fast)
+# Loading work.flopenr(fast)
+#   12 en=0 d=00000004 q=00000000 ok
+#   22 en=1 d=00000004 q=00000004 ok
+#   32 en=0 d=00000008 q=00000004 ok
+#   42 en=0 d=00000008 q=00000004 ok
+#   52 en=1 d=00000008 q=00000008 ok
+#   53 en=1 d=00000008 q=00000000 ok
+# flopenr: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_flopenr.v(23)
+#    Time: 53 ns  Iteration: 0  Instance: /tb_flopenr
+# Break in Module tb_flopenr at C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_flopenr.v line 23
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_flopenr.v line 23

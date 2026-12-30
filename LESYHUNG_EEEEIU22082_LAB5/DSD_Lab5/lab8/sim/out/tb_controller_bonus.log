@@ -1,0 +1,20 @@
+﻿add   z=0 -> RW=1 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=010         ok
+sub   z=0 -> RW=1 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=110         ok
+and   z=0 -> RW=1 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=000         ok
+or    z=0 -> RW=1 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=001         ok
+slt   z=0 -> RW=1 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=111         ok
+jr    z=0 -> RW=0 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=1 ZE=0 PS=0 ALU=010         ok
+addi  z=0 -> RW=1 RD=0 AS=1 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=010         ok
+slti  z=0 -> RW=1 RD=0 AS=1 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=111         ok
+andi  z=0 -> RW=1 RD=0 AS=1 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=1 PS=0 ALU=000         ok
+ori   z=0 -> RW=1 RD=0 AS=1 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=1 PS=0 ALU=001         ok
+lw    z=0 -> RW=1 RD=0 AS=1 MW=0 MR=1 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=010         ok
+sw    z=0 -> RW=0 RD=0 AS=1 MW=1 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=010         ok
+beq   z=0 -> RW=0 RD=0 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=110         ok
+beq   z=1 -> RW=0 RD=0 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=1 ALU=110         ok
+bne   z=0 -> RW=0 RD=0 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=1 ALU=110         ok
+bne   z=1 -> RW=0 RD=0 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=110         ok
+j     z=0 -> RW=0 RD=0 AS=0 MW=0 MR=0 J=1 JAL=0 JR=0 ZE=0 PS=0 ALU=010         ok
+jal   z=0 -> RW=1 RD=0 AS=0 MW=0 MR=0 J=1 JAL=1 JR=0 ZE=0 PS=0 ALU=010         ok
+controller (Bonus): 18 rows, 0 errors -> PASS
+bonus/tb_controller_bonus.v:50: $finish called at 18000 (1ps)

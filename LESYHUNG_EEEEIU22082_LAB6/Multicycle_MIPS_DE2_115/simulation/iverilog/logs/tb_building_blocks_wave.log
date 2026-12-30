@@ -1,0 +1,7 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+VCD info: dumpfile building_blocks_wave.vcd opened for output.
+building_blocks_wave: 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\tb\tb_building_blocks_wave.v:80: $finish called at 57 (1s)
+

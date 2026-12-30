@@ -1,0 +1,22 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+WARNING: C:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\fpga\mem_dbg.v:12: $readmemh(../prog/bne_fpga/memfile.dat): Not enough words in the file for the requested range [0:63].
+ok  lab_demos(9) BNE -> S12 (led[4]=1, hex[9]=1)
+ok  BNE edge $0==$0 -> zero=1, pcen=0 (not taken)
+ok  BNE edge 0x80000000!=0x7FFFFFFF (ovf) -> zero=0, pcen=1 (taken)
+ok  BNE edge 0x80000000==0x80000000 -> zero=1, pcen=0 (not taken)
+ok  BNE_STEP15 PC  = 00000014
+ok  BNE_STEP15 IR  = 14430001
+ok  BNE_STEP15 cyc = 0000000f
+ok  BNE_RUN R[2]   = 00000007
+ok  BNE_RUN R[3]   = 0000000a
+ok  BNE_RUN R[4]   = 00000001
+ok  BNE_RUN R[5]   = 0000000b
+ok  BNE_RUN R[6]   = 00000007
+ok  BNE_RUN R[7]   = 00000001
+ok  BNE_RUN M[80]  = 00000007
+ok  BNE_RUN M[84]  = 00000007
+bne_edge_and_fpga: done=1, 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\tb\tb_bne_edge_and_fpga.v:141: $finish called at 21630 (1s)
+

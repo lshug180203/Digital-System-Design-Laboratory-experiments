@@ -1,0 +1,6 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+mux2: 512 tests, 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\tb\tb_mux2.v:21: $finish called at 512 (1s)
+

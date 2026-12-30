@@ -1,0 +1,44 @@
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_lab8_top_exp6.log -voptargs=""+acc"" work_exp6.tb_lab8_top_exp6 
+# Start time: 03:16:10 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_lab8_top_exp6(fast)
+# Loading work.lab8_top(fast)
+# Loading work.key_pulse(fast)
+# Loading work.tick_gen(fast)
+# Loading work.tick_gen(fast__1)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.immext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.imem(fast__1)
+# Loading work.dmem(fast)
+# Loading work.hex7seg(fast)
+# ok    PROG0 PASS LED = 00000001
+# ok    PROG0 mem word 21 (mem[84]) = 00000007
+# ok    PROG1 halted LED (j end) = 00000001
+# ok    PROG1 $t0 (R[8] ori zero-ext) = 00008001
+# ok    PROG1 $t1 (R[9]) = 000080f1
+# ok    PROG1 word 21 (mem[84]) = 0000000f
+# ok    PROG1 word 22 (mem[88]) = 000080f1
+# lab8_top_exp6: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_lab8_top_exp6.v(47)
+#    Time: 1914 ns  Iteration: 0  Instance: /tb_lab8_top_exp6
+# Break in Module tb_lab8_top_exp6 at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_lab8_top_exp6.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_lab8_top_exp6.v line 47
+# End time: 03:16:12 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex6_tb_lab8_top_exp6 (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_lab8_top_exp6.log) <<<
+# 
+# >>> Running ex6_tb_top_base_lab6_expected_fail (work_base.tb_top -GPROG="lab6_prog1") <<<

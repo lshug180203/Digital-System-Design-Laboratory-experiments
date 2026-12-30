@@ -1,0 +1,24 @@
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_aludec.log -voptargs=""+acc"" work_base.tb_aludec 
+# Start time: 03:15:31 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_aludec(fast)
+# Loading work.aludec(fast)
+# ok  aluop=00 funct=xxxxxx -> alucontrol=010
+# ok  aluop=01 funct=xxxxxx -> alucontrol=110
+# ok  aluop=10 funct=100000 -> alucontrol=010
+# ok  aluop=10 funct=100010 -> alucontrol=110
+# ok  aluop=10 funct=100100 -> alucontrol=000
+# ok  aluop=10 funct=100101 -> alucontrol=001
+# ok  aluop=10 funct=101010 -> alucontrol=111
+# aludec: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_aludec.v(28)
+#    Time: 7 ns  Iteration: 0  Instance: /tb_aludec
+# Break in Module tb_aludec at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_aludec.v line 28
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_aludec.v line 28
+# End time: 03:15:33 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex1_tb_aludec (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_aludec.log) <<<
+# 
+# >>> Running ex1_tb_maindec (work_base.tb_maindec ) <<<

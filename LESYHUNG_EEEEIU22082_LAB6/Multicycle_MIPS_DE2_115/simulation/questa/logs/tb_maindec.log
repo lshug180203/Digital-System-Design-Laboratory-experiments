@@ -1,0 +1,20 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/waveforms/tb_maindec.wlf work.tb_maindec 
+# Start time: 22:37:17 on Dec 28,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-143) Recognized 1 FSM in module "maindec(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_maindec(fast)
+# Loading work.maindec(fast)
+# lw  : 5 cycles checked
+# sw  : 4 cycles checked
+# R   : 4 cycles checked
+# beq : 3 cycles checked
+# addi: 4 cycles checked
+# j   : 3 cycles checked
+# bne : 3 cycles checked
+# maindec FSM: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_maindec.v(68)
+#    Time: 280 ns  Iteration: 1  Instance: /tb_maindec
+# Break in Module tb_maindec at C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_maindec.v line 68
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_maindec.v line 68

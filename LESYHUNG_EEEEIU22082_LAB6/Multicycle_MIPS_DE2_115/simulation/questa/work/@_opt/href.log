@@ -1,0 +1,27 @@
+BEGIN 1:regfile:fast:work
+    rf :  1:tb_top:fast:work
+END 
+BEGIN 1:mips_monitor:fast:work
+    errors :  1:tb_top:fast:work
+END 
+BEGIN 1:mem:fast:work
+    RAM :  1:tb_top:fast:work
+END 
+BEGIN 1:mips:fast:work
+    regwrite :  1:tb_top:fast:work
+END 
+BEGIN 1:maindec:fast:work
+    state :  1:tb_top:fast:work
+END 
+BEGIN 1:controller:fast:work
+    bne :  1:tb_top:fast:work
+    branch :  1:tb_top:fast:work
+    irwrite :  1:tb_top:fast:work
+    pcen :  1:tb_top:fast:work
+END 
+BEGIN 1:datapath:fast:work
+    writereg :  1:tb_top:fast:work
+    instr :  1:tb_top:fast:work
+    pc :  1:tb_top:fast:work
+    wd3 :  1:tb_top:fast:work
+END 

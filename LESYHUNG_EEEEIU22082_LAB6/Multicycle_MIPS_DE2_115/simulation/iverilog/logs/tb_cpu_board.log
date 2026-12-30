@@ -1,0 +1,23 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+WARNING: C:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\mem.v:12: $readmemh(memfile.dat): Not enough words in the file for the requested range [0:63].
+WARNING: C:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\fpga\mem_dbg.v:12: $readmemh(../prog/fpga/memfile.dat): Not enough words in the file for the requested range [0:63].
+VCD info: dumpfile cpu_board.vcd opened for output.
+STEP mode:
+  press 1: state S1  PC=00000004
+  press 2: state S9  PC=00000004
+  press 3: state S10  PC=00000004
+  press 4: state S0  PC=00000004
+ok  R[2]         = 00000005
+ok  IR           = 20020005
+ok  cycles       = 00000004
+RUN mode:
+ok  R[2]         = 00000007
+ok  R[7]         = 00000007
+ok  Mem[84]      = 00000007
+ok  Mem[80]      = 00000007
+ok  cycles       = 0000003e
+cpu_board: done LED = 1, 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\tb\tb_cpu_board.v:43: $finish called at 5850 (1s)
+

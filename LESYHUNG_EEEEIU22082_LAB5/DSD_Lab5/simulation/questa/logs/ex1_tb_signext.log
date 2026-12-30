@@ -1,0 +1,23 @@
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_signext.log -voptargs=""+acc"" work_base.tb_signext 
+# Start time: 03:15:22 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_signext(fast)
+# Loading work.signext(fast)
+# Loading work.sl2(fast)
+# imm=0005  signext=00000005  sl2=00000014         ok
+# imm=7fff  signext=00007fff  sl2=0001fffc         ok
+# imm=fff7  signext=fffffff7  sl2=ffffffdc         ok
+# imm=8000  signext=ffff8000  sl2=fffe0000         ok
+# imm=0001  signext=00000001  sl2=00000004         ok
+# signext/sl2: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_signext.v(25)
+#    Time: 5 ns  Iteration: 0  Instance: /tb_signext
+# Break in Module tb_signext at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_signext.v line 25
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_signext.v line 25
+# End time: 03:15:24 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex1_tb_signext (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_signext.log) <<<
+# 
+# >>> Running ex1_tb_flopenr (work_base.tb_flopenr ) <<<

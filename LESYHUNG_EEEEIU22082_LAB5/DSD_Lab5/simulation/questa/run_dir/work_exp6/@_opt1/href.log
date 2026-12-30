@@ -1,0 +1,12 @@
+BEGIN 1:datapath:fast:work_exp6
+    result :  1:tb_top:fast:work_exp6
+    writereg :  1:tb_top:fast:work_exp6
+    regwrite :  1:tb_top:fast:work_exp6
+END 
+BEGIN 1:regfile:fast:work_exp6
+    rf :  1:tb_top:fast:work_exp6
+END 
+BEGIN 1:mips:fast:work_exp6
+    instr :  1:tb_top:fast:work_exp6
+    pc :  1:tb_top:fast:work_exp6
+END 

@@ -1,0 +1,63 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/waveforms/tb_top_de2_115.wlf work.tb_top_de2_115 
+# Start time: 22:37:33 on Dec 28,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-143) Recognized 1 FSM in module "maindec(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top_de2_115(fast)
+# Loading work.top_de2_115(fast)
+# Loading work.cpu_board(fast)
+# Loading work.debounce(fast)
+# Loading work.mips_dbg(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath_dbg(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.mux2(fast__1)
+# Loading work.regfile_dbg(fast)
+# Loading work.signext(fast)
+# Loading work.sl2(fast)
+# Loading work.mux4(fast)
+# Loading work.alu(fast)
+# Loading work.mux3(fast)
+# Loading work.mem_dbg(fast)
+# Loading work.hex7seg(fast)
+# ok  Reset: state=S0, done=0, cycles=0
+#   STEP  1: state=S1  PC=00000004 IR=20020005
+#   STEP  2: state=S9  PC=00000004 IR=20020005
+#   STEP  3: state=S10 PC=00000004 IR=20020005
+#   STEP  4: state=S0  PC=00000004 IR=20020005
+#   STEP  5: state=S1  PC=00000008 IR=2003000c
+#   STEP  6: state=S9  PC=00000008 IR=2003000c
+#   STEP  7: state=S10 PC=00000008 IR=2003000c
+#   STEP  8: state=S0  PC=00000008 IR=2003000c
+#   STEP  9: state=S1  PC=0000000c IR=2067fff7
+#   STEP 10: state=S9  PC=0000000c IR=2067fff7
+#   STEP 11: state=S10 PC=0000000c IR=2067fff7
+#   STEP 12: state=S0  PC=0000000c IR=2067fff7
+#   STEP 13: state=S1  PC=00000010 IR=00e22025
+#   STEP 14: state=S6  PC=00000010 IR=00e22025
+#   STEP 15: state=S7  PC=00000010 IR=00e22025
+#   STEP 16: state=S0  PC=00000010 IR=00e22025
+# ok  STEP16 PC      sel=000 addr= 0 -> 00000010 (HEX7..0 verified)
+# ok  STEP16 IR      sel=001 addr= 0 -> 00e22025 (HEX7..0 verified)
+# ok  STEP16 R[2]    sel=011 addr= 2 -> 00000005 (HEX7..0 verified)
+# ok  STEP16 R[3]    sel=011 addr= 3 -> 0000000c (HEX7..0 verified)
+# ok  STEP16 R[7]    sel=011 addr= 7 -> 00000003 (HEX7..0 verified)
+# ok  STEP16 R[4]    sel=011 addr= 4 -> 00000007 (HEX7..0 verified)
+# ok  STEP16 cycles  sel=101 addr= 0 -> 00000010 (HEX7..0 verified)
+# ok  RUN R[2]       sel=011 addr= 2 -> 00000007 (HEX7..0 verified)
+# ok  RUN R[7]       sel=011 addr= 7 -> 00000007 (HEX7..0 verified)
+# ok  RUN R[5]       sel=011 addr= 5 -> 0000000b (HEX7..0 verified)
+# ok  RUN Mem[80]    sel=100 addr=20 -> 00000007 (HEX7..0 verified)
+# ok  RUN Mem[84]    sel=100 addr=21 -> 00000007 (HEX7..0 verified)
+# ok  RUN ALUOut     sel=010 addr= 0 -> 00000094 (HEX7..0 verified)
+# ok  RUN Adr        sel=110 addr= 0 -> 0000004c (HEX7..0 verified)
+# ok  RUN WriteData  sel=111 addr= 0 -> 00000000 (HEX7..0 verified)
+# top_de2_115: done=1, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top_de2_115.v(97)
+#    Time: 16350 ns  Iteration: 0  Instance: /tb_top_de2_115
+# Break in Module tb_top_de2_115 at C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top_de2_115.v line 97
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top_de2_115.v line 97

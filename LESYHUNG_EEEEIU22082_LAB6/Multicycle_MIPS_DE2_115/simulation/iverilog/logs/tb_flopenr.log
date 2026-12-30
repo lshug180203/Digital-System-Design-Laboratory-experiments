@@ -1,0 +1,13 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+VCD info: dumpfile flopenr.vcd opened for output.
+  12 en=0 d=00000004 q=00000000 ok
+  22 en=1 d=00000004 q=00000004 ok
+  32 en=0 d=00000008 q=00000004 ok
+  42 en=0 d=00000008 q=00000004 ok
+  52 en=1 d=00000008 q=00000008 ok
+  53 en=1 d=00000008 q=00000000 ok
+flopenr: 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\tb\tb_flopenr.v:23: $finish called at 53 (1s)
+

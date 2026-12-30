@@ -1,0 +1,36 @@
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex3d_tb_top_prog_d_branch.log -voptargs=""+acc"" work_base.tb_top -GPROG="prog_d_branch" 
+# Start time: 03:15:47 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.signext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# prog_d_branch: 46 instructions checked, 0 errors -> PASS
+# registers at the end (non-zero):
+#   $8 = 00000037
+#   $9 = 0000000b
+#   $10 = 0000000b
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(47)
+#    Time: 485 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# End time: 03:15:49 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex3d_tb_top_prog_d_branch (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex3d_tb_top_prog_d_branch.log) <<<
+# 
+# >>> Running ex4_tb_top_manual (work_base.tb_top_manual ) <<<

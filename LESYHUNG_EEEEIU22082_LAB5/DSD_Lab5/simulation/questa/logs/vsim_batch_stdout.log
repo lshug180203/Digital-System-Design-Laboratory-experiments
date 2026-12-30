@@ -1,0 +1,1217 @@
+﻿Reading pref.tcl
+
+# 2024.3
+
+# do c:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/run_all.do
+# C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa
+# C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5
+# C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8
+# C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/run_dir
+# C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs
+# ==================================================================
+#  DSD Lab 5 (Starter 'Lab 8') - Full QuestaSim Regression Suite
+#  Run directory: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/run_dir
+#  Log directory: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs
+# ==================================================================
+# --- (1/3) Compiling Base Architecture (Ex1 - Ex5) into work_base ---
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 03:15:17 on Dec 29,2026
+# vlog -work work_base C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/mux2.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/adder.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/sl2.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/signext.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/flopr.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/flopenr.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/regfile.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/alu.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/aludec.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/maindec.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/controller.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/datapath.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/mips.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/dmem.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/fetch.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/top.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_board.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_mux2.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_adder.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_signext.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_flopenr.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_regfile.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_alu.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_aludec.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_maindec.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_mem.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_fetch.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top_manual.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_lab8_top.v 
+# -- Compiling module mux2
+# -- Compiling module adder
+# -- Compiling module sl2
+# -- Compiling module signext
+# -- Compiling module flopr
+# -- Compiling module flopenr
+# -- Compiling module regfile
+# -- Compiling module alu
+# -- Compiling module aludec
+# -- Compiling module maindec
+# -- Compiling module controller
+# -- Compiling module datapath
+# -- Compiling module mips
+# -- Compiling module imem
+# -- Compiling module dmem
+# -- Compiling module fetch
+# -- Compiling module top
+# -- Compiling module hex7seg
+# -- Compiling module tick_gen
+# -- Compiling module key_pulse
+# -- Compiling module lab8_top
+# -- Compiling module tb_mux2
+# -- Compiling module tb_adder
+# -- Compiling module tb_signext
+# -- Compiling module tb_flopenr
+# -- Compiling module tb_regfile
+# -- Compiling module tb_alu
+# -- Compiling module tb_aludec
+# -- Compiling module tb_maindec
+# -- Compiling module tb_mem
+# -- Compiling module tb_controller
+# -- Compiling module tb_fetch
+# -- Compiling module tb_top_manual
+# -- Compiling module tb_top
+# -- Compiling module tb_lab8_top
+# 
+# Top level modules:
+# 	tb_mux2
+# 	tb_adder
+# 	tb_signext
+# 	tb_flopenr
+# 	tb_regfile
+# 	tb_alu
+# 	tb_aludec
+# 	tb_maindec
+# 	tb_mem
+# 	tb_controller
+# 	tb_fetch
+# 	tb_top_manual
+# 	tb_top
+# 	tb_lab8_top
+# End time: 03:15:17 on Dec 29,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# --- (2/3) Compiling Experiment 6 Architecture (bne, ori) into work_exp6 ---
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 03:15:17 on Dec 29,2026
+# vlog -work work_exp6 C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/mux2.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/adder.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/sl2.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/immext.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/flopenr.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/regfile.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/alu.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/aludec.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/maindec.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/controller.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/datapath.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/mips.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/dmem.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/top.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_board.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller_x.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_lab8_top_exp6.v 
+# -- Compiling module mux2
+# -- Compiling module adder
+# -- Compiling module sl2
+# -- Compiling module immext
+# -- Compiling module flopenr
+# -- Compiling module regfile
+# -- Compiling module alu
+# -- Compiling module aludec
+# -- Compiling module maindec
+# -- Compiling module controller
+# -- Compiling module datapath
+# -- Compiling module mips
+# -- Compiling module imem
+# -- Compiling module dmem
+# -- Compiling module top
+# -- Compiling module hex7seg
+# -- Compiling module tick_gen
+# -- Compiling module key_pulse
+# -- Compiling module lab8_top
+# -- Compiling module tb_controller_x
+# -- Compiling module tb_top
+# -- Compiling module tb_lab8_top_exp6
+# 
+# Top level modules:
+# 	tb_controller_x
+# 	tb_top
+# 	tb_lab8_top_exp6
+# End time: 03:15:17 on Dec 29,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# --- (3/3) Compiling Bonus Architecture (andi, slti, jal, jr) into work_bonus ---
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 03:15:17 on Dec 29,2026
+# vlog -work work_bonus C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/mux2.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/adder.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/sl2.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/immext.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/flopenr.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/regfile.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/alu.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/aludec.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/maindec.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/controller.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/datapath.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/mips.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/dmem.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/top.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_controller_bonus.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v 
+# -- Compiling module mux2
+# -- Compiling module adder
+# -- Compiling module sl2
+# -- Compiling module immext
+# -- Compiling module flopenr
+# -- Compiling module regfile
+# -- Compiling module alu
+# -- Compiling module aludec
+# -- Compiling module maindec
+# -- Compiling module controller
+# -- Compiling module datapath
+# -- Compiling module mips
+# -- Compiling module imem
+# -- Compiling module dmem
+# -- Compiling module top
+# -- Compiling module tb_controller_bonus
+# -- Compiling module tb_top
+# 
+# Top level modules:
+# 	tb_controller_bonus
+# 	tb_top
+# End time: 03:15:18 on Dec 29,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# 
+# >>> Running ex1_tb_mux2 (work_base.tb_mux2 ) <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_mux2.log -voptargs=""+acc"" work_base.tb_mux2 
+# Start time: 03:15:18 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 win64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.tb_mux2(fast)
+# Loading work.mux2(fast)
+# mux2: 512 tests, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_mux2.v(21)
+#    Time: 512 ns  Iteration: 0  Instance: /tb_mux2
+# Break in Module tb_mux2 at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_mux2.v line 21
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_mux2.v line 21
+# End time: 03:15:20 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex1_tb_mux2 (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_mux2.log) <<<
+# 
+# >>> Running ex1_tb_adder (work_base.tb_adder ) <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_adder.log -voptargs=""+acc"" work_base.tb_adder 
+# Start time: 03:15:20 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_adder(fast)
+# Loading work.adder(fast)
+# adder: 1004 tests, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_adder.v(26)
+#    Time: 1004 ns  Iteration: 0  Instance: /tb_adder
+# Break in Module tb_adder at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_adder.v line 26
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_adder.v line 26
+# End time: 03:15:22 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex1_tb_adder (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_adder.log) <<<
+# 
+# >>> Running ex1_tb_signext (work_base.tb_signext ) <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_signext.log -voptargs=""+acc"" work_base.tb_signext 
+# Start time: 03:15:22 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_signext(fast)
+# Loading work.signext(fast)
+# Loading work.sl2(fast)
+# imm=0005  signext=00000005  sl2=00000014         ok
+# imm=7fff  signext=00007fff  sl2=0001fffc         ok
+# imm=fff7  signext=fffffff7  sl2=ffffffdc         ok
+# imm=8000  signext=ffff8000  sl2=fffe0000         ok
+# imm=0001  signext=00000001  sl2=00000004         ok
+# signext/sl2: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_signext.v(25)
+#    Time: 5 ns  Iteration: 0  Instance: /tb_signext
+# Break in Module tb_signext at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_signext.v line 25
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_signext.v line 25
+# End time: 03:15:24 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex1_tb_signext (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_signext.log) <<<
+# 
+# >>> Running ex1_tb_flopenr (work_base.tb_flopenr ) <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_flopenr.log -voptargs=""+acc"" work_base.tb_flopenr 
+# Start time: 03:15:24 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_flopenr(fast)
+# Loading work.flopr(fast)
+# Loading work.flopenr(fast)
+# 12000 q=00000000  qe=00000000  ok
+# 22000 q=00000004  qe=00000004  ok
+# 25000 q=00000004  qe=00000004  ok
+# 32000 q=00000044  qe=00000044  ok
+# 42000 q=00000088  qe=00000044  ok
+# 52000 q=00000088  qe=00000088  ok
+# 53000 q=00000000  qe=00000000  ok
+# flopr/flopenr: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_flopenr.v(27)
+#    Time: 53 ns  Iteration: 0  Instance: /tb_flopenr
+# Break in Module tb_flopenr at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_flopenr.v line 27
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_flopenr.v line 27
+# End time: 03:15:26 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex1_tb_flopenr (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_flopenr.log) <<<
+# 
+# >>> Running ex1_tb_regfile (work_base.tb_regfile ) <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_regfile.log -voptargs=""+acc"" work_base.tb_regfile 
+# Start time: 03:15:27 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_regfile(fast)
+# Loading work.regfile(fast)
+# $0 = 00000000   $31 = 1f1f1f1f
+# regfile: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_regfile.v(33)
+#    Time: 358 ns  Iteration: 0  Instance: /tb_regfile
+# Break in Module tb_regfile at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_regfile.v line 33
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_regfile.v line 33
+# End time: 03:15:29 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex1_tb_regfile (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_regfile.log) <<<
+# 
+# >>> Running ex1_tb_alu (work_base.tb_alu ) <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_alu.log -voptargs=""+acc"" work_base.tb_alu 
+# Start time: 03:15:29 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_alu(fast)
+# Loading work.alu(fast)
+# ok #0: ctl=000 a=0000000f b=000000f0 -> 00000000 z=1
+# ok #1: ctl=000 a=ffffffff b=12345678 -> 12345678 z=0
+# ok #2: ctl=001 a=0000000f b=000000f0 -> 000000ff z=0
+# ok #3: ctl=001 a=00000000 b=00000000 -> 00000000 z=1
+# ok #4: ctl=010 a=00000005 b=00000007 -> 0000000c z=0
+# ok #5: ctl=010 a=ffffffff b=00000001 -> 00000000 z=1
+# ok #6: ctl=010 a=7fffffff b=00000001 -> 80000000 z=0
+# ok #7: ctl=110 a=0000000c b=00000005 -> 00000007 z=0
+# ok #8: ctl=110 a=00000005 b=00000005 -> 00000000 z=1
+# ok #9: ctl=110 a=00000005 b=0000000c -> fffffff9 z=0
+# ok #10: ctl=111 a=00000003 b=00000005 -> 00000001 z=0
+# ok #11: ctl=111 a=00000005 b=00000003 -> 00000000 z=1
+# ok #12: ctl=111 a=ffffffff b=00000001 -> 00000001 z=0
+# ok #13: ctl=111 a=00000001 b=ffffffff -> 00000000 z=1
+# ok #14: ctl=111 a=80000000 b=7fffffff -> 00000001 z=0
+# ok #15: ctl=111 a=7fffffff b=80000000 -> 00000000 z=1
+# alu: 16 vectors, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_alu.v(31)
+#    Time: 16 ns  Iteration: 0  Instance: /tb_alu
+# Break in Module tb_alu at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_alu.v line 31
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_alu.v line 31
+# End time: 03:15:31 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex1_tb_alu (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_alu.log) <<<
+# 
+# >>> Running ex1_tb_aludec (work_base.tb_aludec ) <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_aludec.log -voptargs=""+acc"" work_base.tb_aludec 
+# Start time: 03:15:31 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_aludec(fast)
+# Loading work.aludec(fast)
+# ok  aluop=00 funct=xxxxxx -> alucontrol=010
+# ok  aluop=01 funct=xxxxxx -> alucontrol=110
+# ok  aluop=10 funct=100000 -> alucontrol=010
+# ok  aluop=10 funct=100010 -> alucontrol=110
+# ok  aluop=10 funct=100100 -> alucontrol=000
+# ok  aluop=10 funct=100101 -> alucontrol=001
+# ok  aluop=10 funct=101010 -> alucontrol=111
+# aludec: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_aludec.v(28)
+#    Time: 7 ns  Iteration: 0  Instance: /tb_aludec
+# Break in Module tb_aludec at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_aludec.v line 28
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_aludec.v line 28
+# End time: 03:15:33 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex1_tb_aludec (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_aludec.log) <<<
+# 
+# >>> Running ex1_tb_maindec (work_base.tb_maindec ) <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_maindec.log -voptargs=""+acc"" work_base.tb_maindec 
+# Start time: 03:15:34 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_maindec(fast)
+# Loading work.maindec(fast)
+# op=000000 -> 110000010  expected 110000010     ok
+# op=100011 -> 101001000  expected 101001000     ok
+# op=101011 -> 001010000  expected 0x101x000     ok
+# op=000100 -> 000100001  expected 0x010x001     ok
+# op=001000 -> 101000000  expected 101000000     ok
+# op=000010 -> 000000100  expected 0xxx0x1xx     ok
+# maindec: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_maindec.v(32)
+#    Time: 6 ns  Iteration: 0  Instance: /tb_maindec
+# Break in Module tb_maindec at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_maindec.v line 32
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_maindec.v line 32
+# End time: 03:15:36 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex1_tb_maindec (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_maindec.log) <<<
+# 
+# >>> Running ex1_tb_mem (work_base.tb_mem ) <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_mem.log -voptargs=""+acc"" work_base.tb_mem 
+# Start time: 03:15:36 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_mem(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# pc=00000000 instr=20020005
+# pc=00000004 instr=2003000c
+# pc=00000008 instr=2067fff7
+# pc=0000000c instr=00e22025
+# pc=00000010 instr=00642824
+# pc=00000014 instr=00a42820
+# pc=00000018 instr=10a7000a
+# pc=0000001c instr=0064202a
+# pc=00000020 instr=10800001
+# pc=00000024 instr=20050000
+# pc=00000028 instr=00e2202a
+# pc=0000002c instr=00853820
+# pc=00000030 instr=00e23822
+# pc=00000034 instr=ac670044
+# pc=00000038 instr=8c020050
+# pc=0000003c instr=08000011
+# pc=00000040 instr=20020001
+# pc=00000044 instr=ac020054
+# dmem: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_mem.v(32)
+#    Time: 58 ns  Iteration: 0  Instance: /tb_mem
+# Break in Module tb_mem at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_mem.v line 32
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_mem.v line 32
+# End time: 03:15:38 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex1_tb_mem (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_mem.log) <<<
+# 
+# >>> Running ex2_tb_controller (work_base.tb_controller ) <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex2_tb_controller.log -voptargs=""+acc"" work_base.tb_controller 
+# Start time: 03:15:38 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_controller(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# add   zero=0 -> RegW=1 RegDst=1 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 PCSrc=0 ALUCtl=010         ok
+# sub   zero=0 -> RegW=1 RegDst=1 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 PCSrc=0 ALUCtl=110         ok
+# and   zero=0 -> RegW=1 RegDst=1 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 PCSrc=0 ALUCtl=000         ok
+# or    zero=0 -> RegW=1 RegDst=1 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 PCSrc=0 ALUCtl=001         ok
+# slt   zero=0 -> RegW=1 RegDst=1 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 PCSrc=0 ALUCtl=111         ok
+# addi  zero=0 -> RegW=1 RegDst=0 ALUSrc=1 MemW=0 MemtoReg=0 Jump=0 PCSrc=0 ALUCtl=010         ok
+# lw    zero=0 -> RegW=1 RegDst=0 ALUSrc=1 MemW=0 MemtoReg=1 Jump=0 PCSrc=0 ALUCtl=010         ok
+# sw    zero=0 -> RegW=0 RegDst=0 ALUSrc=1 MemW=1 MemtoReg=0 Jump=0 PCSrc=0 ALUCtl=010         ok
+# beq   zero=0 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 PCSrc=0 ALUCtl=110         ok
+# beq   zero=1 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 PCSrc=1 ALUCtl=110         ok
+# j     zero=0 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=1 PCSrc=0 ALUCtl=010         ok
+# controller: 11 rows, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller.v(43)
+#    Time: 11 ns  Iteration: 0  Instance: /tb_controller
+# Break in Module tb_controller at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller.v line 43
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller.v line 43
+# End time: 03:15:40 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex2_tb_controller (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex2_tb_controller.log) <<<
+# 
+# >>> Running ex3a_tb_fetch (work_base.tb_fetch ) <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex3a_tb_fetch.log -voptargs=""+acc"" work_base.tb_fetch 
+# Start time: 03:15:40 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_fetch(fast)
+# Loading work.fetch(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.imem(fast)
+# cycle  reset  pc        instr
+#   0      1    00000000  20020005
+#   1      1    00000000  20020005
+#   2      0    00000000  20020005
+#   3      0    00000004  2003000c
+#   4      0    00000008  2067fff7
+#   5      0    0000000c  00e22025
+#   6      0    00000010  00642824
+#   7      0    00000014  00a42820
+#   8      0    00000018  10a7000a
+#   9      0    0000001c  0064202a
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_fetch.v(18)
+#    Time: 95 ns  Iteration: 1  Instance: /tb_fetch
+# Break in Module tb_fetch at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_fetch.v line 18
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_fetch.v line 18
+# End time: 03:15:43 on Dec 29,2026, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 1
+# >>> Completed ex3a_tb_fetch (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex3a_tb_fetch.log) <<<
+# 
+# >>> Running ex3b_tb_top_prog_b_alu (work_base.tb_top -GPROG="prog_b_alu") <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex3b_tb_top_prog_b_alu.log -voptargs=""+acc"" work_base.tb_top -GPROG="prog_b_alu" 
+# Start time: 03:15:43 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.signext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# prog_b_alu: 11 instructions checked, 0 errors -> PASS
+# registers at the end (non-zero):
+#   $8 = 00000020
+#   $9 = 00000037
+#   $16 = 00000020
+#   $17 = 00000037
+#   $18 = 00000057
+#   $19 = ffffffe9
+#   $20 = 00000001
+#   $22 = ffffffe0
+#   $23 = 00000037
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(47)
+#    Time: 135 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# End time: 03:15:45 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex3b_tb_top_prog_b_alu (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex3b_tb_top_prog_b_alu.log) <<<
+# 
+# >>> Running ex3c_tb_top_prog_c_mem (work_base.tb_top -GPROG="prog_c_mem") <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex3c_tb_top_prog_c_mem.log -voptargs=""+acc"" work_base.tb_top -GPROG="prog_c_mem" 
+# Start time: 03:15:45 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.signext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# prog_c_mem: 11 instructions checked, 0 errors -> PASS
+# registers at the end (non-zero):
+#   $8 = 00000070
+#   $16 = 00000021
+#   $17 = 00000021
+#   $18 = 00000063
+#   $19 = 00000021
+#   $20 = 00000063
+#   $21 = 00000084
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(47)
+#    Time: 135 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# End time: 03:15:47 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex3c_tb_top_prog_c_mem (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex3c_tb_top_prog_c_mem.log) <<<
+# 
+# >>> Running ex3d_tb_top_prog_d_branch (work_base.tb_top -GPROG="prog_d_branch") <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex3d_tb_top_prog_d_branch.log -voptargs=""+acc"" work_base.tb_top -GPROG="prog_d_branch" 
+# Start time: 03:15:47 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.signext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# prog_d_branch: 46 instructions checked, 0 errors -> PASS
+# registers at the end (non-zero):
+#   $8 = 00000037
+#   $9 = 0000000b
+#   $10 = 0000000b
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(47)
+#    Time: 485 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# End time: 03:15:49 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex3d_tb_top_prog_d_branch (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex3d_tb_top_prog_d_branch.log) <<<
+# 
+# >>> Running ex4_tb_top_manual (work_base.tb_top_manual ) <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex4_tb_top_manual.log -voptargs=""+acc"" work_base.tb_top_manual 
+# Start time: 03:15:49 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top_manual(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.signext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# cycle  pc        instr     | regwrite  reg  value     | memwrite  addr  data
+#   0    00000000  20020005  |    1     $2   00000005  |    0        5   00000005
+#   1    00000004  2003000c  |    1     $3   0000000c  |    0       12   xxxxxxxx
+#   2    00000008  2067fff7  |    1     $7   00000003  |    0        3   xxxxxxxx
+#   3    0000000c  00e22025  |    1     $4   00000007  |    0        7   00000005
+#   4    00000010  00642824  |    1     $5   00000004  |    0        4   00000007
+#   5    00000014  00a42820  |    1     $5   0000000b  |    0       11   00000007
+#   6    00000018  10a7000a  |    0     $7   00000008  |    0        8   00000003
+#   7    0000001c  0064202a  |    1     $4   00000000  |    0        0   00000007
+#   8    00000020  10800001  |    0     $0   00000000  |    0        0   00000000
+#   9    00000028  00e2202a  |    1     $4   00000001  |    0        1   00000005
+#  10    0000002c  00853820  |    1     $7   0000000c  |    0       12   0000000b
+#  11    00000030  00e23822  |    1     $7   00000007  |    0        7   00000005
+#  12    00000034  ac670044  |    0     $7   00000050  |    1       80   00000007
+#  13    00000038  8c020050  |    1     $2   00000007  |    0       80   00000005
+#  14    0000003c  08000011  |    0     $0   00000000  |    0        0   00000000
+#  15    00000044  ac020054  |    0     $2   00000054  |    1       84   00000007
+# Wrote 7 to address 84 - compare with the expected value 7
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top_manual.v(25)
+#    Time: 175 ns  Iteration: 1  Instance: /tb_top_manual
+# Break in Module tb_top_manual at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top_manual.v line 25
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top_manual.v line 25
+# End time: 03:15:51 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex4_tb_top_manual (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex4_tb_top_manual.log) <<<
+# 
+# >>> Running ex4_tb_top_memfile (work_base.tb_top -GPROG="memfile") <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex4_tb_top_memfile.log -voptargs=""+acc"" work_base.tb_top -GPROG="memfile" 
+# Start time: 03:15:52 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.signext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# memfile: 16 instructions checked, 0 errors -> PASS
+# registers at the end (non-zero):
+#   $2 = 00000007
+#   $3 = 0000000c
+#   $4 = 00000001
+#   $5 = 0000000b
+#   $7 = 00000007
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(47)
+#    Time: 185 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# End time: 03:15:54 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex4_tb_top_memfile (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex4_tb_top_memfile.log) <<<
+# 
+# >>> Running ex4_tb_top_fib (work_base.tb_top -GPROG="fib") <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex4_tb_top_fib.log -voptargs=""+acc"" work_base.tb_top -GPROG="fib" 
+# Start time: 03:15:54 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.signext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# fib: 119 instructions checked, 0 errors -> PASS
+# registers at the end (non-zero):
+#   $8 = 000003db
+#   $9 = 0000063d
+#   $10 = 0000063d
+#   $11 = 00000040
+#   $12 = 00000040
+#   $16 = 000003db
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(47)
+#    Time: 1215 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# End time: 03:15:56 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex4_tb_top_fib (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex4_tb_top_fib.log) <<<
+# 
+# >>> Running ex5_tb_lab8_top (work_base.tb_lab8_top ) <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex5_tb_lab8_top.log -voptargs=""+acc"" work_base.tb_lab8_top 
+# Start time: 03:15:56 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_lab8_top(fast)
+# Loading work.lab8_top(fast)
+# Loading work.key_pulse(fast)
+# Loading work.tick_gen(fast)
+# Loading work.tick_gen(fast__1)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.signext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.imem(fast__1)
+# Loading work.dmem(fast)
+# Loading work.hex7seg(fast)
+# ok    PC after reset = 00000000
+# ok    PC after 1 step = 00000004
+# ok    PC after 3 steps = 0000000c
+# ok    display R[7] (= 3) = 00000003
+# ok    PASS LED = 00000001
+# ok    display mem[84] = 00000007
+# ok    halted LED = 00000001
+# ok    display $s0 = 000003db
+# ok    display mem[60] = 00000262
+# ok    HEX0 shows 2 = 00000024
+# lab8_top: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_lab8_top.v(45)
+#    Time: 6272 ns  Iteration: 0  Instance: /tb_lab8_top
+# Break in Module tb_lab8_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_lab8_top.v line 45
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_lab8_top.v line 45
+# End time: 03:15:59 on Dec 29,2026, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 1
+# >>> Completed ex5_tb_lab8_top (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex5_tb_lab8_top.log) <<<
+# 
+# >>> Running ex6_tb_controller_x (work_exp6.tb_controller_x ) <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_controller_x.log -voptargs=""+acc"" work_exp6.tb_controller_x 
+# Start time: 03:15:59 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_controller_x(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# add   zero=0 -> RegW=1 RegDst=1 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=010         ok
+# slt   zero=0 -> RegW=1 RegDst=1 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=111         ok
+# addi  zero=0 -> RegW=1 RegDst=0 ALUSrc=1 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=010         ok
+# lw    zero=0 -> RegW=1 RegDst=0 ALUSrc=1 MemW=0 MemtoReg=1 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=010         ok
+# sw    zero=0 -> RegW=0 RegDst=0 ALUSrc=1 MemW=1 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=010         ok
+# beq   zero=0 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=110         ok
+# beq   zero=1 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=1 ALUCtl=110         ok
+# bne   zero=0 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=1 ALUCtl=110         ok
+# bne   zero=1 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=110         ok
+# ori   zero=0 -> RegW=1 RegDst=0 ALUSrc=1 MemW=0 MemtoReg=0 Jump=0 ZeroExt=1 PCSrc=0 ALUCtl=001         ok
+# j     zero=0 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=1 ZeroExt=0 PCSrc=0 ALUCtl=010         ok
+# controller (Exp. 6): 11 rows, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller_x.v(42)
+#    Time: 11 ns  Iteration: 0  Instance: /tb_controller_x
+# Break in Module tb_controller_x at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller_x.v line 42
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller_x.v line 42
+# End time: 03:16:01 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex6_tb_controller_x (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_controller_x.log) <<<
+# 
+# >>> Running ex6_tb_topx_test_ext (work_exp6.tb_top -GPROG="test_ext") <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_topx_test_ext.log -voptargs=""+acc"" work_exp6.tb_top -GPROG="test_ext" 
+# Start time: 03:16:01 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.immext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# test_ext: 22 instructions checked, 0 errors -> PASS
+# registers at the end (non-zero):
+#   $8 = 00008001
+#   $9 = 000080f1
+#   $11 = 0000000f
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(47)
+#    Time: 245 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# End time: 03:16:03 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex6_tb_topx_test_ext (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_topx_test_ext.log) <<<
+# 
+# >>> Running ex6_tb_topx_lab6_prog1 (work_exp6.tb_top -GPROG="lab6_prog1") <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_topx_lab6_prog1.log -voptargs=""+acc"" work_exp6.tb_top -GPROG="lab6_prog1" 
+# Start time: 03:16:04 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.immext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# lab6_prog1: 11 instructions checked, 0 errors -> PASS
+# registers at the end (non-zero):
+#   $17 = 00000033
+#   $18 = 00000055
+#   $19 = 00000022
+#   $20 = 00000077
+#   $21 = 00000077
+#   $22 = 00000033
+#   $30 = 00000010
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(47)
+#    Time: 135 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# End time: 03:16:06 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex6_tb_topx_lab6_prog1 (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_topx_lab6_prog1.log) <<<
+# 
+# >>> Running ex6_tb_topx_lab6_prog2 (work_exp6.tb_top -GPROG="lab6_prog2") <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_topx_lab6_prog2.log -voptargs=""+acc"" work_exp6.tb_top -GPROG="lab6_prog2" 
+# Start time: 03:16:06 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.immext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# lab6_prog2: 9 instructions checked, 0 errors -> PASS
+# registers at the end (non-zero):
+#   $17 = 00000033
+#   $18 = 00000055
+#   $19 = 00000022
+#   $20 = 00000077
+#   $21 = 00000077
+#   $22 = 00000033
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(47)
+#    Time: 115 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# End time: 03:16:08 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex6_tb_topx_lab6_prog2 (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_topx_lab6_prog2.log) <<<
+# 
+# >>> Running ex6_tb_topx_memfile (work_exp6.tb_top -GPROG="memfile") <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_topx_memfile.log -voptargs=""+acc"" work_exp6.tb_top -GPROG="memfile" 
+# Start time: 03:16:08 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.immext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# memfile: 16 instructions checked, 0 errors -> PASS
+# registers at the end (non-zero):
+#   $2 = 00000007
+#   $3 = 0000000c
+#   $4 = 00000001
+#   $5 = 0000000b
+#   $7 = 00000007
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(47)
+#    Time: 185 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# End time: 03:16:10 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex6_tb_topx_memfile (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_topx_memfile.log) <<<
+# 
+# >>> Running ex6_tb_lab8_top_exp6 (work_exp6.tb_lab8_top_exp6 ) <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_lab8_top_exp6.log -voptargs=""+acc"" work_exp6.tb_lab8_top_exp6 
+# Start time: 03:16:10 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_lab8_top_exp6(fast)
+# Loading work.lab8_top(fast)
+# Loading work.key_pulse(fast)
+# Loading work.tick_gen(fast)
+# Loading work.tick_gen(fast__1)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.immext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.imem(fast__1)
+# Loading work.dmem(fast)
+# Loading work.hex7seg(fast)
+# ok    PROG0 PASS LED = 00000001
+# ok    PROG0 mem word 21 (mem[84]) = 00000007
+# ok    PROG1 halted LED (j end) = 00000001
+# ok    PROG1 $t0 (R[8] ori zero-ext) = 00008001
+# ok    PROG1 $t1 (R[9]) = 000080f1
+# ok    PROG1 word 21 (mem[84]) = 0000000f
+# ok    PROG1 word 22 (mem[88]) = 000080f1
+# lab8_top_exp6: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_lab8_top_exp6.v(47)
+#    Time: 1914 ns  Iteration: 0  Instance: /tb_lab8_top_exp6
+# Break in Module tb_lab8_top_exp6 at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_lab8_top_exp6.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_lab8_top_exp6.v line 47
+# End time: 03:16:12 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex6_tb_lab8_top_exp6 (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_lab8_top_exp6.log) <<<
+# 
+# >>> Running ex6_tb_top_base_lab6_expected_fail (work_base.tb_top -GPROG="lab6_prog1") <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_top_base_lab6_expected_fail.log -voptargs=""+acc"" work_base.tb_top -GPROG="lab6_prog1" 
+# Start time: 03:16:13 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.signext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# ERROR cycle 7 pc=0000001c: regwrite (must be 0) = 0000000X, expected 00000000
+# ERROR cycle 7 pc=0000001c: memwrite = 0000000X, expected 00000000
+# ERROR cycle 8 pc=00000020: pc = 0XX000XX, expected 00000020
+# ERROR cycle 8 pc=00000020: instr = xxxxxxxx, expected 201e0010
+# ERROR cycle 8 pc=00000020: regwrite = 0000000X, expected 00000001
+# ERROR cycle 8 pc=00000020: write register = 000000Xx, expected 0000001e
+# ERROR cycle 8 pc=00000020: write value = xxxxxxxx, expected 00000010
+# ERROR cycle 8 pc=00000020: memwrite = 0000000X, expected 00000000
+# ERROR cycle 9 pc=00000024: pc = xxxxxxxx, expected 00000024
+# ERROR cycle 9 pc=00000024: instr = xxxxxxxx, expected 12b40001
+# ERROR cycle 9 pc=00000024: regwrite (must be 0) = 0000000X, expected 00000000
+# ERROR cycle 9 pc=00000024: memwrite = 0000000X, expected 00000000
+# too many errors - stopped
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(66)
+#    Time: 115 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 66
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 66
+# End time: 03:16:15 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex6_tb_top_base_lab6_expected_fail (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_top_base_lab6_expected_fail.log) <<<
+# 
+# >>> Running bonus_tb_controller_bonus (work_bonus.tb_controller_bonus ) <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/bonus_tb_controller_bonus.log -voptargs=""+acc"" work_bonus.tb_controller_bonus 
+# Start time: 03:16:15 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_controller_bonus(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# add   z=0 -> RW=1 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=010         ok
+# sub   z=0 -> RW=1 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=110         ok
+# and   z=0 -> RW=1 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=000         ok
+# or    z=0 -> RW=1 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=001         ok
+# slt   z=0 -> RW=1 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=111         ok
+# jr    z=0 -> RW=0 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=1 ZE=0 PS=0 ALU=010         ok
+# addi  z=0 -> RW=1 RD=0 AS=1 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=010         ok
+# slti  z=0 -> RW=1 RD=0 AS=1 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=111         ok
+# andi  z=0 -> RW=1 RD=0 AS=1 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=1 PS=0 ALU=000         ok
+# ori   z=0 -> RW=1 RD=0 AS=1 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=1 PS=0 ALU=001         ok
+# lw    z=0 -> RW=1 RD=0 AS=1 MW=0 MR=1 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=010         ok
+# sw    z=0 -> RW=0 RD=0 AS=1 MW=1 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=010         ok
+# beq   z=0 -> RW=0 RD=0 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=110         ok
+# beq   z=1 -> RW=0 RD=0 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=1 ALU=110         ok
+# bne   z=0 -> RW=0 RD=0 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=1 ALU=110         ok
+# bne   z=1 -> RW=0 RD=0 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=110         ok
+# j     z=0 -> RW=0 RD=0 AS=0 MW=0 MR=0 J=1 JAL=0 JR=0 ZE=0 PS=0 ALU=010         ok
+# jal   z=0 -> RW=1 RD=0 AS=0 MW=0 MR=0 J=1 JAL=1 JR=0 ZE=0 PS=0 ALU=010         ok
+# controller (Bonus): 18 rows, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_controller_bonus.v(50)
+#    Time: 18 ns  Iteration: 0  Instance: /tb_controller_bonus
+# Break in Module tb_controller_bonus at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_controller_bonus.v line 50
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_controller_bonus.v line 50
+# End time: 03:16:17 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed bonus_tb_controller_bonus (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/bonus_tb_controller_bonus.log) <<<
+# 
+# >>> Running bonus1_tb_top_andi_slti (work_bonus.tb_top -GPROG="bonus1_andi_slti") <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/bonus1_tb_top_andi_slti.log -voptargs=""+acc"" work_bonus.tb_top -GPROG="bonus1_andi_slti" 
+# Start time: 03:16:17 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.immext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# bonus1_andi_slti: 16 instructions checked, 0 errors -> PASS
+# registers at the end (non-zero):
+#   $8 = ffffffec
+#   $9 = 0000ffec
+#   $10 = 0000800c
+#   $11 = 00000001
+#   $14 = 00000001
+#   $15 = 00000007
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(47)
+#    Time: 185 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# End time: 03:16:19 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed bonus1_tb_top_andi_slti (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/bonus1_tb_top_andi_slti.log) <<<
+# 
+# >>> Running bonus3_tb_top_jal_jr (work_bonus.tb_top -GPROG="bonus3_jal_jr") <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/bonus3_tb_top_jal_jr.log -voptargs=""+acc"" work_bonus.tb_top -GPROG="bonus3_jal_jr" 
+# Start time: 03:16:20 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.immext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# bonus3_jal_jr: 101 instructions checked, 0 errors -> PASS
+# registers at the end (non-zero):
+#   $2 = 0000001e
+#   $4 = 00000001
+#   $8 = 00000081
+#   $9 = 00000007
+#   $16 = 00000063
+#   $29 = 000000f0
+#   $31 = 00000010
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(47)
+#    Time: 1035 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# End time: 03:16:22 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed bonus3_tb_top_jal_jr (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/bonus3_tb_top_jal_jr.log) <<<
+# 
+# >>> Running bonus_reg_memfile (work_bonus.tb_top -GPROG="memfile") <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/bonus_reg_memfile.log -voptargs=""+acc"" work_bonus.tb_top -GPROG="memfile" 
+# Start time: 03:16:22 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.immext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# memfile: 16 instructions checked, 0 errors -> PASS
+# registers at the end (non-zero):
+#   $2 = 00000007
+#   $3 = 0000000c
+#   $4 = 00000001
+#   $5 = 0000000b
+#   $7 = 00000007
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(47)
+#    Time: 185 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# End time: 03:16:24 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed bonus_reg_memfile (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/bonus_reg_memfile.log) <<<
+# 
+# >>> Running bonus_reg_fib (work_bonus.tb_top -GPROG="fib") <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/bonus_reg_fib.log -voptargs=""+acc"" work_bonus.tb_top -GPROG="fib" 
+# Start time: 03:16:24 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.immext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# fib: 119 instructions checked, 0 errors -> PASS
+# registers at the end (non-zero):
+#   $8 = 000003db
+#   $9 = 0000063d
+#   $10 = 0000063d
+#   $11 = 00000040
+#   $12 = 00000040
+#   $16 = 000003db
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(47)
+#    Time: 1215 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# End time: 03:16:27 on Dec 29,2026, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 1
+# >>> Completed bonus_reg_fib (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/bonus_reg_fib.log) <<<
+# 
+# >>> Running bonus_reg_test_ext (work_bonus.tb_top -GPROG="test_ext") <<<
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/bonus_reg_test_ext.log -voptargs=""+acc"" work_bonus.tb_top -GPROG="test_ext" 
+# Start time: 03:16:27 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.immext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# test_ext: 22 instructions checked, 0 errors -> PASS
+# registers at the end (non-zero):
+#   $8 = 00008001
+#   $9 = 000080f1
+#   $11 = 0000000f
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(47)
+#    Time: 245 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# End time: 03:16:29 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed bonus_reg_test_ext (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/bonus_reg_test_ext.log) <<<
+# ==================================================================
+#  ALL QUESTASIM REGRESSION RUNS COMPLETED. LOGS SAVED IN: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs
+# ==================================================================
+#  quit -f

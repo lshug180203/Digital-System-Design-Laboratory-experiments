@@ -1,0 +1,17 @@
+addr      machine    assembly
+00000000  2008ffec   addi $t0, $zero, -20          # $t0 = 0xffffffec (-20)
+00000004  3109ffff   andi $t1, $t0, 0xffff         # zero-ext: 0xffffffec & 0x0000ffff = 0x0000ffec (NOT 0xffffffec!)
+00000008  312a800f   andi $t2, $t1, 0x800f         # bit-15 set in mask: 0x0000ffec & 0x0000800f = 0x0000800c
+0000000c  290bfff6   slti $t3, $t0, -10            # signed: -20 < -10 -> 1 (requires sign-ext of 0xfff6)
+00000010  290cffe7   slti $t4, $t0, -25            # signed: -20 < -25 -> 0
+00000014  292dffff   slti $t5, $t1, -1             # +65516 < -1 -> 0 (signed compare!)
+00000018  280e0001   slti $t6, $zero, 1            # 0 < 1 -> 1
+0000001c  200f0005   addi $t7, $zero, 5            # $t7 = 5
+00000020  01eb7820   add  $t7, $t7, $t3            # $t7 = 6
+00000024  01ee7820   add  $t7, $t7, $t6            # $t7 = 7
+00000028  01ec7820   add  $t7, $t7, $t4            # $t7 = 7 (adds 0)
+0000002c  01ed7820   add  $t7, $t7, $t5            # $t7 = 7 (adds 0)
+00000030  ac090050   sw   $t1, 80($zero)           # mem[80] = 0x0000ffec
+00000034  ac0a0058   sw   $t2, 88($zero)           # mem[88] = 0x0000800c
+00000038  ac0f0054   sw   $t7, 84($zero)           # mem[84] = 7 (PASS condition)
+0000003c  0800000f   end:    j    end

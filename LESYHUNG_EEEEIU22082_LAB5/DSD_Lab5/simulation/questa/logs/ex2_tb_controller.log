@@ -1,0 +1,30 @@
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex2_tb_controller.log -voptargs=""+acc"" work_base.tb_controller 
+# Start time: 03:15:38 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_controller(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# add   zero=0 -> RegW=1 RegDst=1 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 PCSrc=0 ALUCtl=010         ok
+# sub   zero=0 -> RegW=1 RegDst=1 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 PCSrc=0 ALUCtl=110         ok
+# and   zero=0 -> RegW=1 RegDst=1 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 PCSrc=0 ALUCtl=000         ok
+# or    zero=0 -> RegW=1 RegDst=1 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 PCSrc=0 ALUCtl=001         ok
+# slt   zero=0 -> RegW=1 RegDst=1 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 PCSrc=0 ALUCtl=111         ok
+# addi  zero=0 -> RegW=1 RegDst=0 ALUSrc=1 MemW=0 MemtoReg=0 Jump=0 PCSrc=0 ALUCtl=010         ok
+# lw    zero=0 -> RegW=1 RegDst=0 ALUSrc=1 MemW=0 MemtoReg=1 Jump=0 PCSrc=0 ALUCtl=010         ok
+# sw    zero=0 -> RegW=0 RegDst=0 ALUSrc=1 MemW=1 MemtoReg=0 Jump=0 PCSrc=0 ALUCtl=010         ok
+# beq   zero=0 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 PCSrc=0 ALUCtl=110         ok
+# beq   zero=1 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 PCSrc=1 ALUCtl=110         ok
+# j     zero=0 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=1 PCSrc=0 ALUCtl=010         ok
+# controller: 11 rows, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller.v(43)
+#    Time: 11 ns  Iteration: 0  Instance: /tb_controller
+# Break in Module tb_controller at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller.v line 43
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller.v line 43
+# End time: 03:15:40 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex2_tb_controller (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex2_tb_controller.log) <<<
+# 
+# >>> Running ex3a_tb_fetch (work_base.tb_fetch ) <<<

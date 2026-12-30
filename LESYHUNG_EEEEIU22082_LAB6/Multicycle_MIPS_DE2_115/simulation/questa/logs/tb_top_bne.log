@@ -1,0 +1,35 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/waveforms/tb_top_bne.wlf "+cov" work.tb_top 
+# Start time: 22:37:36 on Dec 28,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-143) Recognized 1 FSM in module "maindec(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.mux2(fast__1)
+# Loading work.regfile(fast)
+# Loading work.signext(fast)
+# Loading work.sl2(fast)
+# Loading work.mux4(fast)
+# Loading work.alu(fast)
+# Loading work.mux3(fast)
+# Loading work.mem(fast)
+# Loading work.mips_monitor(fast)
+# 26 instructions, 97 cycles, CPI = 3.730
+# FSM coverage: state visits S0..S12:
+#  S0:27 S1:26 S2:3 S3:1 S4:1 S5:2 S6:11 S7:11 S8:2 S9:4 S10:4 S11:1 S12:5
+# baseline states covered 12/12, transitions covered 17/17
+# extended states covered 13/13, transitions covered 19/19
+# 0 errors -> PASS: all instructions work
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top.v(88)
+#    Time: 995 ns  Iteration: 1  Instance: /tb_top
+# Break in Task final_checks at C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top.v line 88
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top.v line 88

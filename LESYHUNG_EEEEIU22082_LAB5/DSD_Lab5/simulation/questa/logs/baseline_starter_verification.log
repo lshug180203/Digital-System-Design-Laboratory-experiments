@@ -1,0 +1,61 @@
+=== DSD Lab 5 Starter Code Baseline Verification (Unmodified Starter Files) ===
+Timestamp: 2026-12-29 00:35:37
+QuestaSim: Questa Intel Starter FPGA Edition-64 vsim 2024.3 Simulator 2024.09 Sep 10 2024
+Icarus:    Icarus Verilog version 12.0 (devel) (s20150603-1539-g2693dd32b)
+Python:    Python 3.14.7
+
+--- Part 1: QuestaSim 2024.3 Baseline Runs (all 24 run_all.sh targets) ---
+[tb_mux2] VSIM_OK (rc=0) | # ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1. || # mux2: 512 tests, 0 errors -> PASS || # Errors: 0, Warnings: 1
+[tb_adder] VSIM_OK (rc=0) | # ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1. || # adder: 1004 tests, 0 errors -> PASS || # Errors: 0, Warnings: 1
+[tb_signext] VSIM_OK (rc=0) | # ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1. || # signext/sl2: 0 errors -> PASS || # Errors: 0, Warnings: 1
+[tb_flopenr] VSIM_OK (rc=0) | # ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1. || # flopr/flopenr: 0 errors -> PASS || # Errors: 0, Warnings: 1
+[tb_regfile] VSIM_OK (rc=0) | # ERROR: wrote with we3=0 || # regfile: 33 errors -> FAIL || # Errors: 0, Warnings: 1
+[tb_alu] VSIM_OK (rc=0) | # ERROR #15: ctl=111 a=7fffffff b=80000000 -> xxxxxxxx z=z (expected 00000000 z=1) || # alu: 16 vectors, 16 errors -> FAIL || # Errors: 0, Warnings: 1
+[tb_aludec] VSIM_OK (rc=0) | # ERROR aluop=10 funct=101010 -> xxx (exp 111) || # aludec: 4 errors -> FAIL || # Errors: 0, Warnings: 1
+[tb_maindec] VSIM_OK (rc=0) | # op=000010 -> xxxxxxxxx  expected 0xxx0x1xx  ERROR || # maindec: 5 errors -> FAIL || # Errors: 0, Warnings: 1
+[tb_mem] VSIM_OK (rc=0) | # ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1. || # dmem: 0 errors -> PASS || # Errors: 0, Warnings: 1
+[tb_controller] VSIM_OK (rc=0) | # j     zero=0 -> RegW=x RegDst=x ALUSrc=x MemW=x MemtoReg=x Jump=x PCSrc=z ALUCtl=xxx  <-- ERROR || # controller: 11 rows, 11 errors -> FAIL || # Errors: 0, Warnings: 1
+[tb_fetch] VSIM_OK (rc=0) | # ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1. || #   9      0    0000001c  0064202a || # Errors: 0, Warnings: 1
+[tb_top_prog_b_alu] ELAB_FAIL (rc=12) | # Error loading design || Error loading design || # Errors: 1, Warnings: 1
+[tb_top_prog_c_mem] ELAB_FAIL (rc=12) | # Error loading design || Error loading design || # Errors: 1, Warnings: 1
+[tb_top_prog_d_branch] ELAB_FAIL (rc=12) | # Error loading design || Error loading design || # Errors: 1, Warnings: 1
+[tb_top_manual] VSIM_OK (rc=0) | # ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1. || # Timeout || # Errors: 0, Warnings: 1
+[tb_top_memfile] ELAB_FAIL (rc=12) | # Error loading design || Error loading design || # Errors: 1, Warnings: 1
+[tb_top_fib] ELAB_FAIL (rc=12) | # Error loading design || Error loading design || # Errors: 1, Warnings: 1
+[tb_lab8_top] VLOG_FAIL (rc=2) | ** Error: c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\board\lab8_top.v(82): Checker 'hex7seg' not found.  Instantiation 'h0' must be of a visible checker.
+[tb_controller_x] VSIM_OK (rc=0) | # j     zero=0 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=1 ZeroExt=0 PCSrc=z ALUCtl=010  <-- ERROR || # controller (Exp. 6): 11 rows, 11 errors -> FAIL || # Errors: 0, Warnings: 1
+[tb_topx_test_ext] VSIM_OK (rc=0) | # ERROR cycle 2 pc=00000008: memwrite = 0000000X, expected 00000000 || # too many errors - stopped || # Errors: 0, Warnings: 1
+[tb_topx_lab6_prog1] VSIM_OK (rc=0) | # ERROR cycle 2 pc=00000008: memwrite = 0000000X, expected 00000000 || # too many errors - stopped || # Errors: 0, Warnings: 1
+[tb_topx_lab6_prog2] VSIM_OK (rc=0) | # ERROR cycle 2 pc=00000008: memwrite = 0000000X, expected 00000000 || # too many errors - stopped || # Errors: 0, Warnings: 1
+[tb_topx_memfile] VSIM_OK (rc=0) | # ERROR cycle 2 pc=00000008: memwrite = 0000000X, expected 00000000 || # too many errors - stopped || # Errors: 0, Warnings: 1
+[tb_top_base_lab6] ELAB_FAIL (rc=12) | # Error loading design || Error loading design || # Errors: 1, Warnings: 1
+
+--- Part 2: Icarus Verilog 12.0 (-g2005 -Wall) Baseline Runs (all 24 run_all.sh targets) ---
+[tb_mux2] RUN (rc=0) | mux2: 512 tests, 0 errors -> PASS
+[tb_adder] RUN (rc=0) | adder: 1004 tests, 0 errors -> PASS
+[tb_signext] RUN (rc=0) | signext/sl2: 0 errors -> PASS
+[tb_flopenr] RUN (rc=0) | flopr/flopenr: 0 errors -> PASS
+[tb_regfile] RUN (rc=0) | ERROR: wrote with we3=0 || regfile: 33 errors -> FAIL
+[tb_alu] RUN (rc=0) | ERROR #15: ctl=111 a=7fffffff b=80000000 -> xxxxxxxx z=z (expected 00000000 z=1) || alu: 16 vectors, 16 errors -> FAIL
+[tb_aludec] RUN (rc=0) | ERROR aluop=10 funct=101010 -> xxx (exp 111) || aludec: 4 errors -> FAIL
+[tb_maindec] RUN (rc=0) | op=000010 -> xxxxxxxxx  expected 0xxx0x1xx  ERROR || maindec: 5 errors -> FAIL
+[tb_mem] RUN (rc=0) | dmem: 0 errors -> PASS
+[tb_controller] RUN (rc=0) | j     zero=0 -> RegW=x RegDst=x ALUSrc=x MemW=x MemtoReg=x Jump=x PCSrc=z ALUCtl=xxx  <-- ERROR || controller: 11 rows, 11 errors -> FAIL
+[tb_fetch] RUN (rc=0) |   9      0    0000001c  0064202a
+[tb_top_prog_b_alu] COMPILE_ELAB_FAIL (rc=3) | c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:21: warning: output port dataadr is coerced to inout. ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to bind wire/reg/memory `dut.mips.dp.rf.rf[i]' in `tb_top' ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to bind wire/reg/memory `dut.mips.dp.rf.rf[i]' in `tb_top' ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to elaborate condition expression. ; 3 error(s) during elaboration.
+[tb_top_prog_c_mem] COMPILE_ELAB_FAIL (rc=3) | c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:21: warning: output port dataadr is coerced to inout. ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to bind wire/reg/memory `dut.mips.dp.rf.rf[i]' in `tb_top' ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to bind wire/reg/memory `dut.mips.dp.rf.rf[i]' in `tb_top' ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to elaborate condition expression. ; 3 error(s) during elaboration.
+[tb_top_prog_d_branch] COMPILE_ELAB_FAIL (rc=3) | c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:21: warning: output port dataadr is coerced to inout. ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to bind wire/reg/memory `dut.mips.dp.rf.rf[i]' in `tb_top' ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to bind wire/reg/memory `dut.mips.dp.rf.rf[i]' in `tb_top' ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to elaborate condition expression. ; 3 error(s) during elaboration.
+[tb_top_manual] RUN (rc=0) | Timeout [WARN: c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top_manual.v:10: warning: output port dataadr is coerced to inout.]
+[tb_top_memfile] COMPILE_ELAB_FAIL (rc=3) | c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:21: warning: output port dataadr is coerced to inout. ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to bind wire/reg/memory `dut.mips.dp.rf.rf[i]' in `tb_top' ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to bind wire/reg/memory `dut.mips.dp.rf.rf[i]' in `tb_top' ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to elaborate condition expression. ; 3 error(s) during elaboration.
+[tb_top_fib] COMPILE_ELAB_FAIL (rc=3) | c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:21: warning: output port dataadr is coerced to inout. ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to bind wire/reg/memory `dut.mips.dp.rf.rf[i]' in `tb_top' ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to bind wire/reg/memory `dut.mips.dp.rf.rf[i]' in `tb_top' ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to elaborate condition expression. ; 3 error(s) during elaboration.
+[tb_lab8_top] COMPILE_ELAB_FAIL (rc=2) | c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\board\lab8_top.v:56: warning: implicit definition of wire 'en'. ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\board\lab8_top.v:82: syntax error ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\board\lab8_top.v:82: error: malformed statement
+[tb_controller_x] RUN (rc=0) | j     zero=0 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=1 ZeroExt=0 PCSrc=z ALUCtl=010  <-- ERROR || controller (Exp. 6): 11 rows, 11 errors -> FAIL
+[tb_topx_test_ext] RUN (rc=0) | ERROR cycle 2 pc=00000008: memwrite = 0000000X, expected 00000000 || too many errors - stopped [WARN: c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\exp6\mips.v:25: warning: output port writedata is coerced to inout. ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\rtl\top.v:12: warning: output port writedata is coerced to inout. ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:20: warning: output port writedata is coerced to inout.]
+[tb_topx_lab6_prog1] RUN (rc=0) | ERROR cycle 2 pc=00000008: memwrite = 0000000X, expected 00000000 || too many errors - stopped [WARN: c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\exp6\mips.v:25: warning: output port writedata is coerced to inout. ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\rtl\top.v:12: warning: output port writedata is coerced to inout. ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:20: warning: output port writedata is coerced to inout.]
+[tb_topx_lab6_prog2] RUN (rc=0) | ERROR cycle 2 pc=00000008: memwrite = 0000000X, expected 00000000 || too many errors - stopped [WARN: c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\exp6\mips.v:25: warning: output port writedata is coerced to inout. ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\rtl\top.v:12: warning: output port writedata is coerced to inout. ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:20: warning: output port writedata is coerced to inout.]
+[tb_topx_memfile] RUN (rc=0) | ERROR cycle 2 pc=00000008: memwrite = 0000000X, expected 00000000 || too many errors - stopped [WARN: c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\exp6\mips.v:25: warning: output port writedata is coerced to inout. ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\rtl\top.v:12: warning: output port writedata is coerced to inout. ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:20: warning: output port writedata is coerced to inout.]
+[tb_top_base_lab6] COMPILE_ELAB_FAIL (rc=3) | c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:21: warning: output port dataadr is coerced to inout. ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to bind wire/reg/memory `dut.mips.dp.rf.rf[i]' in `tb_top' ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to bind wire/reg/memory `dut.mips.dp.rf.rf[i]' in `tb_top' ; c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_top.v:45: error: Unable to elaborate condition expression. ; 3 error(s) during elaboration.
+
+--- Part 3: Backup Integrity Check (SHA-256 against DSD_Lab5_student_files.zip) ---
+original_backup/ files checked: 118, Differences: 0 (100% UNMODIFIED)
+lab8/ working files checked:    117, Differences: 0 (100% UNMODIFIED)

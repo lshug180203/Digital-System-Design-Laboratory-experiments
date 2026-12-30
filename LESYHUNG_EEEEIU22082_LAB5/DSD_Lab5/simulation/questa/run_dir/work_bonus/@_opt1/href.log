@@ -1,0 +1,12 @@
+BEGIN 1:mips:fast:work_bonus
+    pc :  1:tb_top:fast:work_bonus
+    instr :  1:tb_top:fast:work_bonus
+END 
+BEGIN 1:regfile:fast:work_bonus
+    rf :  1:tb_top:fast:work_bonus
+END 
+BEGIN 1:datapath:fast:work_bonus
+    writereg :  1:tb_top:fast:work_bonus
+    regwrite :  1:tb_top:fast:work_bonus
+    result :  1:tb_top:fast:work_bonus
+END 

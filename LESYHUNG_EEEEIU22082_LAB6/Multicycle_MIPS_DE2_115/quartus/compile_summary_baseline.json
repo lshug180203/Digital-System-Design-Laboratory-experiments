@@ -1,0 +1,1433 @@
+{
+  "info": {
+    "status": "ok",
+    "project_name": "multicycle_mips_de2_115",
+    "project_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\multicycle_mips_de2_115.qpf",
+    "revision": "multicycle_mips_de2_115",
+    "settings_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\multicycle_mips_de2_115.qsf",
+    "top_level_entity": "top_de2_115",
+    "family": "Cyclone IV E",
+    "device": "EP4CE115F29C7",
+    "quartus_version_created": "24.1STD.0",
+    "last_quartus_version": null,
+    "output_directory": "output_files",
+    "source_files": [
+      {
+        "type": "SDC_FILE",
+        "kind": "sdc",
+        "path": "de2_115.sdc",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\de2_115.sdc"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../src/mux2.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\src\\mux2.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../src/mux3.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\src\\mux3.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../src/mux4.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\src\\mux4.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../src/signext.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\src\\signext.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../src/sl2.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\src\\sl2.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../src/flopr.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\src\\flopr.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../src/flopenr.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\src\\flopenr.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../src/alu.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\src\\alu.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../src/aludec.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\src\\aludec.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../src/maindec.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\src\\maindec.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../fpga/regfile_dbg.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\fpga\\regfile_dbg.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../fpga/mem_dbg.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\fpga\\mem_dbg.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../fpga/datapath_dbg.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\fpga\\datapath_dbg.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../fpga/mips_dbg.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\fpga\\mips_dbg.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../fpga/debounce.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\fpga\\debounce.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../fpga/hex7seg.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\fpga\\hex7seg.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../fpga/cpu_board.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\fpga\\cpu_board.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../fpga/top_de2_115.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\fpga\\top_de2_115.v"
+      }
+    ],
+    "source_file_missing": [],
+    "sourced_tcl_scripts": [],
+    "pin_assignment_count": 106,
+    "pin_assignments": [
+      {
+        "pin": "PIN_Y2",
+        "signal": "CLOCK_50"
+      },
+      {
+        "pin": "PIN_M23",
+        "signal": "KEY[0]"
+      },
+      {
+        "pin": "PIN_M21",
+        "signal": "KEY[1]"
+      },
+      {
+        "pin": "PIN_N21",
+        "signal": "KEY[2]"
+      },
+      {
+        "pin": "PIN_R24",
+        "signal": "KEY[3]"
+      },
+      {
+        "pin": "PIN_AB28",
+        "signal": "SW[0]"
+      },
+      {
+        "pin": "PIN_AC28",
+        "signal": "SW[1]"
+      },
+      {
+        "pin": "PIN_AC27",
+        "signal": "SW[2]"
+      },
+      {
+        "pin": "PIN_AD27",
+        "signal": "SW[3]"
+      },
+      {
+        "pin": "PIN_AB27",
+        "signal": "SW[4]"
+      },
+      {
+        "pin": "PIN_AC26",
+        "signal": "SW[5]"
+      },
+      {
+        "pin": "PIN_AD26",
+        "signal": "SW[6]"
+      },
+      {
+        "pin": "PIN_AB26",
+        "signal": "SW[7]"
+      },
+      {
+        "pin": "PIN_AC25",
+        "signal": "SW[8]"
+      },
+      {
+        "pin": "PIN_AB25",
+        "signal": "SW[9]"
+      },
+      {
+        "pin": "PIN_AC24",
+        "signal": "SW[10]"
+      },
+      {
+        "pin": "PIN_AB24",
+        "signal": "SW[11]"
+      },
+      {
+        "pin": "PIN_AB23",
+        "signal": "SW[12]"
+      },
+      {
+        "pin": "PIN_AA24",
+        "signal": "SW[13]"
+      },
+      {
+        "pin": "PIN_AA23",
+        "signal": "SW[14]"
+      },
+      {
+        "pin": "PIN_AA22",
+        "signal": "SW[15]"
+      },
+      {
+        "pin": "PIN_Y24",
+        "signal": "SW[16]"
+      },
+      {
+        "pin": "PIN_Y23",
+        "signal": "SW[17]"
+      },
+      {
+        "pin": "PIN_G19",
+        "signal": "LEDR[0]"
+      },
+      {
+        "pin": "PIN_F19",
+        "signal": "LEDR[1]"
+      },
+      {
+        "pin": "PIN_E19",
+        "signal": "LEDR[2]"
+      },
+      {
+        "pin": "PIN_F21",
+        "signal": "LEDR[3]"
+      },
+      {
+        "pin": "PIN_F18",
+        "signal": "LEDR[4]"
+      },
+      {
+        "pin": "PIN_E18",
+        "signal": "LEDR[5]"
+      },
+      {
+        "pin": "PIN_J19",
+        "signal": "LEDR[6]"
+      },
+      {
+        "pin": "PIN_H19",
+        "signal": "LEDR[7]"
+      },
+      {
+        "pin": "PIN_J17",
+        "signal": "LEDR[8]"
+      },
+      {
+        "pin": "PIN_G17",
+        "signal": "LEDR[9]"
+      },
+      {
+        "pin": "PIN_J15",
+        "signal": "LEDR[10]"
+      },
+      {
+        "pin": "PIN_H16",
+        "signal": "LEDR[11]"
+      },
+      {
+        "pin": "PIN_J16",
+        "signal": "LEDR[12]"
+      },
+      {
+        "pin": "PIN_H17",
+        "signal": "LEDR[13]"
+      },
+      {
+        "pin": "PIN_F15",
+        "signal": "LEDR[14]"
+      },
+      {
+        "pin": "PIN_G15",
+        "signal": "LEDR[15]"
+      },
+      {
+        "pin": "PIN_G16",
+        "signal": "LEDR[16]"
+      },
+      {
+        "pin": "PIN_H15",
+        "signal": "LEDR[17]"
+      },
+      {
+        "pin": "PIN_E21",
+        "signal": "LEDG[0]"
+      },
+      {
+        "pin": "PIN_E22",
+        "signal": "LEDG[1]"
+      },
+      {
+        "pin": "PIN_E25",
+        "signal": "LEDG[2]"
+      },
+      {
+        "pin": "PIN_E24",
+        "signal": "LEDG[3]"
+      },
+      {
+        "pin": "PIN_H21",
+        "signal": "LEDG[4]"
+      },
+      {
+        "pin": "PIN_G20",
+        "signal": "LEDG[5]"
+      },
+      {
+        "pin": "PIN_G22",
+        "signal": "LEDG[6]"
+      },
+      {
+        "pin": "PIN_G21",
+        "signal": "LEDG[7]"
+      },
+      {
+        "pin": "PIN_F17",
+        "signal": "LEDG[8]"
+      },
+      {
+        "pin": "PIN_G18",
+        "signal": "HEX0[0]"
+      },
+      {
+        "pin": "PIN_F22",
+        "signal": "HEX0[1]"
+      },
+      {
+        "pin": "PIN_E17",
+        "signal": "HEX0[2]"
+      },
+      {
+        "pin": "PIN_L26",
+        "signal": "HEX0[3]"
+      },
+      {
+        "pin": "PIN_L25",
+        "signal": "HEX0[4]"
+      },
+      {
+        "pin": "PIN_J22",
+        "signal": "HEX0[5]"
+      },
+      {
+        "pin": "PIN_H22",
+        "signal": "HEX0[6]"
+      },
+      {
+        "pin": "PIN_M24",
+        "signal": "HEX1[0]"
+      },
+      {
+        "pin": "PIN_Y22",
+        "signal": "HEX1[1]"
+      },
+      {
+        "pin": "PIN_W21",
+        "signal": "HEX1[2]"
+      },
+      {
+        "pin": "PIN_W22",
+        "signal": "HEX1[3]"
+      },
+      {
+        "pin": "PIN_W25",
+        "signal": "HEX1[4]"
+      },
+      {
+        "pin": "PIN_U23",
+        "signal": "HEX1[5]"
+      },
+      {
+        "pin": "PIN_U24",
+        "signal": "HEX1[6]"
+      },
+      {
+        "pin": "PIN_AA25",
+        "signal": "HEX2[0]"
+      },
+      {
+        "pin": "PIN_AA26",
+        "signal": "HEX2[1]"
+      },
+      {
+        "pin": "PIN_Y25",
+        "signal": "HEX2[2]"
+      },
+      {
+        "pin": "PIN_W26",
+        "signal": "HEX2[3]"
+      },
+      {
+        "pin": "PIN_Y26",
+        "signal": "HEX2[4]"
+      },
+      {
+        "pin": "PIN_W27",
+        "signal": "HEX2[5]"
+      },
+      {
+        "pin": "PIN_W28",
+        "signal": "HEX2[6]"
+      },
+      {
+        "pin": "PIN_V21",
+        "signal": "HEX3[0]"
+      },
+      {
+        "pin": "PIN_U21",
+        "signal": "HEX3[1]"
+      },
+      {
+        "pin": "PIN_AB20",
+        "signal": "HEX3[2]"
+      },
+      {
+        "pin": "PIN_AA21",
+        "signal": "HEX3[3]"
+      },
+      {
+        "pin": "PIN_AD24",
+        "signal": "HEX3[4]"
+      },
+      {
+        "pin": "PIN_AF23",
+        "signal": "HEX3[5]"
+      },
+      {
+        "pin": "PIN_Y19",
+        "signal": "HEX3[6]"
+      },
+      {
+        "pin": "PIN_AB19",
+        "signal": "HEX4[0]"
+      },
+      {
+        "pin": "PIN_AA19",
+        "signal": "HEX4[1]"
+      },
+      {
+        "pin": "PIN_AG21",
+        "signal": "HEX4[2]"
+      },
+      {
+        "pin": "PIN_AH21",
+        "signal": "HEX4[3]"
+      },
+      {
+        "pin": "PIN_AE19",
+        "signal": "HEX4[4]"
+      },
+      {
+        "pin": "PIN_AF19",
+        "signal": "HEX4[5]"
+      },
+      {
+        "pin": "PIN_AE18",
+        "signal": "HEX4[6]"
+      },
+      {
+        "pin": "PIN_AD18",
+        "signal": "HEX5[0]"
+      },
+      {
+        "pin": "PIN_AC18",
+        "signal": "HEX5[1]"
+      },
+      {
+        "pin": "PIN_AB18",
+        "signal": "HEX5[2]"
+      },
+      {
+        "pin": "PIN_AH19",
+        "signal": "HEX5[3]"
+      },
+      {
+        "pin": "PIN_AG19",
+        "signal": "HEX5[4]"
+      },
+      {
+        "pin": "PIN_AF18",
+        "signal": "HEX5[5]"
+      },
+      {
+        "pin": "PIN_AH18",
+        "signal": "HEX5[6]"
+      },
+      {
+        "pin": "PIN_AA17",
+        "signal": "HEX6[0]"
+      },
+      {
+        "pin": "PIN_AB16",
+        "signal": "HEX6[1]"
+      },
+      {
+        "pin": "PIN_AA16",
+        "signal": "HEX6[2]"
+      },
+      {
+        "pin": "PIN_AB17",
+        "signal": "HEX6[3]"
+      },
+      {
+        "pin": "PIN_AB15",
+        "signal": "HEX6[4]"
+      },
+      {
+        "pin": "PIN_AA15",
+        "signal": "HEX6[5]"
+      },
+      {
+        "pin": "PIN_AC17",
+        "signal": "HEX6[6]"
+      },
+      {
+        "pin": "PIN_AD17",
+        "signal": "HEX7[0]"
+      },
+      {
+        "pin": "PIN_AE17",
+        "signal": "HEX7[1]"
+      },
+      {
+        "pin": "PIN_AG17",
+        "signal": "HEX7[2]"
+      },
+      {
+        "pin": "PIN_AH17",
+        "signal": "HEX7[3]"
+      },
+      {
+        "pin": "PIN_AF17",
+        "signal": "HEX7[4]"
+      },
+      {
+        "pin": "PIN_AG18",
+        "signal": "HEX7[5]"
+      },
+      {
+        "pin": "PIN_AA14",
+        "signal": "HEX7[6]"
+      }
+    ],
+    "pin_conflicts": [],
+    "io_standards": {},
+    "clock_assignments": {
+      "sdc_clocks": [
+        {
+          "sdc": "de2_115.sdc",
+          "create_clock": [
+            {
+              "name": "CLOCK_50",
+              "period_ns": 20.0,
+              "frequency_mhz": 50.0,
+              "port": "CLOCK_50"
+            }
+          ],
+          "create_generated_clock": [],
+          "derive_pll_clocks": false,
+          "other_constraints": [
+            "derive_clock_uncertainty"
+          ]
+        }
+      ],
+      "fmax_requirements": []
+    },
+    "ip_references": [],
+    "megafunction_instances_detected": {},
+    "other_global_assignments": {
+      "FAMILY": "Cyclone IV E",
+      "DEVICE": "EP4CE115F29C7",
+      "TOP_LEVEL_ENTITY": "top_de2_115",
+      "ORIGINAL_QUARTUS_VERSION": "24.1STD.0",
+      "PROJECT_OUTPUT_DIRECTORY": "output_files",
+      "MIN_CORE_JUNCTION_TEMP": "0",
+      "MAX_CORE_JUNCTION_TEMP": "85",
+      "ERROR_CHECK_FREQUENCY_DIVISOR": "1",
+      "RESERVE_ALL_UNUSED_PINS": "AS INPUT TRI-STATED"
+    }
+  },
+  "compile": {
+    "status": "success",
+    "stage": "compile",
+    "project": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\multicycle_mips_de2_115.qpf",
+    "revision": "multicycle_mips_de2_115",
+    "quartus": {
+      "edition": "Lite",
+      "version": "24.1std.0",
+      "build": "1077"
+    },
+    "command": [
+      "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_sh.exe",
+      "--flow",
+      "compile",
+      "multicycle_mips_de2_115",
+      "-c",
+      "multicycle_mips_de2_115"
+    ],
+    "return_code": 0,
+    "duration_s": 42.25,
+    "process_error": null,
+    "quartus_reported": {
+      "summary_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.flow.rpt",
+      "status_text": "Successful - Mon Dec 28 22:08:12 2026",
+      "result_line": {
+        "outcome": "successful",
+        "errors": 0,
+        "warnings": 51
+      }
+    },
+    "error_count": 0,
+    "warning_count": 51,
+    "critical_warning_count": 0,
+    "errors": [],
+    "critical_warnings": [],
+    "warnings": [
+      {
+        "severity": "Warning",
+        "id": 18236,
+        "message": "Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.",
+        "file": null,
+        "line": null,
+        "count": 4
+      },
+      {
+        "severity": "Warning",
+        "id": 10850,
+        "message": "Verilog HDL warning at mem_dbg.v(12): number of words (19) in memory file does not match the number of elements in the address range [0:63] File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/mem_dbg.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/mem_dbg.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 19016,
+        "message": "Clock multiplexers are found and protected",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 19017,
+        "message": "Found clock multiplexer cpu_board:board|cpu_clk File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/cpu_board.v Line: 18",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/cpu_board.v",
+        "line": 18,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 276020,
+        "message": "Inferred RAM node \"cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|rf_rtl_0\" from synchronous design logic.  Pass-through logic has been added to match the read-during-write behavior of the original design.",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 276020,
+        "message": "Inferred RAM node \"cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|rf_rtl_1\" from synchronous design logic.  Pass-through logic has been added to match the read-during-write behavior of the original design.",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 127007,
+        "message": "Memory Initialization File or Hexadecimal (Intel-Format) File \"C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/quartus/db/multicycle_mips_de2_115.ram0_mem_dbg_23bb6ba3.hdl.mif\" contains \"don't care\" values -- overwriting them with 0s",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13024,
+        "message": "Output pins are stuck at VCC or GND",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[4]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[5]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[6]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[10]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[11]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[12]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[13]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[14]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[15]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[16]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[17]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 21074,
+        "message": "Design contains 9 input pin(s) that do not drive logic",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"SW[8]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 8,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"SW[10]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 8,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"SW[11]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 8,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"SW[12]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 8,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"SW[13]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 8,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"SW[14]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 8,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"SW[15]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 8,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"SW[16]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 8,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"SW[17]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v",
+        "line": 8,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 292013,
+        "message": "Feature LogicLock is only available with a valid subscription license. You can purchase a software subscription to gain full access to this feature.",
+        "file": null,
+        "line": null,
+        "count": 1
+      }
+    ],
+    "messages_truncated": true,
+    "output_files": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.asm.rpt",
+        "bytes": 5225
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.fit.rpt",
+        "bytes": 547710
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.fit.smsg",
+        "bytes": 703
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.fit.summary",
+        "bytes": 653
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.flow.rpt",
+        "bytes": 7612
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.jdi",
+        "bytes": 243
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.map.rpt",
+        "bytes": 121570
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.map.smsg",
+        "bytes": 752
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.map.summary",
+        "bytes": 503
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.pin",
+        "bytes": 92422
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.sld",
+        "bytes": 21
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.sof",
+        "bytes": 3541784
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.sta.rpt",
+        "bytes": 344741
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.sta.summary",
+        "bytes": 969
+      }
+    ],
+    "report_locations": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.asm.rpt",
+        "bytes": 5225
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.fit.rpt",
+        "bytes": 547710
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.fit.smsg",
+        "bytes": 703
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.fit.summary",
+        "bytes": 653
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.flow.rpt",
+        "bytes": 7612
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.jdi",
+        "bytes": 243
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.map.rpt",
+        "bytes": 121570
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.map.smsg",
+        "bytes": 752
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.map.summary",
+        "bytes": 503
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.pin",
+        "bytes": 92422
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.sof",
+        "bytes": 3541784
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.sta.rpt",
+        "bytes": 344741
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.sta.summary",
+        "bytes": 969
+      }
+    ],
+    "output_directory": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files",
+    "full_log_file": "C:\\Users\\ADMIN\\AppData\\Local\\quartus-fpga-assistant\\logs\\20261228-220816-quartus_compile-19200.log",
+    "stdout_tail": "  9.640               0.000 CLOCK_50 \r\nInfo (332114): Report Metastability: Found 2 synchronizer chains.\r\n    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.\r\n    Info (332114): Number of Synchronizer Chains Found: 2\r\n    Info (332114): Shortest Synchronizer Chain: 2 Registers\r\n    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000\r\n    Info (332114): Worst Case Available Settling Time: 36.506 ns\r\nInfo: Analyzing Fast 1200mV 0C Model\r\nWarning (332060): Node: SW[9] was determined to be a clock but was found without an associated clock assignment.\r\n    Info (13166): Register cpu_board:board|mips_dbg:cpu|maindec:md|state[0] is being clocked by SW[9]\r\nInfo (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.\r\nInfo (332146): Worst-case setup slack is 17.812\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):    17.812               0.000 CLOCK_50 \r\nInfo (332146): Worst-case hold slack is 0.183\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     0.183               0.000 CLOCK_50 \r\nInfo (332140): No Recovery paths to report\r\nInfo (332140): No Removal paths to report\r\nInfo (332146): Worst-case minimum pulse width slack is 9.437\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     9.437               0.000 CLOCK_50 \r\nInfo (332114): Report Metastability: Found 2 synchronizer chains.\r\n    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.\r\n    Info (332114): Number of Synchronizer Chains Found: 2\r\n    Info (332114): Shortest Synchronizer Chain: 2 Registers\r\n    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000\r\n    Info (332114): Worst Case Available Settling Time: 38.111 ns\r\nInfo (332102): Design is not fully constrained for setup requirements\r\nInfo (332102): Design is not fully constrained for hold requirements\r\nInfo: Quartus Prime Timing Analyzer was successful. 0 errors, 4 warnings\r\n    Info: Peak virtual memory: 5077 megabytes\r\n    Info: Processing ended: Mon Dec 28 22:08:15 2026\r\n    Info: Elapsed time: 00:00:03\r\n    Info: Total CPU time (on all processors): 00:00:03\r\nInfo (293000): Quartus Prime Full Compilation was successful. 0 errors, 51 warnings\r\nInfo (23030): Evaluation of Tcl script c:/altera_lite/24.1std/quartus/common/tcl/internal/qsh_flow.tcl was successful\r\nInfo: Quartus Prime Shell was successful. 0 errors, 51 warnings\r\n    Info: Peak virtual memory: 4794 megabytes\r\n    Info: Processing ended: Mon Dec 28 22:08:16 2026\r\n    Info: Elapsed time: 00:00:42\r\n    Info: Total CPU time (on all processors): 00:00:01\r\n",
+    "stderr": "",
+    "resource_usage_after_fit": {
+      "Total logic elements": "4,926 / 114,480 ( 4 % )",
+      "Total combinational functions": "3,765 / 114,480 ( 3 % )",
+      "Dedicated logic registers": "3,521 / 114,480 ( 3 % )",
+      "Total registers": "3521",
+      "Total pins": "95 / 529 ( 18 % )",
+      "Total virtual pins": "0",
+      "Total memory bits": "2,048 / 3,981,312 ( < 1 % )",
+      "Embedded Multiplier 9-bit elements": "0 / 532 ( 0 % )",
+      "Total PLLs": "0 / 4 ( 0 % )"
+    },
+    "timing_summary_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.sta.summary",
+    "next_steps": [
+      "quartus_timing for the timing report",
+      "quartus_read_reports for details",
+      "quartus_error_analyzer if status is 'failed'"
+    ]
+  },
+  "timing": {
+    "status": "success",
+    "stage": "sta",
+    "project": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\multicycle_mips_de2_115.qpf",
+    "revision": "multicycle_mips_de2_115",
+    "quartus": {
+      "edition": "Lite",
+      "version": "24.1std.0",
+      "build": "1077"
+    },
+    "command": [
+      "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_sta.exe",
+      "multicycle_mips_de2_115",
+      "--rev=multicycle_mips_de2_115"
+    ],
+    "return_code": 0,
+    "duration_s": 2.34,
+    "process_error": null,
+    "quartus_reported": {
+      "summary_file": null,
+      "status_text": null,
+      "result_line": {
+        "outcome": "successful",
+        "errors": 0,
+        "warnings": 4
+      }
+    },
+    "error_count": 0,
+    "warning_count": 4,
+    "critical_warning_count": 0,
+    "errors": [],
+    "critical_warnings": [],
+    "warnings": [
+      {
+        "severity": "Warning",
+        "id": 18236,
+        "message": "Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 332060,
+        "message": "Node: SW[9] was determined to be a clock but was found without an associated clock assignment.",
+        "file": null,
+        "line": null,
+        "count": 3
+      }
+    ],
+    "messages_truncated": false,
+    "output_files": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.flow.rpt",
+        "bytes": 7893
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.sta.rpt",
+        "bytes": 345589
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.sta.summary",
+        "bytes": 969
+      }
+    ],
+    "report_locations": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.asm.rpt",
+        "bytes": 5225
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.fit.rpt",
+        "bytes": 547710
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.fit.smsg",
+        "bytes": 703
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.fit.summary",
+        "bytes": 653
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.flow.rpt",
+        "bytes": 7893
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.jdi",
+        "bytes": 243
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.map.rpt",
+        "bytes": 121570
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.map.smsg",
+        "bytes": 752
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.map.summary",
+        "bytes": 503
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.pin",
+        "bytes": 92422
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.sof",
+        "bytes": 3541784
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.sta.rpt",
+        "bytes": 345589
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.sta.summary",
+        "bytes": 969
+      }
+    ],
+    "output_directory": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files",
+    "full_log_file": "C:\\Users\\ADMIN\\AppData\\Local\\quartus-fpga-assistant\\logs\\20261228-220818-quartus_sta-19200.log",
+    "stdout_tail": "       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     0.356               0.000 CLOCK_50 \r\nInfo (332140): No Recovery paths to report\r\nInfo (332140): No Removal paths to report\r\nInfo (332146): Worst-case minimum pulse width slack is 9.640\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     9.640               0.000 CLOCK_50 \r\nInfo (332114): Report Metastability: Found 2 synchronizer chains.\r\n    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.\r\n    Info (332114): Number of Synchronizer Chains Found: 2\r\n    Info (332114): Shortest Synchronizer Chain: 2 Registers\r\n    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000\r\n    Info (332114): Worst Case Available Settling Time: 36.506 ns\r\nInfo: Analyzing Fast 1200mV 0C Model\r\nWarning (332060): Node: SW[9] was determined to be a clock but was found without an associated clock assignment.\r\n    Info (13166): Register cpu_board:board|mips_dbg:cpu|maindec:md|state[0] is being clocked by SW[9]\r\nInfo (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.\r\nInfo (332146): Worst-case setup slack is 17.812\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):    17.812               0.000 CLOCK_50 \r\nInfo (332146): Worst-case hold slack is 0.183\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     0.183               0.000 CLOCK_50 \r\nInfo (332140): No Recovery paths to report\r\nInfo (332140): No Removal paths to report\r\nInfo (332146): Worst-case minimum pulse width slack is 9.437\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     9.437               0.000 CLOCK_50 \r\nInfo (332114): Report Metastability: Found 2 synchronizer chains.\r\n    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.\r\n    Info (332114): Number of Synchronizer Chains Found: 2\r\n    Info (332114): Shortest Synchronizer Chain: 2 Registers\r\n    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000\r\n    Info (332114): Worst Case Available Settling Time: 38.111 ns\r\nInfo (332102): Design is not fully constrained for setup requirements\r\nInfo (332102): Design is not fully constrained for hold requirements\r\nInfo: Quartus Prime Timing Analyzer was successful. 0 errors, 4 warnings\r\n    Info: Peak virtual memory: 4921 megabytes\r\n    Info: Processing ended: Mon Dec 28 22:08:18 2026\r\n    Info: Elapsed time: 00:00:02\r\n    Info: Total CPU time (on all processors): 00:00:02\r\n",
+    "stderr": "",
+    "timing": {
+      "report_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.sta.rpt",
+      "summary_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files\\multicycle_mips_de2_115.sta.summary",
+      "clocks": [
+        {
+          "Clock Name": "CLOCK_50",
+          "Type": "Base",
+          "Period": "20.000",
+          "Frequency": "50.0 MHz",
+          "Rise": "0.000",
+          "Fall": "10.000",
+          "Duty Cycle": "",
+          "Divide by": "",
+          "Multiply by": "",
+          "Phase": "",
+          "Offset": "",
+          "Edge List": "",
+          "Edge Shift": "",
+          "Inverted": "",
+          "Master": "",
+          "Source": "",
+          "Targets": "{ CLOCK_50 }"
+        }
+      ],
+      "fmax": [
+        {
+          "model": "Slow 1200mV 85C",
+          "fmax_mhz": 237.14,
+          "restricted_fmax_mhz": 237.14,
+          "clock": "CLOCK_50",
+          "note": ""
+        },
+        {
+          "model": "Slow 1200mV 0C",
+          "fmax_mhz": 268.1,
+          "restricted_fmax_mhz": 250.0,
+          "clock": "CLOCK_50",
+          "note": "limit due to minimum period restriction (max I/O toggle rate)"
+        }
+      ],
+      "slack_summary": [
+        {
+          "type": "Slow 1200mV 85C Model Setup 'CLOCK_50'",
+          "slack_ns": 15.783,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 85C",
+          "analysis": "Setup",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 85C Model Hold 'CLOCK_50'",
+          "slack_ns": 0.404,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 85C",
+          "analysis": "Hold",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 85C Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 9.662,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 85C",
+          "analysis": "Minimum Pulse Width",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 0C Model Setup 'CLOCK_50'",
+          "slack_ns": 16.27,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 0C",
+          "analysis": "Setup",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 0C Model Hold 'CLOCK_50'",
+          "slack_ns": 0.356,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 0C",
+          "analysis": "Hold",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 9.64,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 0C",
+          "analysis": "Minimum Pulse Width",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Fast 1200mV 0C Model Setup 'CLOCK_50'",
+          "slack_ns": 17.812,
+          "tns_ns": 0.0,
+          "model": "Fast 1200mV 0C",
+          "analysis": "Setup",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Fast 1200mV 0C Model Hold 'CLOCK_50'",
+          "slack_ns": 0.183,
+          "tns_ns": 0.0,
+          "model": "Fast 1200mV 0C",
+          "analysis": "Hold",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Fast 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 9.437,
+          "tns_ns": 0.0,
+          "model": "Fast 1200mV 0C",
+          "analysis": "Minimum Pulse Width",
+          "clock": "CLOCK_50"
+        }
+      ],
+      "worst_setup_slack_ns": 15.783,
+      "worst_hold_slack_ns": 0.183,
+      "timing_met": true,
+      "unconstrained_paths": [
+        [
+          "Illegal Clocks",
+          "0",
+          "0"
+        ],
+        [
+          "Unconstrained Clocks",
+          "1",
+          "1"
+        ],
+        [
+          "Unconstrained Input Ports",
+          "11",
+          "11"
+        ],
+        [
+          "Unconstrained Input Port Paths",
+          "451",
+          "451"
+        ],
+        [
+          "Unconstrained Output Ports",
+          "63",
+          "63"
+        ],
+        [
+          "Unconstrained Output Port Paths",
+          "16139",
+          "16139"
+        ]
+      ],
+      "worst_paths": [],
+      "explanations": [
+        "Clock 'CLOCK_50': Fmax 268.1 MHz is restricted to 250.0 MHz (limit due to minimum period restriction (max I/O toggle rate)).",
+        "Unconstrained Clocks: 1 (setup) / 1 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "Unconstrained Input Ports: 11 (setup) / 11 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "Unconstrained Input Port Paths: 451 (setup) / 451 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "Unconstrained Output Ports: 63 (setup) / 63 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "Unconstrained Output Port Paths: 16139 (setup) / 16139 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "No negative slack reported in the Quartus summaries for the analysed models."
+      ]
+    }
+  },
+  "analysis": {
+    "status": "ok",
+    "source": "reports in C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab6\\Multicycle_MIPS_DE2_115\\quartus\\output_files + last run log C:\\Users\\ADMIN\\AppData\\Local\\quartus-fpga-assistant\\logs\\20261228-220818-quartus_sta-19200.log",
+    "distinct_errors": 0,
+    "distinct_critical_warnings": 0,
+    "distinct_warnings": 5,
+    "by_category": {
+      "unclassified": 4,
+      "unconstrained_clock": 1
+    },
+    "analysis": [
+      {
+        "severity": "Warning",
+        "id": 18236,
+        "message": "Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.",
+        "file": null,
+        "line": null,
+        "category": "unclassified",
+        "likely_cause": "No built-in explanation for this message ID; read the full message text.",
+        "suggested_fixes": [
+          "Search the Quartus message ID in the Quartus Help / Altera knowledge base.",
+          "Fix errors in order: the first error often causes the following ones."
+        ],
+        "recommended_files": [],
+        "occurrences": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 10273,
+        "message": "Verilog HDL warning at maindec.v(46): extended using \"x\" or \"z\" File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/maindec.v Line: 46",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/maindec.v",
+        "line": 46,
+        "category": "unclassified",
+        "likely_cause": "No built-in explanation for this message ID; read the full message text.",
+        "suggested_fixes": [
+          "Search the Quartus message ID in the Quartus Help / Altera knowledge base.",
+          "Fix errors in order: the first error often causes the following ones."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/maindec.v"
+        ],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 10273,
+        "message": "Verilog HDL warning at maindec.v(58): extended using \"x\" or \"z\" File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/maindec.v Line: 58",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/maindec.v",
+        "line": 58,
+        "category": "unclassified",
+        "likely_cause": "No built-in explanation for this message ID; read the full message text.",
+        "suggested_fixes": [
+          "Search the Quartus message ID in the Quartus Help / Altera knowledge base.",
+          "Fix errors in order: the first error often causes the following ones."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/maindec.v"
+        ],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 10273,
+        "message": "Verilog HDL warning at maindec.v(78): extended using \"x\" or \"z\" File: C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/maindec.v Line: 78",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/maindec.v",
+        "line": 78,
+        "category": "unclassified",
+        "likely_cause": "No built-in explanation for this message ID; read the full message text.",
+        "suggested_fixes": [
+          "Search the Quartus message ID in the Quartus Help / Altera knowledge base.",
+          "Fix errors in order: the first error often causes the following ones."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/maindec.v"
+        ],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 332060,
+        "message": "Node: SW[9] was determined to be a clock but was found without an associated clock assignment.",
+        "file": null,
+        "line": null,
+        "category": "unconstrained_clock",
+        "likely_cause": "A node behaves as a clock but has no clock constraint.",
+        "suggested_fixes": [
+          "Add create_clock / create_generated_clock (or derive_pll_clocks) to the SDC."
+        ],
+        "recommended_files": [
+          "<project>.sdc"
+        ],
+        "occurrences": 3
+      }
+    ],
+    "truncated": false,
+    "files_to_review": {
+      "C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/maindec.v": [
+        46,
+        58,
+        78
+      ],
+      "<project>.sdc": []
+    },
+    "advice": "Fix errors in the order reported; later errors are often consequences of the first. No files were modified - ask the user before editing source files.",
+    "no_messages_found": false
+  }
+}

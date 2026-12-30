@@ -1,0 +1,11 @@
+﻿VCD info: dumpfile bonus3_jal_jr.vcd opened for output.
+bonus3_jal_jr: 101 instructions checked, 0 errors -> PASS
+registers at the end (non-zero):
+  $2 = 0000001e
+  $4 = 00000001
+  $8 = 00000081
+  $9 = 00000007
+  $16 = 00000063
+  $29 = 000000f0
+  $31 = 00000010
+tb/tb_top.v:47: $finish called at 1035000 (1ps)

@@ -1,0 +1,24 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/waveforms/tb_dp_fetch.wlf work.tb_dp_fetch 
+# Start time: 22:37:04 on Dec 28,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_dp_fetch(fast)
+# Loading work.dp_fetch(fast)
+# Loading work.flopenr(fast)
+# Loading work.alu(fast)
+# Loading work.mem(fast)
+# cyc pcen irwrite pc        adr       readdata  instr(IR)
+#   0  1    1     00000000  00000000  20020005  00000000
+#   1  0    0     00000004  00000004  2003000c  20020005
+#   2  1    1     00000004  00000004  2003000c  20020005
+#   3  0    0     00000008  00000008  2067fff7  2003000c
+#   4  1    1     00000008  00000008  2067fff7  2003000c
+#   5  0    0     0000000c  0000000c  00e22025  2067fff7
+#   6  1    1     0000000c  0000000c  00e22025  2067fff7
+#   7  0    0     00000010  00000010  00642824  00e22025
+# dp_fetch: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_fetch.v(35)
+#    Time: 86 ns  Iteration: 0  Instance: /tb_dp_fetch
+# Break in Module tb_dp_fetch at C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_fetch.v line 35
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_fetch.v line 35

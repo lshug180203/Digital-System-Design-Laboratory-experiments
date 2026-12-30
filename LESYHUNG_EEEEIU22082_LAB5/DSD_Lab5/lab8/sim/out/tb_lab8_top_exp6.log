@@ -1,0 +1,9 @@
+﻿ok    PROG0 PASS LED = 00000001
+ok    PROG0 mem word 21 (mem[84]) = 00000007
+ok    PROG1 halted LED (j end) = 00000001
+ok    PROG1 $t0 (R[8] ori zero-ext) = 00008001
+ok    PROG1 $t1 (R[9]) = 000080f1
+ok    PROG1 word 21 (mem[84]) = 0000000f
+ok    PROG1 word 22 (mem[88]) = 000080f1
+lab8_top_exp6: 0 errors -> PASS
+bonus/tb_lab8_top_exp6.v:47: $finish called at 1874000 (1ps)

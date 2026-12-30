@@ -1,0 +1,44 @@
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_top_base_lab6_expected_fail.log -voptargs=""+acc"" work_base.tb_top -GPROG="lab6_prog1" 
+# Start time: 03:16:13 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.signext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# ERROR cycle 7 pc=0000001c: regwrite (must be 0) = 0000000X, expected 00000000
+# ERROR cycle 7 pc=0000001c: memwrite = 0000000X, expected 00000000
+# ERROR cycle 8 pc=00000020: pc = 0XX000XX, expected 00000020
+# ERROR cycle 8 pc=00000020: instr = xxxxxxxx, expected 201e0010
+# ERROR cycle 8 pc=00000020: regwrite = 0000000X, expected 00000001
+# ERROR cycle 8 pc=00000020: write register = 000000Xx, expected 0000001e
+# ERROR cycle 8 pc=00000020: write value = xxxxxxxx, expected 00000010
+# ERROR cycle 8 pc=00000020: memwrite = 0000000X, expected 00000000
+# ERROR cycle 9 pc=00000024: pc = xxxxxxxx, expected 00000024
+# ERROR cycle 9 pc=00000024: instr = xxxxxxxx, expected 12b40001
+# ERROR cycle 9 pc=00000024: regwrite (must be 0) = 0000000X, expected 00000000
+# ERROR cycle 9 pc=00000024: memwrite = 0000000X, expected 00000000
+# too many errors - stopped
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(66)
+#    Time: 115 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 66
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 66
+# End time: 03:16:15 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex6_tb_top_base_lab6_expected_fail (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_top_base_lab6_expected_fail.log) <<<
+# 
+# >>> Running bonus_tb_controller_bonus (work_bonus.tb_controller_bonus ) <<<

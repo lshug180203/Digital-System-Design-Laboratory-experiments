@@ -1,0 +1,4165 @@
+{
+  "detect": {
+    "status": "ok",
+    "operating_system": "Windows-11-10.0.26300-SP0",
+    "installation_count": 1,
+    "installations": [
+      {
+        "install_root": "C:\\altera_lite\\24.1std",
+        "quartus_dir": "C:\\altera_lite\\24.1std\\quartus",
+        "bin_dir": "C:\\altera_lite\\24.1std\\quartus\\bin64",
+        "version": "24.1std.0",
+        "version_short": "24.1",
+        "build": "1077",
+        "build_date": "03/04/2025",
+        "edition": "Lite",
+        "banner": "Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition",
+        "available_tools": [
+          "jtagconfig",
+          "qmegawiz",
+          "quartus",
+          "quartus_asm",
+          "quartus_cdb",
+          "quartus_cpf",
+          "quartus_drc",
+          "quartus_eda",
+          "quartus_fit",
+          "quartus_map",
+          "quartus_pgm",
+          "quartus_pow",
+          "quartus_py",
+          "quartus_sh",
+          "quartus_sta"
+        ],
+        "tool_paths": {
+          "quartus": "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus.exe",
+          "quartus_sh": "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_sh.exe",
+          "quartus_map": "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_map.exe",
+          "quartus_fit": "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_fit.exe",
+          "quartus_sta": "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_sta.exe",
+          "quartus_asm": "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_asm.exe",
+          "quartus_cpf": "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_cpf.exe",
+          "quartus_pgm": "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_pgm.exe",
+          "quartus_eda": "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_eda.exe",
+          "quartus_pow": "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_pow.exe",
+          "quartus_drc": "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_drc.exe",
+          "quartus_cdb": "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_cdb.exe",
+          "quartus_py": "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_py.exe",
+          "jtagconfig": "C:\\altera_lite\\24.1std\\quartus\\bin64\\jtagconfig.exe",
+          "qmegawiz": "C:\\altera_lite\\24.1std\\quartus\\bin64\\qmegawiz.exe"
+        },
+        "missing_tools": [
+          "quartus_ipgenerate"
+        ]
+      }
+    ],
+    "selected_quartus_dir": "C:\\altera_lite\\24.1std\\quartus",
+    "simulation_tools": {
+      "iverilog": "C:\\Users\\ADMIN\\scoop\\shims\\iverilog.CMD",
+      "vvp": "C:\\Users\\ADMIN\\scoop\\shims\\vvp.CMD",
+      "vsim": "C:\\altera_lite\\24.1std\\questa_fse\\win64\\vsim.EXE",
+      "questa_fse": "C:\\altera_lite\\24.1std\\questa_fse\\win64\\vsim.exe"
+    },
+    "message": null
+  },
+  "version": {
+    "status": "ok",
+    "install_root": "C:\\altera_lite\\24.1std",
+    "quartus_dir": "C:\\altera_lite\\24.1std\\quartus",
+    "bin_dir": "C:\\altera_lite\\24.1std\\quartus\\bin64",
+    "edition": "Lite",
+    "is_lite": true,
+    "is_standard": false,
+    "is_pro": false,
+    "version_full": "24.1std.0",
+    "version_short": "24.1",
+    "build": "1077",
+    "build_date": "03/04/2025",
+    "banner": "Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition",
+    "edition_sources": {
+      "banner": "Lite",
+      "version.txt": "Lite"
+    },
+    "edition_sources_consistent": true,
+    "notes": []
+  },
+  "device_check": {
+    "status": "supported",
+    "quartus": {
+      "edition": "Lite",
+      "version": "24.1std.0",
+      "build": "1077"
+    },
+    "family_requested": "Cyclone IV E",
+    "family_supported": true,
+    "device_requested": "EP4CE115F29C7N",
+    "device_available": true,
+    "device_to_use_in_quartus": "EP4CE115F29C7",
+    "resolution_note": "'EP4CE115F29C7N' is not a Quartus part name. The trailing 'N' is the lead-free ordering suffix; Quartus uses 'EP4CE115F29C7'. Use 'EP4CE115F29C7' in the project.",
+    "families_installed": [
+      "Cyclone IV E",
+      "Cyclone IV GX"
+    ],
+    "family_part_count": 158,
+    "similar_parts": [
+      "EP4CE115F29C7",
+      "EP4CE115F29I7",
+      "EP4CE115F29C8",
+      "EP4CE115F29C8L",
+      "EP4CE115F29I8L",
+      "EP4CE115F29C9L"
+    ],
+    "edition_note": "Lite Edition: all Cyclone IV E devices are supported without a license.",
+    "guidance": [
+      "'EP4CE115F29C7N' is not a Quartus part name. The trailing 'N' is the lead-free ordering suffix; Quartus uses 'EP4CE115F29C7'. Use 'EP4CE115F29C7' in the project."
+    ],
+    "raw": {
+      "return_code": 0,
+      "error": null,
+      "stderr": ""
+    }
+  },
+  "ip_check": {
+    "status": "ok",
+    "family": "Cyclone IV E",
+    "quartus": {
+      "edition": "Lite",
+      "version": "24.1std.0",
+      "build": "1077"
+    },
+    "summary": {
+      "requires_configuration": [
+        "altpll"
+      ],
+      "unsupported": [
+        "altera_pll",
+        "altera_iopll",
+        "altera_mult_add"
+      ],
+      "available": [
+        "altsyncram",
+        "lpm_ram_dp",
+        "scfifo",
+        "dcfifo",
+        "lpm_mult"
+      ]
+    },
+    "results": [
+      {
+        "ip": "altpll",
+        "category": "PLL",
+        "kind": "megafunction",
+        "status": "requires_configuration",
+        "reason": "Present and supported; needs configuration/generation before use.",
+        "family_supported": true,
+        "files_found": [
+          "C:\\altera_lite\\24.1std\\quartus\\libraries\\megafunctions\\altpll.tdf"
+        ],
+        "files_missing": [],
+        "generator_files_found": [
+          "C:\\altera_lite\\24.1std\\quartus\\bin64\\mega_altpllq.exe"
+        ],
+        "note": "Supported PLL for Cyclone IV E. Requires configuration (input/output frequencies, lock output): instantiate with parameters or generate a wrapper with the MegaWizard (qmegawiz)."
+      },
+      {
+        "ip": "altera_pll",
+        "category": "PLL",
+        "kind": "platform_designer_ip",
+        "status": "unsupported",
+        "reason": "Not supported for Cyclone IV E. Use altpll instead.",
+        "family_supported": false,
+        "files_found": [
+          "C:\\altera_lite\\24.1std\\ip\\altera\\altera_pll"
+        ],
+        "files_missing": [],
+        "generator_files_found": [],
+        "note": "Altera PLL is for 28 nm families, not Cyclone IV."
+      },
+      {
+        "ip": "altera_iopll",
+        "category": "PLL",
+        "kind": "platform_designer_ip",
+        "status": "unsupported",
+        "reason": "Not supported for Cyclone IV E. Use altpll instead.",
+        "family_supported": false,
+        "files_found": [
+          "C:\\altera_lite\\24.1std\\ip\\altera\\altera_iopll"
+        ],
+        "files_missing": [],
+        "generator_files_found": [],
+        "note": "IOPLL is for Arria 10 / Cyclone 10 GX / Stratix 10 / Agilex."
+      },
+      {
+        "ip": "altsyncram",
+        "category": "RAM",
+        "kind": "megafunction",
+        "status": "available",
+        "reason": "Present and supported; can be instantiated directly.",
+        "family_supported": true,
+        "files_found": [
+          "C:\\altera_lite\\24.1std\\quartus\\libraries\\megafunctions\\altsyncram.tdf"
+        ],
+        "files_missing": [],
+        "generator_files_found": [],
+        "note": "True/simple dual-port RAM. Can be instantiated directly; inferred RAM in HDL also maps to M9K blocks."
+      },
+      {
+        "ip": "lpm_ram_dp",
+        "category": "RAM",
+        "kind": "megafunction",
+        "status": "available",
+        "reason": "Present and supported; can be instantiated directly.",
+        "family_supported": true,
+        "files_found": [
+          "C:\\altera_lite\\24.1std\\quartus\\libraries\\megafunctions\\lpm_ram_dp.tdf"
+        ],
+        "files_missing": [],
+        "generator_files_found": [],
+        "note": "Legacy LPM dual-port RAM; prefer altsyncram."
+      },
+      {
+        "ip": "scfifo",
+        "category": "FIFO",
+        "kind": "megafunction",
+        "status": "available",
+        "reason": "Present and supported; can be instantiated directly.",
+        "family_supported": true,
+        "files_found": [
+          "C:\\altera_lite\\24.1std\\quartus\\libraries\\megafunctions\\scfifo.tdf"
+        ],
+        "files_missing": [],
+        "generator_files_found": [],
+        "note": "Single-clock FIFO megafunction (not a replacement for a hand-written FIFO if the assignment forbids vendor IP)."
+      },
+      {
+        "ip": "dcfifo",
+        "category": "FIFO",
+        "kind": "megafunction",
+        "status": "available",
+        "reason": "Present and supported; can be instantiated directly.",
+        "family_supported": true,
+        "files_found": [
+          "C:\\altera_lite\\24.1std\\quartus\\libraries\\megafunctions\\dcfifo.tdf"
+        ],
+        "files_missing": [],
+        "generator_files_found": [],
+        "note": "Dual-clock FIFO megafunction (has built-in synchronizers)."
+      },
+      {
+        "ip": "altera_mult_add",
+        "category": "DSP",
+        "kind": "platform_designer_ip",
+        "status": "unsupported",
+        "reason": "Not supported for Cyclone IV E. Use lpm_mult / altmult_add megafunctions instead.",
+        "family_supported": false,
+        "files_found": [
+          "C:\\altera_lite\\24.1std\\ip\\altera\\altera_mult_add"
+        ],
+        "files_missing": [],
+        "generator_files_found": [],
+        "note": "Not for Cyclone IV; use lpm_mult/altmult_add."
+      },
+      {
+        "ip": "lpm_mult",
+        "category": "DSP",
+        "kind": "megafunction",
+        "status": "available",
+        "reason": "Present and supported; can be instantiated directly.",
+        "family_supported": true,
+        "files_found": [
+          "C:\\altera_lite\\24.1std\\quartus\\libraries\\megafunctions\\lpm_mult.tdf"
+        ],
+        "files_missing": [],
+        "generator_files_found": [],
+        "note": "Multiplier megafunction; maps to embedded multipliers on Cyclone IV E."
+      }
+    ],
+    "unknown_ip_names": [],
+    "generation_tools": {
+      "qmegawiz (MegaWizard)": true,
+      "quartus_ipgenerate": false,
+      "qsys-generate (Platform Designer)": true
+    },
+    "licence_note": "Only IP whose files exist locally are reported as available. Lite Edition does not unlock licensed IP; none of the megafunctions above require a paid licence, but verify any other IP in the IP Catalog."
+  },
+  "ex5_tcl_create": {
+    "returncode": 0,
+    "stdout": "Info: *******************************************************************\nInfo: Running Quartus Prime Shell\n    Info: Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition\n    Info: Copyright (C) 2025  Altera Corporation. All rights reserved.\n    Info: Your use of Altera Corporation's design tools, logic functions \n    Info: and other software and tools, and any partner logic \n    Info: functions, and any output files from any of the foregoing \n    Info: (including device programming or simulation files), and any \n    Info: associated documentation or information are expressly subject \n    Info: to the terms and conditions of the Altera Program License \n    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,\n    Info: the Altera IP License Agreement, or other applicable license\n    Info: agreement, including, without limitation, that your use is for\n    Info: the sole purpose of programming logic devices manufactured by\n    Info: Altera and sold by Altera or its authorized distributors.  Please\n    Info: refer to the Altera Software License Subscription Agreements \n    Info: on the Quartus Prime software download page.\n    Info: Processing started: Tue Dec 29 03:16:22 2026\nInfo: Command: quartus_sh -t create_project.tcl\nInfo (125061): Changed top-level design entity name to \"lab8_top\"\nInfo: Created project 'lab8' (top=lab8_top, device=EP4CE115F29C7) with 106 verified DE2-115 pin assignments.\nInfo (23030): Evaluation of Tcl script create_project.tcl was successful\nInfo: Quartus Prime Shell was successful. 0 errors, 0 warnings\n    Info: Peak virtual memory: 4755 megabytes\n    Info: Processing ended: Tue Dec 29 03:16:23 2026\n    Info: Elapsed time: 00:00:01\n    Info: Total CPU time (on all processors): 00:00:00\n",
+    "stderr": "TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize\n"
+  },
+  "ex5_project_info": {
+    "status": "ok",
+    "project_name": "lab8",
+    "project_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\lab8.qpf",
+    "revision": "lab8",
+    "settings_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\lab8.qsf",
+    "top_level_entity": "lab8_top",
+    "family": "Cyclone IV E",
+    "device": "EP4CE115F29C7",
+    "quartus_version_created": "24.1STD.0",
+    "last_quartus_version": "24.1std.0 Lite Edition",
+    "output_directory": "output_files",
+    "source_files": [
+      {
+        "type": "SDC_FILE",
+        "kind": "sdc",
+        "path": "../lab8/board/lab8.sdc",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\board\\lab8.sdc"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../lab8/rtl/mux2.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\mux2.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../lab8/rtl/adder.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\adder.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../lab8/rtl/sl2.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\sl2.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../lab8/rtl/signext.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\signext.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../lab8/rtl/flopenr.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\flopenr.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../lab8/rtl/regfile.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\regfile.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../lab8/rtl/alu.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\alu.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../lab8/rtl/aludec.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\aludec.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../lab8/rtl/maindec.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\maindec.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../lab8/rtl/controller.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\controller.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../lab8/rtl/datapath.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\datapath.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../lab8/rtl/mips.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\mips.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../lab8/rtl/imem.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\imem.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../lab8/rtl/dmem.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\dmem.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../lab8/board/lab8_board.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\board\\lab8_board.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../lab8/board/lab8_top.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\board\\lab8_top.v"
+      }
+    ],
+    "source_file_missing": [],
+    "sourced_tcl_scripts": [],
+    "pin_assignment_count": 106,
+    "pin_assignments": [
+      {
+        "pin": "PIN_Y2",
+        "signal": "CLOCK_50"
+      },
+      {
+        "pin": "PIN_H22",
+        "signal": "HEX0[6]"
+      },
+      {
+        "pin": "PIN_J22",
+        "signal": "HEX0[5]"
+      },
+      {
+        "pin": "PIN_L25",
+        "signal": "HEX0[4]"
+      },
+      {
+        "pin": "PIN_L26",
+        "signal": "HEX0[3]"
+      },
+      {
+        "pin": "PIN_E17",
+        "signal": "HEX0[2]"
+      },
+      {
+        "pin": "PIN_F22",
+        "signal": "HEX0[1]"
+      },
+      {
+        "pin": "PIN_G18",
+        "signal": "HEX0[0]"
+      },
+      {
+        "pin": "PIN_U24",
+        "signal": "HEX1[6]"
+      },
+      {
+        "pin": "PIN_U23",
+        "signal": "HEX1[5]"
+      },
+      {
+        "pin": "PIN_W25",
+        "signal": "HEX1[4]"
+      },
+      {
+        "pin": "PIN_W22",
+        "signal": "HEX1[3]"
+      },
+      {
+        "pin": "PIN_W21",
+        "signal": "HEX1[2]"
+      },
+      {
+        "pin": "PIN_Y22",
+        "signal": "HEX1[1]"
+      },
+      {
+        "pin": "PIN_M24",
+        "signal": "HEX1[0]"
+      },
+      {
+        "pin": "PIN_W28",
+        "signal": "HEX2[6]"
+      },
+      {
+        "pin": "PIN_W27",
+        "signal": "HEX2[5]"
+      },
+      {
+        "pin": "PIN_Y26",
+        "signal": "HEX2[4]"
+      },
+      {
+        "pin": "PIN_W26",
+        "signal": "HEX2[3]"
+      },
+      {
+        "pin": "PIN_Y25",
+        "signal": "HEX2[2]"
+      },
+      {
+        "pin": "PIN_AA26",
+        "signal": "HEX2[1]"
+      },
+      {
+        "pin": "PIN_AA25",
+        "signal": "HEX2[0]"
+      },
+      {
+        "pin": "PIN_Y19",
+        "signal": "HEX3[6]"
+      },
+      {
+        "pin": "PIN_AF23",
+        "signal": "HEX3[5]"
+      },
+      {
+        "pin": "PIN_AD24",
+        "signal": "HEX3[4]"
+      },
+      {
+        "pin": "PIN_AA21",
+        "signal": "HEX3[3]"
+      },
+      {
+        "pin": "PIN_AB20",
+        "signal": "HEX3[2]"
+      },
+      {
+        "pin": "PIN_U21",
+        "signal": "HEX3[1]"
+      },
+      {
+        "pin": "PIN_V21",
+        "signal": "HEX3[0]"
+      },
+      {
+        "pin": "PIN_AE18",
+        "signal": "HEX4[6]"
+      },
+      {
+        "pin": "PIN_AF19",
+        "signal": "HEX4[5]"
+      },
+      {
+        "pin": "PIN_AE19",
+        "signal": "HEX4[4]"
+      },
+      {
+        "pin": "PIN_AH21",
+        "signal": "HEX4[3]"
+      },
+      {
+        "pin": "PIN_AG21",
+        "signal": "HEX4[2]"
+      },
+      {
+        "pin": "PIN_AA19",
+        "signal": "HEX4[1]"
+      },
+      {
+        "pin": "PIN_AB19",
+        "signal": "HEX4[0]"
+      },
+      {
+        "pin": "PIN_AH18",
+        "signal": "HEX5[6]"
+      },
+      {
+        "pin": "PIN_AF18",
+        "signal": "HEX5[5]"
+      },
+      {
+        "pin": "PIN_AG19",
+        "signal": "HEX5[4]"
+      },
+      {
+        "pin": "PIN_AH19",
+        "signal": "HEX5[3]"
+      },
+      {
+        "pin": "PIN_AB18",
+        "signal": "HEX5[2]"
+      },
+      {
+        "pin": "PIN_AC18",
+        "signal": "HEX5[1]"
+      },
+      {
+        "pin": "PIN_AD18",
+        "signal": "HEX5[0]"
+      },
+      {
+        "pin": "PIN_AC17",
+        "signal": "HEX6[6]"
+      },
+      {
+        "pin": "PIN_AA15",
+        "signal": "HEX6[5]"
+      },
+      {
+        "pin": "PIN_AB15",
+        "signal": "HEX6[4]"
+      },
+      {
+        "pin": "PIN_AB17",
+        "signal": "HEX6[3]"
+      },
+      {
+        "pin": "PIN_AA16",
+        "signal": "HEX6[2]"
+      },
+      {
+        "pin": "PIN_AB16",
+        "signal": "HEX6[1]"
+      },
+      {
+        "pin": "PIN_AA17",
+        "signal": "HEX6[0]"
+      },
+      {
+        "pin": "PIN_AA14",
+        "signal": "HEX7[6]"
+      },
+      {
+        "pin": "PIN_AG18",
+        "signal": "HEX7[5]"
+      },
+      {
+        "pin": "PIN_AF17",
+        "signal": "HEX7[4]"
+      },
+      {
+        "pin": "PIN_AH17",
+        "signal": "HEX7[3]"
+      },
+      {
+        "pin": "PIN_AG17",
+        "signal": "HEX7[2]"
+      },
+      {
+        "pin": "PIN_AE17",
+        "signal": "HEX7[1]"
+      },
+      {
+        "pin": "PIN_AD17",
+        "signal": "HEX7[0]"
+      },
+      {
+        "pin": "PIN_R24",
+        "signal": "KEY[3]"
+      },
+      {
+        "pin": "PIN_N21",
+        "signal": "KEY[2]"
+      },
+      {
+        "pin": "PIN_M21",
+        "signal": "KEY[1]"
+      },
+      {
+        "pin": "PIN_M23",
+        "signal": "KEY[0]"
+      },
+      {
+        "pin": "PIN_F17",
+        "signal": "LEDG[8]"
+      },
+      {
+        "pin": "PIN_G21",
+        "signal": "LEDG[7]"
+      },
+      {
+        "pin": "PIN_G22",
+        "signal": "LEDG[6]"
+      },
+      {
+        "pin": "PIN_G20",
+        "signal": "LEDG[5]"
+      },
+      {
+        "pin": "PIN_H21",
+        "signal": "LEDG[4]"
+      },
+      {
+        "pin": "PIN_E24",
+        "signal": "LEDG[3]"
+      },
+      {
+        "pin": "PIN_E25",
+        "signal": "LEDG[2]"
+      },
+      {
+        "pin": "PIN_E22",
+        "signal": "LEDG[1]"
+      },
+      {
+        "pin": "PIN_E21",
+        "signal": "LEDG[0]"
+      },
+      {
+        "pin": "PIN_H15",
+        "signal": "LEDR[17]"
+      },
+      {
+        "pin": "PIN_G16",
+        "signal": "LEDR[16]"
+      },
+      {
+        "pin": "PIN_G15",
+        "signal": "LEDR[15]"
+      },
+      {
+        "pin": "PIN_F15",
+        "signal": "LEDR[14]"
+      },
+      {
+        "pin": "PIN_H17",
+        "signal": "LEDR[13]"
+      },
+      {
+        "pin": "PIN_J16",
+        "signal": "LEDR[12]"
+      },
+      {
+        "pin": "PIN_H16",
+        "signal": "LEDR[11]"
+      },
+      {
+        "pin": "PIN_J15",
+        "signal": "LEDR[10]"
+      },
+      {
+        "pin": "PIN_G17",
+        "signal": "LEDR[9]"
+      },
+      {
+        "pin": "PIN_J17",
+        "signal": "LEDR[8]"
+      },
+      {
+        "pin": "PIN_H19",
+        "signal": "LEDR[7]"
+      },
+      {
+        "pin": "PIN_J19",
+        "signal": "LEDR[6]"
+      },
+      {
+        "pin": "PIN_E18",
+        "signal": "LEDR[5]"
+      },
+      {
+        "pin": "PIN_F18",
+        "signal": "LEDR[4]"
+      },
+      {
+        "pin": "PIN_F21",
+        "signal": "LEDR[3]"
+      },
+      {
+        "pin": "PIN_E19",
+        "signal": "LEDR[2]"
+      },
+      {
+        "pin": "PIN_F19",
+        "signal": "LEDR[1]"
+      },
+      {
+        "pin": "PIN_G19",
+        "signal": "LEDR[0]"
+      },
+      {
+        "pin": "PIN_Y23",
+        "signal": "SW[17]"
+      },
+      {
+        "pin": "PIN_Y24",
+        "signal": "SW[16]"
+      },
+      {
+        "pin": "PIN_AA22",
+        "signal": "SW[15]"
+      },
+      {
+        "pin": "PIN_AA23",
+        "signal": "SW[14]"
+      },
+      {
+        "pin": "PIN_AA24",
+        "signal": "SW[13]"
+      },
+      {
+        "pin": "PIN_AB23",
+        "signal": "SW[12]"
+      },
+      {
+        "pin": "PIN_AB24",
+        "signal": "SW[11]"
+      },
+      {
+        "pin": "PIN_AC24",
+        "signal": "SW[10]"
+      },
+      {
+        "pin": "PIN_AB25",
+        "signal": "SW[9]"
+      },
+      {
+        "pin": "PIN_AC25",
+        "signal": "SW[8]"
+      },
+      {
+        "pin": "PIN_AB26",
+        "signal": "SW[7]"
+      },
+      {
+        "pin": "PIN_AD26",
+        "signal": "SW[6]"
+      },
+      {
+        "pin": "PIN_AC26",
+        "signal": "SW[5]"
+      },
+      {
+        "pin": "PIN_AB27",
+        "signal": "SW[4]"
+      },
+      {
+        "pin": "PIN_AD27",
+        "signal": "SW[3]"
+      },
+      {
+        "pin": "PIN_AC27",
+        "signal": "SW[2]"
+      },
+      {
+        "pin": "PIN_AC28",
+        "signal": "SW[1]"
+      },
+      {
+        "pin": "PIN_AB28",
+        "signal": "SW[0]"
+      }
+    ],
+    "pin_conflicts": [],
+    "io_standards": {
+      "CLOCK_50": "3.3-V LVTTL",
+      "HEX0[6]": "2.5 V",
+      "HEX0[5]": "2.5 V",
+      "HEX0[4]": "2.5 V",
+      "HEX0[3]": "2.5 V",
+      "HEX0[2]": "2.5 V",
+      "HEX0[1]": "2.5 V",
+      "HEX0[0]": "2.5 V",
+      "HEX1[6]": "2.5 V",
+      "HEX1[5]": "2.5 V",
+      "HEX1[4]": "2.5 V",
+      "HEX1[3]": "2.5 V",
+      "HEX1[2]": "2.5 V",
+      "HEX1[1]": "2.5 V",
+      "HEX1[0]": "2.5 V",
+      "HEX2[6]": "2.5 V",
+      "HEX2[5]": "2.5 V",
+      "HEX2[4]": "2.5 V",
+      "HEX2[3]": "2.5 V",
+      "HEX2[2]": "2.5 V",
+      "HEX2[1]": "2.5 V",
+      "HEX2[0]": "2.5 V",
+      "HEX3[6]": "3.3-V LVTTL",
+      "HEX3[5]": "3.3-V LVTTL",
+      "HEX3[4]": "3.3-V LVTTL",
+      "HEX3[3]": "3.3-V LVTTL",
+      "HEX3[2]": "3.3-V LVTTL",
+      "HEX3[1]": "2.5 V",
+      "HEX3[0]": "2.5 V",
+      "HEX4[6]": "3.3-V LVTTL",
+      "HEX4[5]": "3.3-V LVTTL",
+      "HEX4[4]": "3.3-V LVTTL",
+      "HEX4[3]": "3.3-V LVTTL",
+      "HEX4[2]": "3.3-V LVTTL",
+      "HEX4[1]": "3.3-V LVTTL",
+      "HEX4[0]": "3.3-V LVTTL",
+      "HEX5[6]": "3.3-V LVTTL",
+      "HEX5[5]": "3.3-V LVTTL",
+      "HEX5[4]": "3.3-V LVTTL",
+      "HEX5[3]": "3.3-V LVTTL",
+      "HEX5[2]": "3.3-V LVTTL",
+      "HEX5[1]": "3.3-V LVTTL",
+      "HEX5[0]": "3.3-V LVTTL",
+      "HEX6[6]": "3.3-V LVTTL",
+      "HEX6[5]": "3.3-V LVTTL",
+      "HEX6[4]": "3.3-V LVTTL",
+      "HEX6[3]": "3.3-V LVTTL",
+      "HEX6[2]": "3.3-V LVTTL",
+      "HEX6[1]": "3.3-V LVTTL",
+      "HEX6[0]": "3.3-V LVTTL",
+      "HEX7[6]": "3.3-V LVTTL",
+      "HEX7[5]": "3.3-V LVTTL",
+      "HEX7[4]": "3.3-V LVTTL",
+      "HEX7[3]": "3.3-V LVTTL",
+      "HEX7[2]": "3.3-V LVTTL",
+      "HEX7[1]": "3.3-V LVTTL",
+      "HEX7[0]": "3.3-V LVTTL",
+      "KEY[3]": "2.5 V",
+      "KEY[2]": "2.5 V",
+      "KEY[1]": "2.5 V",
+      "KEY[0]": "2.5 V",
+      "LEDG[8]": "2.5 V",
+      "LEDG[7]": "2.5 V",
+      "LEDG[6]": "2.5 V",
+      "LEDG[5]": "2.5 V",
+      "LEDG[4]": "2.5 V",
+      "LEDG[3]": "2.5 V",
+      "LEDG[2]": "2.5 V",
+      "LEDG[1]": "2.5 V",
+      "LEDG[0]": "2.5 V",
+      "LEDR[17]": "2.5 V",
+      "LEDR[16]": "2.5 V",
+      "LEDR[15]": "2.5 V",
+      "LEDR[14]": "2.5 V",
+      "LEDR[13]": "2.5 V",
+      "LEDR[12]": "2.5 V",
+      "LEDR[11]": "2.5 V",
+      "LEDR[10]": "2.5 V",
+      "LEDR[9]": "2.5 V",
+      "LEDR[8]": "2.5 V",
+      "LEDR[7]": "2.5 V",
+      "LEDR[6]": "2.5 V",
+      "LEDR[5]": "2.5 V",
+      "LEDR[4]": "2.5 V",
+      "LEDR[3]": "2.5 V",
+      "LEDR[2]": "2.5 V",
+      "LEDR[1]": "2.5 V",
+      "LEDR[0]": "2.5 V",
+      "SW[17]": "2.5 V",
+      "SW[16]": "2.5 V",
+      "SW[15]": "2.5 V",
+      "SW[14]": "2.5 V",
+      "SW[13]": "2.5 V",
+      "SW[12]": "2.5 V",
+      "SW[11]": "2.5 V",
+      "SW[10]": "2.5 V",
+      "SW[9]": "2.5 V",
+      "SW[8]": "2.5 V",
+      "SW[7]": "2.5 V",
+      "SW[6]": "2.5 V",
+      "SW[5]": "2.5 V",
+      "SW[4]": "2.5 V",
+      "SW[3]": "2.5 V",
+      "SW[2]": "2.5 V",
+      "SW[1]": "2.5 V",
+      "SW[0]": "2.5 V"
+    },
+    "clock_assignments": {
+      "sdc_clocks": [
+        {
+          "sdc": "../lab8/board/lab8.sdc",
+          "create_clock": [
+            {
+              "name": "CLOCK_50",
+              "period_ns": 20.0,
+              "frequency_mhz": 50.0,
+              "port": "CLOCK_50"
+            }
+          ],
+          "create_generated_clock": [],
+          "derive_pll_clocks": false,
+          "other_constraints": [
+            "derive_clock_uncertainty"
+          ]
+        }
+      ],
+      "fmax_requirements": []
+    },
+    "ip_references": [],
+    "megafunction_instances_detected": {},
+    "other_global_assignments": {
+      "FAMILY": "Cyclone IV E",
+      "DEVICE": "EP4CE115F29C7",
+      "TOP_LEVEL_ENTITY": "lab8_top",
+      "ORIGINAL_QUARTUS_VERSION": "24.1STD.0",
+      "PROJECT_CREATION_TIME_DATE": "03:16:23  DECEMBER 29, 2026",
+      "LAST_QUARTUS_VERSION": "24.1std.0 Lite Edition",
+      "PROJECT_OUTPUT_DIRECTORY": "output_files",
+      "MIN_CORE_JUNCTION_TEMP": "0",
+      "MAX_CORE_JUNCTION_TEMP": "85",
+      "ERROR_CHECK_FREQUENCY_DIVISOR": "1",
+      "NOMINAL_CORE_SUPPLY_VOLTAGE": "1.2V",
+      "POWER_PRESET_COOLING_SOLUTION": "23 MM HEAT SINK WITH 200 LFPM AIRFLOW",
+      "POWER_BOARD_THERMAL_MODEL": "NONE (CONSERVATIVE)"
+    }
+  },
+  "ex5_compile": {
+    "status": "success",
+    "stage": "compile",
+    "project": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\lab8.qpf",
+    "revision": "lab8",
+    "quartus": {
+      "edition": "Lite",
+      "version": "24.1std.0",
+      "build": "1077"
+    },
+    "command": [
+      "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_sh.exe",
+      "--flow",
+      "compile",
+      "lab8",
+      "-c",
+      "lab8"
+    ],
+    "return_code": 0,
+    "duration_s": 123.17,
+    "process_error": null,
+    "quartus_reported": {
+      "summary_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.flow.rpt",
+      "status_text": "Successful - Tue Dec 29 03:18:20 2026",
+      "result_line": {
+        "outcome": "successful",
+        "errors": 0,
+        "warnings": 22
+      }
+    },
+    "error_count": 0,
+    "warning_count": 22,
+    "critical_warning_count": 0,
+    "errors": [],
+    "critical_warnings": [],
+    "warnings": [
+      {
+        "severity": "Warning",
+        "id": 18236,
+        "message": "Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.",
+        "file": null,
+        "line": null,
+        "count": 4
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.data_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "count": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.waddr_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "count": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.we_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "count": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 13024,
+        "message": "Output pins are stuck at VCC or GND",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[3]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[4]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[5]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[6]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 21074,
+        "message": "Design contains 3 input pin(s) that do not drive logic",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"KEY[2]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 26",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 26,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"KEY[3]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 26",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 26,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"SW[11]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 27",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 27,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 292013,
+        "message": "Feature LogicLock is only available with a valid subscription license. You can purchase a software subscription to gain full access to this feature.",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15714,
+        "message": "Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 169177,
+        "message": "1 pins must meet Intel FPGA requirements for 3.3-, 3.0-, and 2.5-V interfaces. For more information, refer to AN 447: Interfacing Cyclone IV E Devices with 3.3/3.0/2.5-V LVTTL/LVCMOS I/O Systems.",
+        "file": null,
+        "line": null,
+        "count": 1
+      }
+    ],
+    "messages_truncated": false,
+    "output_files": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.asm.rpt",
+        "bytes": 4624
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.fit.rpt",
+        "bytes": 571838
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.fit.smsg",
+        "bytes": 703
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.fit.summary",
+        "bytes": 626
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.flow.rpt",
+        "bytes": 7781
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.jdi",
+        "bytes": 224
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.map.rpt",
+        "bytes": 57904
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.map.summary",
+        "bytes": 478
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.pin",
+        "bytes": 92370
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.sld",
+        "bytes": 21
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.sof",
+        "bytes": 3541727
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.sta.rpt",
+        "bytes": 432465
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.sta.summary",
+        "bytes": 1460
+      }
+    ],
+    "report_locations": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.asm.rpt",
+        "bytes": 4624
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.fit.rpt",
+        "bytes": 571838
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.fit.smsg",
+        "bytes": 703
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.fit.summary",
+        "bytes": 626
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.flow.rpt",
+        "bytes": 7781
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.jdi",
+        "bytes": 224
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.map.rpt",
+        "bytes": 57904
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.map.summary",
+        "bytes": 478
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.pin",
+        "bytes": 92370
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.sof",
+        "bytes": 3541727
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.sta.rpt",
+        "bytes": 432465
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.sta.summary",
+        "bytes": 1460
+      }
+    ],
+    "output_directory": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files",
+    "full_log_file": "C:\\Users\\ADMIN\\AppData\\Local\\quartus-fpga-assistant\\logs\\20261229-031826-quartus_compile-20672.log",
+    "stdout_tail": "re no specified synchronizers in the design.\r\n    Info (332114): Number of Synchronizer Chains Found: 2\r\n    Info (332114): Shortest Synchronizer Chain: 2 Registers\r\n    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000\r\n    Info (332114): Worst Case Available Settling Time: 30.048 ns\r\nInfo: Analyzing Fast 1200mV 0C Model\r\nInfo (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.\r\nInfo (332146): Worst-case setup slack is 9.742\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     9.742               0.000 CLOCK_50 \r\nInfo (332146): Worst-case hold slack is 0.181\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     0.181               0.000 CLOCK_50 \r\nInfo (332146): Worst-case recovery slack is 17.586\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):    17.586               0.000 CLOCK_50 \r\nInfo (332146): Worst-case removal slack is 0.510\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     0.510               0.000 CLOCK_50 \r\nInfo (332146): Worst-case minimum pulse width slack is 9.263\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     9.263               0.000 CLOCK_50 \r\nInfo (332114): Report Metastability: Found 2 synchronizer chains.\r\n    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.\r\n    Info (332114): Number of Synchronizer Chains Found: 2\r\n    Info (332114): Shortest Synchronizer Chain: 2 Registers\r\n    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000\r\n    Info (332114): Worst Case Available Settling Time: 34.427 ns\r\nInfo (332102): Design is not fully constrained for setup requirements\r\nInfo (332102): Design is not fully constrained for hold requirements\r\nInfo: Quartus Prime Timing Analyzer was successful. 0 errors, 1 warning\r\n    Info: Peak virtual memory: 5096 megabytes\r\n    Info: Processing ended: Tue Dec 29 03:18:25 2026\r\n    Info: Elapsed time: 00:00:04\r\n    Info: Total CPU time (on all processors): 00:00:06\r\nInfo (293000): Quartus Prime Full Compilation was successful. 0 errors, 22 warnings\r\nInfo (23030): Evaluation of Tcl script c:/altera_lite/24.1std/quartus/common/tcl/internal/qsh_flow.tcl was successful\r\nInfo: Quartus Prime Shell was successful. 0 errors, 22 warnings\r\n    Info: Peak virtual memory: 4703 megabytes\r\n    Info: Processing ended: Tue Dec 29 03:18:26 2026\r\n    Info: Elapsed time: 00:02:03\r\n    Info: Total CPU time (on all processors): 00:00:01\r\n",
+    "stderr": "",
+    "resource_usage_after_fit": {
+      "Total logic elements": "5,602 / 114,480 ( 5 % )",
+      "Total combinational functions": "4,936 / 114,480 ( 4 % )",
+      "Dedicated logic registers": "3,187 / 114,480 ( 3 % )",
+      "Total registers": "3187",
+      "Total pins": "106 / 529 ( 20 % )",
+      "Total virtual pins": "0",
+      "Total memory bits": "0 / 3,981,312 ( 0 % )",
+      "Embedded Multiplier 9-bit elements": "0 / 532 ( 0 % )",
+      "Total PLLs": "0 / 4 ( 0 % )"
+    },
+    "timing_summary_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.sta.summary",
+    "next_steps": [
+      "quartus_timing for the timing report",
+      "quartus_read_reports for details",
+      "quartus_error_analyzer if status is 'failed'"
+    ]
+  },
+  "ex5_timing": {
+    "status": "success",
+    "stage": "sta",
+    "project": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\lab8.qpf",
+    "revision": "lab8",
+    "quartus": {
+      "edition": "Lite",
+      "version": "24.1std.0",
+      "build": "1077"
+    },
+    "command": [
+      "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_sta.exe",
+      "lab8",
+      "--rev=lab8"
+    ],
+    "return_code": 0,
+    "duration_s": 3.5,
+    "process_error": null,
+    "quartus_reported": {
+      "summary_file": null,
+      "status_text": null,
+      "result_line": {
+        "outcome": "successful",
+        "errors": 0,
+        "warnings": 1
+      }
+    },
+    "error_count": 0,
+    "warning_count": 1,
+    "critical_warning_count": 0,
+    "errors": [],
+    "critical_warnings": [],
+    "warnings": [
+      {
+        "severity": "Warning",
+        "id": 18236,
+        "message": "Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.",
+        "file": null,
+        "line": null,
+        "count": 1
+      }
+    ],
+    "messages_truncated": false,
+    "output_files": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.flow.rpt",
+        "bytes": 8024
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.sta.rpt",
+        "bytes": 433313
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.sta.summary",
+        "bytes": 1460
+      }
+    ],
+    "report_locations": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.asm.rpt",
+        "bytes": 4624
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.fit.rpt",
+        "bytes": 571838
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.fit.smsg",
+        "bytes": 703
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.fit.summary",
+        "bytes": 626
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.flow.rpt",
+        "bytes": 8024
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.jdi",
+        "bytes": 224
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.map.rpt",
+        "bytes": 57904
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.map.summary",
+        "bytes": 478
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.pin",
+        "bytes": 92370
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.sof",
+        "bytes": 3541727
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.sta.rpt",
+        "bytes": 433313
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.sta.summary",
+        "bytes": 1460
+      }
+    ],
+    "output_directory": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files",
+    "full_log_file": "C:\\Users\\ADMIN\\AppData\\Local\\quartus-fpga-assistant\\logs\\20261229-031830-quartus_sta-20672.log",
+    "stdout_tail": "============\r\n    Info (332119):     0.975               0.000 CLOCK_50 \r\nInfo (332146): Worst-case minimum pulse width slack is 9.685\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     9.685               0.000 CLOCK_50 \r\nInfo (332114): Report Metastability: Found 2 synchronizer chains.\r\n    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.\r\n    Info (332114): Number of Synchronizer Chains Found: 2\r\n    Info (332114): Shortest Synchronizer Chain: 2 Registers\r\n    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000\r\n    Info (332114): Worst Case Available Settling Time: 30.048 ns\r\nInfo: Analyzing Fast 1200mV 0C Model\r\nInfo (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.\r\nInfo (332146): Worst-case setup slack is 9.742\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     9.742               0.000 CLOCK_50 \r\nInfo (332146): Worst-case hold slack is 0.181\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     0.181               0.000 CLOCK_50 \r\nInfo (332146): Worst-case recovery slack is 17.586\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):    17.586               0.000 CLOCK_50 \r\nInfo (332146): Worst-case removal slack is 0.510\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     0.510               0.000 CLOCK_50 \r\nInfo (332146): Worst-case minimum pulse width slack is 9.263\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     9.263               0.000 CLOCK_50 \r\nInfo (332114): Report Metastability: Found 2 synchronizer chains.\r\n    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.\r\n    Info (332114): Number of Synchronizer Chains Found: 2\r\n    Info (332114): Shortest Synchronizer Chain: 2 Registers\r\n    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000\r\n    Info (332114): Worst Case Available Settling Time: 34.427 ns\r\nInfo (332102): Design is not fully constrained for setup requirements\r\nInfo (332102): Design is not fully constrained for hold requirements\r\nInfo: Quartus Prime Timing Analyzer was successful. 0 errors, 1 warning\r\n    Info: Peak virtual memory: 4956 megabytes\r\n    Info: Processing ended: Tue Dec 29 03:18:29 2026\r\n    Info: Elapsed time: 00:00:03\r\n    Info: Total CPU time (on all processors): 00:00:03\r\n",
+    "stderr": "",
+    "timing": {
+      "report_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.sta.rpt",
+      "summary_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files\\lab8.sta.summary",
+      "clocks": [
+        {
+          "Clock Name": "CLOCK_50",
+          "Type": "Base",
+          "Period": "20.000",
+          "Frequency": "50.0 MHz",
+          "Rise": "0.000",
+          "Fall": "10.000",
+          "Duty Cycle": "",
+          "Divide by": "",
+          "Multiply by": "",
+          "Phase": "",
+          "Offset": "",
+          "Edge List": "",
+          "Edge Shift": "",
+          "Inverted": "",
+          "Master": "",
+          "Source": "",
+          "Targets": "{ CLOCK_50 }"
+        }
+      ],
+      "fmax": [
+        {
+          "model": "Slow 1200mV 85C",
+          "fmax_mhz": 50.28,
+          "restricted_fmax_mhz": 50.28,
+          "clock": "CLOCK_50",
+          "note": ""
+        },
+        {
+          "model": "Slow 1200mV 0C",
+          "fmax_mhz": 54.64,
+          "restricted_fmax_mhz": 54.64,
+          "clock": "CLOCK_50",
+          "note": ""
+        }
+      ],
+      "slack_summary": [
+        {
+          "type": "Slow 1200mV 85C Model Setup 'CLOCK_50'",
+          "slack_ns": 0.111,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 85C",
+          "analysis": "Setup",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 85C Model Hold 'CLOCK_50'",
+          "slack_ns": 0.401,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 85C",
+          "analysis": "Hold",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 85C Model Recovery 'CLOCK_50'",
+          "slack_ns": 15.503,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 85C",
+          "analysis": "Recovery",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 85C Model Removal 'CLOCK_50'",
+          "slack_ns": 1.07,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 85C",
+          "analysis": "Removal",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 85C Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 9.673,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 85C",
+          "analysis": "Minimum Pulse Width",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 0C Model Setup 'CLOCK_50'",
+          "slack_ns": 1.697,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 0C",
+          "analysis": "Setup",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 0C Model Hold 'CLOCK_50'",
+          "slack_ns": 0.353,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 0C",
+          "analysis": "Hold",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 0C Model Recovery 'CLOCK_50'",
+          "slack_ns": 15.838,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 0C",
+          "analysis": "Recovery",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 0C Model Removal 'CLOCK_50'",
+          "slack_ns": 0.975,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 0C",
+          "analysis": "Removal",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 9.685,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 0C",
+          "analysis": "Minimum Pulse Width",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Fast 1200mV 0C Model Setup 'CLOCK_50'",
+          "slack_ns": 9.742,
+          "tns_ns": 0.0,
+          "model": "Fast 1200mV 0C",
+          "analysis": "Setup",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Fast 1200mV 0C Model Hold 'CLOCK_50'",
+          "slack_ns": 0.181,
+          "tns_ns": 0.0,
+          "model": "Fast 1200mV 0C",
+          "analysis": "Hold",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Fast 1200mV 0C Model Recovery 'CLOCK_50'",
+          "slack_ns": 17.586,
+          "tns_ns": 0.0,
+          "model": "Fast 1200mV 0C",
+          "analysis": "Recovery",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Fast 1200mV 0C Model Removal 'CLOCK_50'",
+          "slack_ns": 0.51,
+          "tns_ns": 0.0,
+          "model": "Fast 1200mV 0C",
+          "analysis": "Removal",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Fast 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 9.263,
+          "tns_ns": 0.0,
+          "model": "Fast 1200mV 0C",
+          "analysis": "Minimum Pulse Width",
+          "clock": "CLOCK_50"
+        }
+      ],
+      "worst_setup_slack_ns": 0.111,
+      "worst_hold_slack_ns": 0.181,
+      "timing_met": true,
+      "unconstrained_paths": [
+        [
+          "Illegal Clocks",
+          "0",
+          "0"
+        ],
+        [
+          "Unconstrained Clocks",
+          "0",
+          "0"
+        ],
+        [
+          "Unconstrained Input Ports",
+          "19",
+          "19"
+        ],
+        [
+          "Unconstrained Input Port Paths",
+          "7066",
+          "7066"
+        ],
+        [
+          "Unconstrained Output Ports",
+          "79",
+          "79"
+        ],
+        [
+          "Unconstrained Output Port Paths",
+          "39909",
+          "39909"
+        ]
+      ],
+      "worst_paths": [],
+      "explanations": [
+        "Unconstrained Input Ports: 19 (setup) / 19 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "Unconstrained Input Port Paths: 7066 (setup) / 7066 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "Unconstrained Output Ports: 79 (setup) / 79 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "Unconstrained Output Port Paths: 39909 (setup) / 39909 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "No negative slack reported in the Quartus summaries for the analysed models."
+      ]
+    }
+  },
+  "ex5_reports_overview": {
+    "status": "ok",
+    "project": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\lab8.qpf",
+    "revision": "lab8",
+    "output_directory": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files",
+    "stage_status": {
+      "map": "Successful - Tue Dec 29 03:16:50 2026",
+      "fit": "Successful - Tue Dec 29 03:18:14 2026"
+    },
+    "flow_summary": {
+      "Flow Status": "Successful - Tue Dec 29 03:18:20 2026",
+      "Quartus Prime Version": "24.1std.0 Build 1077 03/04/2025 SC Lite Edition",
+      "Revision Name": "lab8",
+      "Top-level Entity Name": "lab8_top",
+      "Family": "Cyclone IV E",
+      "Device": "EP4CE115F29C7",
+      "Timing Models": "Final",
+      "Total logic elements": "5,602 / 114,480 ( 5 % )",
+      "Total combinational functions": "4,936 / 114,480 ( 4 % )",
+      "Dedicated logic registers": "3,187 / 114,480 ( 3 % )",
+      "Total registers": "3187",
+      "Total pins": "106 / 529 ( 20 % )",
+      "Total virtual pins": "0",
+      "Total memory bits": "0 / 3,981,312 ( 0 % )",
+      "Embedded Multiplier 9-bit elements": "0 / 532 ( 0 % )",
+      "Total PLLs": "0 / 4 ( 0 % )"
+    },
+    "compilation_status": "Successful - Tue Dec 29 03:18:20 2026",
+    "message_counts": {
+      "errors": 0,
+      "critical_warnings": 0,
+      "warnings": 18
+    },
+    "errors": [],
+    "critical_warnings": [],
+    "warnings": [
+      {
+        "severity": "Warning",
+        "id": 18236,
+        "message": "Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.",
+        "file": null,
+        "line": null,
+        "source_report": "lab8.asm.rpt",
+        "count": 3
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.data_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "source_report": "lab8.map.rpt",
+        "count": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.waddr_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "source_report": "lab8.map.rpt",
+        "count": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.we_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "source_report": "lab8.map.rpt",
+        "count": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 13024,
+        "message": "Output pins are stuck at VCC or GND",
+        "file": null,
+        "line": null,
+        "source_report": "lab8.map.rpt",
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[3]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "source_report": "lab8.map.rpt",
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[4]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "source_report": "lab8.map.rpt",
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[5]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "source_report": "lab8.map.rpt",
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[6]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "source_report": "lab8.map.rpt",
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 21074,
+        "message": "Design contains 3 input pin(s) that do not drive logic",
+        "file": null,
+        "line": null,
+        "source_report": "lab8.map.rpt",
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"KEY[2]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 26",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 26,
+        "source_report": "lab8.map.rpt",
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"KEY[3]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 26",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 26,
+        "source_report": "lab8.map.rpt",
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"SW[11]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 27",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 27,
+        "source_report": "lab8.map.rpt",
+        "count": 1
+      }
+    ],
+    "resource_utilization": {
+      "Total logic elements": "5,602 / 114,480 ( 5 % )",
+      "Total combinational functions": "4,936 / 114,480 ( 4 % )",
+      "Dedicated logic registers": "3,187 / 114,480 ( 3 % )",
+      "Total registers": "3187",
+      "Total pins": "106 / 529 ( 20 % )",
+      "Total virtual pins": "0",
+      "Total memory bits": "0 / 3,981,312 ( 0 % )",
+      "Embedded Multiplier 9-bit elements": "0 / 532 ( 0 % )",
+      "Total PLLs": "0 / 4 ( 0 % )"
+    },
+    "resource_source": "lab8.fit.summary",
+    "timing_summary": [
+      {
+        "type": "Slow 1200mV 85C Model Setup 'CLOCK_50'",
+        "slack_ns": 0.111,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 85C",
+        "analysis": "Setup",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 85C Model Hold 'CLOCK_50'",
+        "slack_ns": 0.401,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 85C",
+        "analysis": "Hold",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 85C Model Recovery 'CLOCK_50'",
+        "slack_ns": 15.503,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 85C",
+        "analysis": "Recovery",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 85C Model Removal 'CLOCK_50'",
+        "slack_ns": 1.07,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 85C",
+        "analysis": "Removal",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 85C Model Minimum Pulse Width 'CLOCK_50'",
+        "slack_ns": 9.673,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 85C",
+        "analysis": "Minimum Pulse Width",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 0C Model Setup 'CLOCK_50'",
+        "slack_ns": 1.697,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 0C",
+        "analysis": "Setup",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 0C Model Hold 'CLOCK_50'",
+        "slack_ns": 0.353,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 0C",
+        "analysis": "Hold",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 0C Model Recovery 'CLOCK_50'",
+        "slack_ns": 15.838,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 0C",
+        "analysis": "Recovery",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 0C Model Removal 'CLOCK_50'",
+        "slack_ns": 0.975,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 0C",
+        "analysis": "Removal",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'",
+        "slack_ns": 9.685,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 0C",
+        "analysis": "Minimum Pulse Width",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Fast 1200mV 0C Model Setup 'CLOCK_50'",
+        "slack_ns": 9.742,
+        "tns_ns": 0.0,
+        "model": "Fast 1200mV 0C",
+        "analysis": "Setup",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Fast 1200mV 0C Model Hold 'CLOCK_50'",
+        "slack_ns": 0.181,
+        "tns_ns": 0.0,
+        "model": "Fast 1200mV 0C",
+        "analysis": "Hold",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Fast 1200mV 0C Model Recovery 'CLOCK_50'",
+        "slack_ns": 17.586,
+        "tns_ns": 0.0,
+        "model": "Fast 1200mV 0C",
+        "analysis": "Recovery",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Fast 1200mV 0C Model Removal 'CLOCK_50'",
+        "slack_ns": 0.51,
+        "tns_ns": 0.0,
+        "model": "Fast 1200mV 0C",
+        "analysis": "Removal",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Fast 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'",
+        "slack_ns": 9.263,
+        "tns_ns": 0.0,
+        "model": "Fast 1200mV 0C",
+        "analysis": "Minimum Pulse Width",
+        "clock": "CLOCK_50"
+      }
+    ],
+    "available_reports": [
+      {
+        "file": "lab8.asm.rpt",
+        "bytes": 4624
+      },
+      {
+        "file": "lab8.done",
+        "bytes": 26
+      },
+      {
+        "file": "lab8.fit.rpt",
+        "bytes": 571838
+      },
+      {
+        "file": "lab8.fit.smsg",
+        "bytes": 703
+      },
+      {
+        "file": "lab8.fit.summary",
+        "bytes": 626
+      },
+      {
+        "file": "lab8.flow.rpt",
+        "bytes": 8024
+      },
+      {
+        "file": "lab8.jdi",
+        "bytes": 224
+      },
+      {
+        "file": "lab8.map.rpt",
+        "bytes": 57904
+      },
+      {
+        "file": "lab8.map.summary",
+        "bytes": 478
+      },
+      {
+        "file": "lab8.pin",
+        "bytes": 92370
+      },
+      {
+        "file": "lab8.sld",
+        "bytes": 21
+      },
+      {
+        "file": "lab8.sof",
+        "bytes": 3541727
+      },
+      {
+        "file": "lab8.sta.rpt",
+        "bytes": 433313
+      },
+      {
+        "file": "lab8.sta.summary",
+        "bytes": 1460
+      }
+    ],
+    "note": null
+  },
+  "ex5_error_analysis": {
+    "status": "ok",
+    "source": "reports in C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\output_files + last run log C:\\Users\\ADMIN\\AppData\\Local\\quartus-fpga-assistant\\logs\\20261229-031830-quartus_sta-20672.log",
+    "distinct_errors": 0,
+    "distinct_critical_warnings": 0,
+    "distinct_warnings": 13,
+    "by_category": {
+      "unclassified": 4,
+      "stuck_outputs": 1,
+      "stuck_pin": 4,
+      "unused_input_pins": 4
+    },
+    "analysis": [
+      {
+        "severity": "Warning",
+        "id": 18236,
+        "message": "Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.",
+        "file": null,
+        "line": null,
+        "category": "unclassified",
+        "likely_cause": "No built-in explanation for this message ID; read the full message text.",
+        "suggested_fixes": [
+          "Search the Quartus message ID in the Quartus Help / Altera knowledge base.",
+          "Fix errors in order: the first error often causes the following ones."
+        ],
+        "recommended_files": [],
+        "occurrences": 3
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.data_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "category": "unclassified",
+        "likely_cause": "No built-in explanation for this message ID; read the full message text.",
+        "suggested_fixes": [
+          "Search the Quartus message ID in the Quartus Help / Altera knowledge base.",
+          "Fix errors in order: the first error often causes the following ones."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v"
+        ],
+        "occurrences": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.waddr_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "category": "unclassified",
+        "likely_cause": "No built-in explanation for this message ID; read the full message text.",
+        "suggested_fixes": [
+          "Search the Quartus message ID in the Quartus Help / Altera knowledge base.",
+          "Fix errors in order: the first error often causes the following ones."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v"
+        ],
+        "occurrences": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.we_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "category": "unclassified",
+        "likely_cause": "No built-in explanation for this message ID; read the full message text.",
+        "suggested_fixes": [
+          "Search the Quartus message ID in the Quartus Help / Altera knowledge base.",
+          "Fix errors in order: the first error often causes the following ones."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v"
+        ],
+        "occurrences": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 13024,
+        "message": "Output pins are stuck at VCC or GND",
+        "file": null,
+        "line": null,
+        "category": "stuck_outputs",
+        "likely_cause": "Output pins are stuck at VCC/GND, i.e. the logic driving them was optimised away or is constant.",
+        "suggested_fixes": [
+          "Check that the outputs depend on live inputs/registers.",
+          "Check resets and enables are not tied constant."
+        ],
+        "recommended_files": [],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[3]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "category": "stuck_pin",
+        "likely_cause": "A pin is stuck at a constant level.",
+        "suggested_fixes": [
+          "Check the logic driving this pin for constant propagation."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v"
+        ],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[4]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "category": "stuck_pin",
+        "likely_cause": "A pin is stuck at a constant level.",
+        "suggested_fixes": [
+          "Check the logic driving this pin for constant propagation."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v"
+        ],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[5]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "category": "stuck_pin",
+        "likely_cause": "A pin is stuck at a constant level.",
+        "suggested_fixes": [
+          "Check the logic driving this pin for constant propagation."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v"
+        ],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[6]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "category": "stuck_pin",
+        "likely_cause": "A pin is stuck at a constant level.",
+        "suggested_fixes": [
+          "Check the logic driving this pin for constant propagation."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v"
+        ],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 21074,
+        "message": "Design contains 3 input pin(s) that do not drive logic",
+        "file": null,
+        "line": null,
+        "category": "unused_input_pins",
+        "likely_cause": "Input pins do not drive any logic.",
+        "suggested_fixes": [
+          "Harmless if intentional; otherwise connect them."
+        ],
+        "recommended_files": [],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"KEY[2]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 26",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 26,
+        "category": "unused_input_pins",
+        "likely_cause": "No output depends on an input pin.",
+        "suggested_fixes": [
+          "Harmless if intentional; otherwise connect them."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v"
+        ],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"KEY[3]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 26",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 26,
+        "category": "unused_input_pins",
+        "likely_cause": "No output depends on an input pin.",
+        "suggested_fixes": [
+          "Harmless if intentional; otherwise connect them."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v"
+        ],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"SW[11]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 27",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 27,
+        "category": "unused_input_pins",
+        "likely_cause": "No output depends on an input pin.",
+        "suggested_fixes": [
+          "Harmless if intentional; otherwise connect them."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v"
+        ],
+        "occurrences": 1
+      }
+    ],
+    "truncated": false,
+    "files_to_review": {
+      "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v": [
+        8
+      ],
+      "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v": [
+        26,
+        27,
+        29
+      ]
+    },
+    "advice": "Fix errors in the order reported; later errors are often consequences of the first. No files were modified - ask the user before editing source files.",
+    "no_messages_found": false
+  },
+  "ex6_tcl_create": {
+    "returncode": 0,
+    "stdout": "Info: *******************************************************************\nInfo: Running Quartus Prime Shell\n    Info: Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition\n    Info: Copyright (C) 2025  Altera Corporation. All rights reserved.\n    Info: Your use of Altera Corporation's design tools, logic functions \n    Info: and other software and tools, and any partner logic \n    Info: functions, and any output files from any of the foregoing \n    Info: (including device programming or simulation files), and any \n    Info: associated documentation or information are expressly subject \n    Info: to the terms and conditions of the Altera Program License \n    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,\n    Info: the Altera IP License Agreement, or other applicable license\n    Info: agreement, including, without limitation, that your use is for\n    Info: the sole purpose of programming logic devices manufactured by\n    Info: Altera and sold by Altera or its authorized distributors.  Please\n    Info: refer to the Altera Software License Subscription Agreements \n    Info: on the Quartus Prime software download page.\n    Info: Processing started: Tue Dec 29 03:18:30 2026\nInfo: Command: quartus_sh -t create_project_exp6.tcl\nInfo (125061): Changed top-level design entity name to \"lab8_top\"\nInfo: Created project 'lab8_exp6' (top=lab8_top, PROG1=test_ext.dat) with 106 verified DE2-115 pin assignments.\nInfo (23030): Evaluation of Tcl script create_project_exp6.tcl was successful\nInfo: Quartus Prime Shell was successful. 0 errors, 0 warnings\n    Info: Peak virtual memory: 4755 megabytes\n    Info: Processing ended: Tue Dec 29 03:18:30 2026\n    Info: Elapsed time: 00:00:00\n    Info: Total CPU time (on all processors): 00:00:00\n",
+    "stderr": "TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize\n"
+  },
+  "ex6_project_info": {
+    "status": "ok",
+    "project_name": "lab8_exp6",
+    "project_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\lab8_exp6.qpf",
+    "revision": "lab8_exp6",
+    "settings_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\lab8_exp6.qsf",
+    "top_level_entity": "lab8_top",
+    "family": "Cyclone IV E",
+    "device": "EP4CE115F29C7",
+    "quartus_version_created": "24.1STD.0",
+    "last_quartus_version": "24.1std.0 Lite Edition",
+    "output_directory": "output_files",
+    "source_files": [
+      {
+        "type": "SDC_FILE",
+        "kind": "sdc",
+        "path": "../../lab8/board/lab8.sdc",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\board\\lab8.sdc"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../../lab8/rtl/mux2.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\mux2.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../../lab8/rtl/adder.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\adder.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../../lab8/rtl/sl2.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\sl2.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../../lab8/rtl/flopenr.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\flopenr.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../../lab8/rtl/regfile.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\regfile.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../../lab8/rtl/alu.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\alu.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../../lab8/rtl/imem.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\imem.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../../lab8/rtl/dmem.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\rtl\\dmem.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../../lab8/exp6/immext.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\exp6\\immext.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../../lab8/exp6/aludec.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\exp6\\aludec.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../../lab8/exp6/maindec.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\exp6\\maindec.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../../lab8/exp6/controller.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\exp6\\controller.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../../lab8/exp6/datapath.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\exp6\\datapath.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../../lab8/exp6/mips.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\exp6\\mips.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../../lab8/board/lab8_board.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\board\\lab8_board.v"
+      },
+      {
+        "type": "VERILOG_FILE",
+        "kind": "verilog",
+        "path": "../../lab8/board/lab8_top.v",
+        "exists": true,
+        "resolved": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\lab8\\board\\lab8_top.v"
+      }
+    ],
+    "source_file_missing": [],
+    "sourced_tcl_scripts": [],
+    "pin_assignment_count": 106,
+    "pin_assignments": [
+      {
+        "pin": "PIN_Y2",
+        "signal": "CLOCK_50"
+      },
+      {
+        "pin": "PIN_H22",
+        "signal": "HEX0[6]"
+      },
+      {
+        "pin": "PIN_J22",
+        "signal": "HEX0[5]"
+      },
+      {
+        "pin": "PIN_L25",
+        "signal": "HEX0[4]"
+      },
+      {
+        "pin": "PIN_L26",
+        "signal": "HEX0[3]"
+      },
+      {
+        "pin": "PIN_E17",
+        "signal": "HEX0[2]"
+      },
+      {
+        "pin": "PIN_F22",
+        "signal": "HEX0[1]"
+      },
+      {
+        "pin": "PIN_G18",
+        "signal": "HEX0[0]"
+      },
+      {
+        "pin": "PIN_U24",
+        "signal": "HEX1[6]"
+      },
+      {
+        "pin": "PIN_U23",
+        "signal": "HEX1[5]"
+      },
+      {
+        "pin": "PIN_W25",
+        "signal": "HEX1[4]"
+      },
+      {
+        "pin": "PIN_W22",
+        "signal": "HEX1[3]"
+      },
+      {
+        "pin": "PIN_W21",
+        "signal": "HEX1[2]"
+      },
+      {
+        "pin": "PIN_Y22",
+        "signal": "HEX1[1]"
+      },
+      {
+        "pin": "PIN_M24",
+        "signal": "HEX1[0]"
+      },
+      {
+        "pin": "PIN_W28",
+        "signal": "HEX2[6]"
+      },
+      {
+        "pin": "PIN_W27",
+        "signal": "HEX2[5]"
+      },
+      {
+        "pin": "PIN_Y26",
+        "signal": "HEX2[4]"
+      },
+      {
+        "pin": "PIN_W26",
+        "signal": "HEX2[3]"
+      },
+      {
+        "pin": "PIN_Y25",
+        "signal": "HEX2[2]"
+      },
+      {
+        "pin": "PIN_AA26",
+        "signal": "HEX2[1]"
+      },
+      {
+        "pin": "PIN_AA25",
+        "signal": "HEX2[0]"
+      },
+      {
+        "pin": "PIN_Y19",
+        "signal": "HEX3[6]"
+      },
+      {
+        "pin": "PIN_AF23",
+        "signal": "HEX3[5]"
+      },
+      {
+        "pin": "PIN_AD24",
+        "signal": "HEX3[4]"
+      },
+      {
+        "pin": "PIN_AA21",
+        "signal": "HEX3[3]"
+      },
+      {
+        "pin": "PIN_AB20",
+        "signal": "HEX3[2]"
+      },
+      {
+        "pin": "PIN_U21",
+        "signal": "HEX3[1]"
+      },
+      {
+        "pin": "PIN_V21",
+        "signal": "HEX3[0]"
+      },
+      {
+        "pin": "PIN_AE18",
+        "signal": "HEX4[6]"
+      },
+      {
+        "pin": "PIN_AF19",
+        "signal": "HEX4[5]"
+      },
+      {
+        "pin": "PIN_AE19",
+        "signal": "HEX4[4]"
+      },
+      {
+        "pin": "PIN_AH21",
+        "signal": "HEX4[3]"
+      },
+      {
+        "pin": "PIN_AG21",
+        "signal": "HEX4[2]"
+      },
+      {
+        "pin": "PIN_AA19",
+        "signal": "HEX4[1]"
+      },
+      {
+        "pin": "PIN_AB19",
+        "signal": "HEX4[0]"
+      },
+      {
+        "pin": "PIN_AH18",
+        "signal": "HEX5[6]"
+      },
+      {
+        "pin": "PIN_AF18",
+        "signal": "HEX5[5]"
+      },
+      {
+        "pin": "PIN_AG19",
+        "signal": "HEX5[4]"
+      },
+      {
+        "pin": "PIN_AH19",
+        "signal": "HEX5[3]"
+      },
+      {
+        "pin": "PIN_AB18",
+        "signal": "HEX5[2]"
+      },
+      {
+        "pin": "PIN_AC18",
+        "signal": "HEX5[1]"
+      },
+      {
+        "pin": "PIN_AD18",
+        "signal": "HEX5[0]"
+      },
+      {
+        "pin": "PIN_AC17",
+        "signal": "HEX6[6]"
+      },
+      {
+        "pin": "PIN_AA15",
+        "signal": "HEX6[5]"
+      },
+      {
+        "pin": "PIN_AB15",
+        "signal": "HEX6[4]"
+      },
+      {
+        "pin": "PIN_AB17",
+        "signal": "HEX6[3]"
+      },
+      {
+        "pin": "PIN_AA16",
+        "signal": "HEX6[2]"
+      },
+      {
+        "pin": "PIN_AB16",
+        "signal": "HEX6[1]"
+      },
+      {
+        "pin": "PIN_AA17",
+        "signal": "HEX6[0]"
+      },
+      {
+        "pin": "PIN_AA14",
+        "signal": "HEX7[6]"
+      },
+      {
+        "pin": "PIN_AG18",
+        "signal": "HEX7[5]"
+      },
+      {
+        "pin": "PIN_AF17",
+        "signal": "HEX7[4]"
+      },
+      {
+        "pin": "PIN_AH17",
+        "signal": "HEX7[3]"
+      },
+      {
+        "pin": "PIN_AG17",
+        "signal": "HEX7[2]"
+      },
+      {
+        "pin": "PIN_AE17",
+        "signal": "HEX7[1]"
+      },
+      {
+        "pin": "PIN_AD17",
+        "signal": "HEX7[0]"
+      },
+      {
+        "pin": "PIN_R24",
+        "signal": "KEY[3]"
+      },
+      {
+        "pin": "PIN_N21",
+        "signal": "KEY[2]"
+      },
+      {
+        "pin": "PIN_M21",
+        "signal": "KEY[1]"
+      },
+      {
+        "pin": "PIN_M23",
+        "signal": "KEY[0]"
+      },
+      {
+        "pin": "PIN_F17",
+        "signal": "LEDG[8]"
+      },
+      {
+        "pin": "PIN_G21",
+        "signal": "LEDG[7]"
+      },
+      {
+        "pin": "PIN_G22",
+        "signal": "LEDG[6]"
+      },
+      {
+        "pin": "PIN_G20",
+        "signal": "LEDG[5]"
+      },
+      {
+        "pin": "PIN_H21",
+        "signal": "LEDG[4]"
+      },
+      {
+        "pin": "PIN_E24",
+        "signal": "LEDG[3]"
+      },
+      {
+        "pin": "PIN_E25",
+        "signal": "LEDG[2]"
+      },
+      {
+        "pin": "PIN_E22",
+        "signal": "LEDG[1]"
+      },
+      {
+        "pin": "PIN_E21",
+        "signal": "LEDG[0]"
+      },
+      {
+        "pin": "PIN_H15",
+        "signal": "LEDR[17]"
+      },
+      {
+        "pin": "PIN_G16",
+        "signal": "LEDR[16]"
+      },
+      {
+        "pin": "PIN_G15",
+        "signal": "LEDR[15]"
+      },
+      {
+        "pin": "PIN_F15",
+        "signal": "LEDR[14]"
+      },
+      {
+        "pin": "PIN_H17",
+        "signal": "LEDR[13]"
+      },
+      {
+        "pin": "PIN_J16",
+        "signal": "LEDR[12]"
+      },
+      {
+        "pin": "PIN_H16",
+        "signal": "LEDR[11]"
+      },
+      {
+        "pin": "PIN_J15",
+        "signal": "LEDR[10]"
+      },
+      {
+        "pin": "PIN_G17",
+        "signal": "LEDR[9]"
+      },
+      {
+        "pin": "PIN_J17",
+        "signal": "LEDR[8]"
+      },
+      {
+        "pin": "PIN_H19",
+        "signal": "LEDR[7]"
+      },
+      {
+        "pin": "PIN_J19",
+        "signal": "LEDR[6]"
+      },
+      {
+        "pin": "PIN_E18",
+        "signal": "LEDR[5]"
+      },
+      {
+        "pin": "PIN_F18",
+        "signal": "LEDR[4]"
+      },
+      {
+        "pin": "PIN_F21",
+        "signal": "LEDR[3]"
+      },
+      {
+        "pin": "PIN_E19",
+        "signal": "LEDR[2]"
+      },
+      {
+        "pin": "PIN_F19",
+        "signal": "LEDR[1]"
+      },
+      {
+        "pin": "PIN_G19",
+        "signal": "LEDR[0]"
+      },
+      {
+        "pin": "PIN_Y23",
+        "signal": "SW[17]"
+      },
+      {
+        "pin": "PIN_Y24",
+        "signal": "SW[16]"
+      },
+      {
+        "pin": "PIN_AA22",
+        "signal": "SW[15]"
+      },
+      {
+        "pin": "PIN_AA23",
+        "signal": "SW[14]"
+      },
+      {
+        "pin": "PIN_AA24",
+        "signal": "SW[13]"
+      },
+      {
+        "pin": "PIN_AB23",
+        "signal": "SW[12]"
+      },
+      {
+        "pin": "PIN_AB24",
+        "signal": "SW[11]"
+      },
+      {
+        "pin": "PIN_AC24",
+        "signal": "SW[10]"
+      },
+      {
+        "pin": "PIN_AB25",
+        "signal": "SW[9]"
+      },
+      {
+        "pin": "PIN_AC25",
+        "signal": "SW[8]"
+      },
+      {
+        "pin": "PIN_AB26",
+        "signal": "SW[7]"
+      },
+      {
+        "pin": "PIN_AD26",
+        "signal": "SW[6]"
+      },
+      {
+        "pin": "PIN_AC26",
+        "signal": "SW[5]"
+      },
+      {
+        "pin": "PIN_AB27",
+        "signal": "SW[4]"
+      },
+      {
+        "pin": "PIN_AD27",
+        "signal": "SW[3]"
+      },
+      {
+        "pin": "PIN_AC27",
+        "signal": "SW[2]"
+      },
+      {
+        "pin": "PIN_AC28",
+        "signal": "SW[1]"
+      },
+      {
+        "pin": "PIN_AB28",
+        "signal": "SW[0]"
+      }
+    ],
+    "pin_conflicts": [],
+    "io_standards": {
+      "CLOCK_50": "3.3-V LVTTL",
+      "HEX0[6]": "2.5 V",
+      "HEX0[5]": "2.5 V",
+      "HEX0[4]": "2.5 V",
+      "HEX0[3]": "2.5 V",
+      "HEX0[2]": "2.5 V",
+      "HEX0[1]": "2.5 V",
+      "HEX0[0]": "2.5 V",
+      "HEX1[6]": "2.5 V",
+      "HEX1[5]": "2.5 V",
+      "HEX1[4]": "2.5 V",
+      "HEX1[3]": "2.5 V",
+      "HEX1[2]": "2.5 V",
+      "HEX1[1]": "2.5 V",
+      "HEX1[0]": "2.5 V",
+      "HEX2[6]": "2.5 V",
+      "HEX2[5]": "2.5 V",
+      "HEX2[4]": "2.5 V",
+      "HEX2[3]": "2.5 V",
+      "HEX2[2]": "2.5 V",
+      "HEX2[1]": "2.5 V",
+      "HEX2[0]": "2.5 V",
+      "HEX3[6]": "3.3-V LVTTL",
+      "HEX3[5]": "3.3-V LVTTL",
+      "HEX3[4]": "3.3-V LVTTL",
+      "HEX3[3]": "3.3-V LVTTL",
+      "HEX3[2]": "3.3-V LVTTL",
+      "HEX3[1]": "2.5 V",
+      "HEX3[0]": "2.5 V",
+      "HEX4[6]": "3.3-V LVTTL",
+      "HEX4[5]": "3.3-V LVTTL",
+      "HEX4[4]": "3.3-V LVTTL",
+      "HEX4[3]": "3.3-V LVTTL",
+      "HEX4[2]": "3.3-V LVTTL",
+      "HEX4[1]": "3.3-V LVTTL",
+      "HEX4[0]": "3.3-V LVTTL",
+      "HEX5[6]": "3.3-V LVTTL",
+      "HEX5[5]": "3.3-V LVTTL",
+      "HEX5[4]": "3.3-V LVTTL",
+      "HEX5[3]": "3.3-V LVTTL",
+      "HEX5[2]": "3.3-V LVTTL",
+      "HEX5[1]": "3.3-V LVTTL",
+      "HEX5[0]": "3.3-V LVTTL",
+      "HEX6[6]": "3.3-V LVTTL",
+      "HEX6[5]": "3.3-V LVTTL",
+      "HEX6[4]": "3.3-V LVTTL",
+      "HEX6[3]": "3.3-V LVTTL",
+      "HEX6[2]": "3.3-V LVTTL",
+      "HEX6[1]": "3.3-V LVTTL",
+      "HEX6[0]": "3.3-V LVTTL",
+      "HEX7[6]": "3.3-V LVTTL",
+      "HEX7[5]": "3.3-V LVTTL",
+      "HEX7[4]": "3.3-V LVTTL",
+      "HEX7[3]": "3.3-V LVTTL",
+      "HEX7[2]": "3.3-V LVTTL",
+      "HEX7[1]": "3.3-V LVTTL",
+      "HEX7[0]": "3.3-V LVTTL",
+      "KEY[3]": "2.5 V",
+      "KEY[2]": "2.5 V",
+      "KEY[1]": "2.5 V",
+      "KEY[0]": "2.5 V",
+      "LEDG[8]": "2.5 V",
+      "LEDG[7]": "2.5 V",
+      "LEDG[6]": "2.5 V",
+      "LEDG[5]": "2.5 V",
+      "LEDG[4]": "2.5 V",
+      "LEDG[3]": "2.5 V",
+      "LEDG[2]": "2.5 V",
+      "LEDG[1]": "2.5 V",
+      "LEDG[0]": "2.5 V",
+      "LEDR[17]": "2.5 V",
+      "LEDR[16]": "2.5 V",
+      "LEDR[15]": "2.5 V",
+      "LEDR[14]": "2.5 V",
+      "LEDR[13]": "2.5 V",
+      "LEDR[12]": "2.5 V",
+      "LEDR[11]": "2.5 V",
+      "LEDR[10]": "2.5 V",
+      "LEDR[9]": "2.5 V",
+      "LEDR[8]": "2.5 V",
+      "LEDR[7]": "2.5 V",
+      "LEDR[6]": "2.5 V",
+      "LEDR[5]": "2.5 V",
+      "LEDR[4]": "2.5 V",
+      "LEDR[3]": "2.5 V",
+      "LEDR[2]": "2.5 V",
+      "LEDR[1]": "2.5 V",
+      "LEDR[0]": "2.5 V",
+      "SW[17]": "2.5 V",
+      "SW[16]": "2.5 V",
+      "SW[15]": "2.5 V",
+      "SW[14]": "2.5 V",
+      "SW[13]": "2.5 V",
+      "SW[12]": "2.5 V",
+      "SW[11]": "2.5 V",
+      "SW[10]": "2.5 V",
+      "SW[9]": "2.5 V",
+      "SW[8]": "2.5 V",
+      "SW[7]": "2.5 V",
+      "SW[6]": "2.5 V",
+      "SW[5]": "2.5 V",
+      "SW[4]": "2.5 V",
+      "SW[3]": "2.5 V",
+      "SW[2]": "2.5 V",
+      "SW[1]": "2.5 V",
+      "SW[0]": "2.5 V"
+    },
+    "clock_assignments": {
+      "sdc_clocks": [
+        {
+          "sdc": "../../lab8/board/lab8.sdc",
+          "create_clock": [
+            {
+              "name": "CLOCK_50",
+              "period_ns": 20.0,
+              "frequency_mhz": 50.0,
+              "port": "CLOCK_50"
+            }
+          ],
+          "create_generated_clock": [],
+          "derive_pll_clocks": false,
+          "other_constraints": [
+            "derive_clock_uncertainty"
+          ]
+        }
+      ],
+      "fmax_requirements": []
+    },
+    "ip_references": [],
+    "megafunction_instances_detected": {},
+    "other_global_assignments": {
+      "FAMILY": "Cyclone IV E",
+      "DEVICE": "EP4CE115F29C7",
+      "TOP_LEVEL_ENTITY": "lab8_top",
+      "ORIGINAL_QUARTUS_VERSION": "24.1STD.0",
+      "PROJECT_CREATION_TIME_DATE": "03:18:30  DECEMBER 29, 2026",
+      "LAST_QUARTUS_VERSION": "24.1std.0 Lite Edition",
+      "PROJECT_OUTPUT_DIRECTORY": "output_files",
+      "MIN_CORE_JUNCTION_TEMP": "0",
+      "MAX_CORE_JUNCTION_TEMP": "85",
+      "ERROR_CHECK_FREQUENCY_DIVISOR": "1",
+      "NOMINAL_CORE_SUPPLY_VOLTAGE": "1.2V",
+      "POWER_PRESET_COOLING_SOLUTION": "23 MM HEAT SINK WITH 200 LFPM AIRFLOW",
+      "POWER_BOARD_THERMAL_MODEL": "NONE (CONSERVATIVE)"
+    }
+  },
+  "ex6_compile": {
+    "status": "success",
+    "stage": "compile",
+    "project": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\lab8_exp6.qpf",
+    "revision": "lab8_exp6",
+    "quartus": {
+      "edition": "Lite",
+      "version": "24.1std.0",
+      "build": "1077"
+    },
+    "command": [
+      "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_sh.exe",
+      "--flow",
+      "compile",
+      "lab8_exp6",
+      "-c",
+      "lab8_exp6"
+    ],
+    "return_code": 0,
+    "duration_s": 109.93,
+    "process_error": null,
+    "quartus_reported": {
+      "summary_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.flow.rpt",
+      "status_text": "Successful - Tue Dec 29 03:20:15 2026",
+      "result_line": {
+        "outcome": "successful",
+        "errors": 0,
+        "warnings": 22
+      }
+    },
+    "error_count": 0,
+    "warning_count": 22,
+    "critical_warning_count": 0,
+    "errors": [],
+    "critical_warnings": [],
+    "warnings": [
+      {
+        "severity": "Warning",
+        "id": 18236,
+        "message": "Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.",
+        "file": null,
+        "line": null,
+        "count": 4
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.data_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "count": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.waddr_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "count": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.we_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "count": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 13024,
+        "message": "Output pins are stuck at VCC or GND",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[3]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[4]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[5]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[6]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 21074,
+        "message": "Design contains 3 input pin(s) that do not drive logic",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"KEY[2]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 26",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 26,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"KEY[3]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 26",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 26,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"SW[11]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 27",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 27,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 292013,
+        "message": "Feature LogicLock is only available with a valid subscription license. You can purchase a software subscription to gain full access to this feature.",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15714,
+        "message": "Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 169177,
+        "message": "1 pins must meet Intel FPGA requirements for 3.3-, 3.0-, and 2.5-V interfaces. For more information, refer to AN 447: Interfacing Cyclone IV E Devices with 3.3/3.0/2.5-V LVTTL/LVCMOS I/O Systems.",
+        "file": null,
+        "line": null,
+        "count": 1
+      }
+    ],
+    "messages_truncated": false,
+    "output_files": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.asm.rpt",
+        "bytes": 4895
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.fit.rpt",
+        "bytes": 572308
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.fit.smsg",
+        "bytes": 703
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.fit.summary",
+        "bytes": 631
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.flow.rpt",
+        "bytes": 7826
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.jdi",
+        "bytes": 229
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.map.rpt",
+        "bytes": 58817
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.map.summary",
+        "bytes": 483
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.pin",
+        "bytes": 92375
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.sld",
+        "bytes": 21
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.sof",
+        "bytes": 3541742
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.sta.rpt",
+        "bytes": 439182
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.sta.summary",
+        "bytes": 1460
+      }
+    ],
+    "report_locations": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.asm.rpt",
+        "bytes": 4895
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.fit.rpt",
+        "bytes": 572308
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.fit.smsg",
+        "bytes": 703
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.fit.summary",
+        "bytes": 631
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.flow.rpt",
+        "bytes": 7826
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.jdi",
+        "bytes": 229
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.map.rpt",
+        "bytes": 58817
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.map.summary",
+        "bytes": 483
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.pin",
+        "bytes": 92375
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.sof",
+        "bytes": 3541742
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.sta.rpt",
+        "bytes": 439182
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.sta.summary",
+        "bytes": 1460
+      }
+    ],
+    "output_directory": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files",
+    "full_log_file": "C:\\Users\\ADMIN\\AppData\\Local\\quartus-fpga-assistant\\logs\\20261229-032020-quartus_compile-20672.log",
+    "stdout_tail": "re no specified synchronizers in the design.\r\n    Info (332114): Number of Synchronizer Chains Found: 2\r\n    Info (332114): Shortest Synchronizer Chain: 2 Registers\r\n    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000\r\n    Info (332114): Worst Case Available Settling Time: 30.723 ns\r\nInfo: Analyzing Fast 1200mV 0C Model\r\nInfo (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.\r\nInfo (332146): Worst-case setup slack is 9.918\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     9.918               0.000 CLOCK_50 \r\nInfo (332146): Worst-case hold slack is 0.183\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     0.183               0.000 CLOCK_50 \r\nInfo (332146): Worst-case recovery slack is 17.316\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):    17.316               0.000 CLOCK_50 \r\nInfo (332146): Worst-case removal slack is 0.586\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     0.586               0.000 CLOCK_50 \r\nInfo (332146): Worst-case minimum pulse width slack is 9.263\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     9.263               0.000 CLOCK_50 \r\nInfo (332114): Report Metastability: Found 2 synchronizer chains.\r\n    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.\r\n    Info (332114): Number of Synchronizer Chains Found: 2\r\n    Info (332114): Shortest Synchronizer Chain: 2 Registers\r\n    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000\r\n    Info (332114): Worst Case Available Settling Time: 34.905 ns\r\nInfo (332102): Design is not fully constrained for setup requirements\r\nInfo (332102): Design is not fully constrained for hold requirements\r\nInfo: Quartus Prime Timing Analyzer was successful. 0 errors, 1 warning\r\n    Info: Peak virtual memory: 5096 megabytes\r\n    Info: Processing ended: Tue Dec 29 03:20:20 2026\r\n    Info: Elapsed time: 00:00:04\r\n    Info: Total CPU time (on all processors): 00:00:05\r\nInfo (293000): Quartus Prime Full Compilation was successful. 0 errors, 22 warnings\r\nInfo (23030): Evaluation of Tcl script c:/altera_lite/24.1std/quartus/common/tcl/internal/qsh_flow.tcl was successful\r\nInfo: Quartus Prime Shell was successful. 0 errors, 22 warnings\r\n    Info: Peak virtual memory: 4703 megabytes\r\n    Info: Processing ended: Tue Dec 29 03:20:20 2026\r\n    Info: Elapsed time: 00:01:49\r\n    Info: Total CPU time (on all processors): 00:00:01\r\n",
+    "stderr": "",
+    "resource_usage_after_fit": {
+      "Total logic elements": "5,462 / 114,480 ( 5 % )",
+      "Total combinational functions": "4,770 / 114,480 ( 4 % )",
+      "Dedicated logic registers": "3,187 / 114,480 ( 3 % )",
+      "Total registers": "3187",
+      "Total pins": "106 / 529 ( 20 % )",
+      "Total virtual pins": "0",
+      "Total memory bits": "0 / 3,981,312 ( 0 % )",
+      "Embedded Multiplier 9-bit elements": "0 / 532 ( 0 % )",
+      "Total PLLs": "0 / 4 ( 0 % )"
+    },
+    "timing_summary_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.sta.summary",
+    "next_steps": [
+      "quartus_timing for the timing report",
+      "quartus_read_reports for details",
+      "quartus_error_analyzer if status is 'failed'"
+    ]
+  },
+  "ex6_timing": {
+    "status": "success",
+    "stage": "sta",
+    "project": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\lab8_exp6.qpf",
+    "revision": "lab8_exp6",
+    "quartus": {
+      "edition": "Lite",
+      "version": "24.1std.0",
+      "build": "1077"
+    },
+    "command": [
+      "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_sta.exe",
+      "lab8_exp6",
+      "--rev=lab8_exp6"
+    ],
+    "return_code": 0,
+    "duration_s": 3.42,
+    "process_error": null,
+    "quartus_reported": {
+      "summary_file": null,
+      "status_text": null,
+      "result_line": {
+        "outcome": "successful",
+        "errors": 0,
+        "warnings": 1
+      }
+    },
+    "error_count": 0,
+    "warning_count": 1,
+    "critical_warning_count": 0,
+    "errors": [],
+    "critical_warnings": [],
+    "warnings": [
+      {
+        "severity": "Warning",
+        "id": 18236,
+        "message": "Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.",
+        "file": null,
+        "line": null,
+        "count": 1
+      }
+    ],
+    "messages_truncated": false,
+    "output_files": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.flow.rpt",
+        "bytes": 8079
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.sta.rpt",
+        "bytes": 440030
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.sta.summary",
+        "bytes": 1460
+      }
+    ],
+    "report_locations": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.asm.rpt",
+        "bytes": 4895
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.fit.rpt",
+        "bytes": 572308
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.fit.smsg",
+        "bytes": 703
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.fit.summary",
+        "bytes": 631
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.flow.rpt",
+        "bytes": 8079
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.jdi",
+        "bytes": 229
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.map.rpt",
+        "bytes": 58817
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.map.summary",
+        "bytes": 483
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.pin",
+        "bytes": 92375
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.sof",
+        "bytes": 3541742
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.sta.rpt",
+        "bytes": 440030
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.sta.summary",
+        "bytes": 1460
+      }
+    ],
+    "output_directory": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files",
+    "full_log_file": "C:\\Users\\ADMIN\\AppData\\Local\\quartus-fpga-assistant\\logs\\20261229-032024-quartus_sta-20672.log",
+    "stdout_tail": "============\r\n    Info (332119):     1.162               0.000 CLOCK_50 \r\nInfo (332146): Worst-case minimum pulse width slack is 9.685\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     9.685               0.000 CLOCK_50 \r\nInfo (332114): Report Metastability: Found 2 synchronizer chains.\r\n    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.\r\n    Info (332114): Number of Synchronizer Chains Found: 2\r\n    Info (332114): Shortest Synchronizer Chain: 2 Registers\r\n    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000\r\n    Info (332114): Worst Case Available Settling Time: 30.723 ns\r\nInfo: Analyzing Fast 1200mV 0C Model\r\nInfo (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.\r\nInfo (332146): Worst-case setup slack is 9.918\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     9.918               0.000 CLOCK_50 \r\nInfo (332146): Worst-case hold slack is 0.183\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     0.183               0.000 CLOCK_50 \r\nInfo (332146): Worst-case recovery slack is 17.316\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):    17.316               0.000 CLOCK_50 \r\nInfo (332146): Worst-case removal slack is 0.586\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     0.586               0.000 CLOCK_50 \r\nInfo (332146): Worst-case minimum pulse width slack is 9.263\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     9.263               0.000 CLOCK_50 \r\nInfo (332114): Report Metastability: Found 2 synchronizer chains.\r\n    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.\r\n    Info (332114): Number of Synchronizer Chains Found: 2\r\n    Info (332114): Shortest Synchronizer Chain: 2 Registers\r\n    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000\r\n    Info (332114): Worst Case Available Settling Time: 34.905 ns\r\nInfo (332102): Design is not fully constrained for setup requirements\r\nInfo (332102): Design is not fully constrained for hold requirements\r\nInfo: Quartus Prime Timing Analyzer was successful. 0 errors, 1 warning\r\n    Info: Peak virtual memory: 4940 megabytes\r\n    Info: Processing ended: Tue Dec 29 03:20:24 2026\r\n    Info: Elapsed time: 00:00:03\r\n    Info: Total CPU time (on all processors): 00:00:03\r\n",
+    "stderr": "",
+    "timing": {
+      "report_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.sta.rpt",
+      "summary_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files\\lab8_exp6.sta.summary",
+      "clocks": [
+        {
+          "Clock Name": "CLOCK_50",
+          "Type": "Base",
+          "Period": "20.000",
+          "Frequency": "50.0 MHz",
+          "Rise": "0.000",
+          "Fall": "10.000",
+          "Duty Cycle": "",
+          "Divide by": "",
+          "Multiply by": "",
+          "Phase": "",
+          "Offset": "",
+          "Edge List": "",
+          "Edge Shift": "",
+          "Inverted": "",
+          "Master": "",
+          "Source": "",
+          "Targets": "{ CLOCK_50 }"
+        }
+      ],
+      "fmax": [
+        {
+          "model": "Slow 1200mV 85C",
+          "fmax_mhz": 50.89,
+          "restricted_fmax_mhz": 50.89,
+          "clock": "CLOCK_50",
+          "note": ""
+        },
+        {
+          "model": "Slow 1200mV 0C",
+          "fmax_mhz": 54.85,
+          "restricted_fmax_mhz": 54.85,
+          "clock": "CLOCK_50",
+          "note": ""
+        }
+      ],
+      "slack_summary": [
+        {
+          "type": "Slow 1200mV 85C Model Setup 'CLOCK_50'",
+          "slack_ns": 0.35,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 85C",
+          "analysis": "Setup",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 85C Model Hold 'CLOCK_50'",
+          "slack_ns": 0.402,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 85C",
+          "analysis": "Hold",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 85C Model Recovery 'CLOCK_50'",
+          "slack_ns": 15.035,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 85C",
+          "analysis": "Recovery",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 85C Model Removal 'CLOCK_50'",
+          "slack_ns": 1.258,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 85C",
+          "analysis": "Removal",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 85C Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 9.673,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 85C",
+          "analysis": "Minimum Pulse Width",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 0C Model Setup 'CLOCK_50'",
+          "slack_ns": 1.767,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 0C",
+          "analysis": "Setup",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 0C Model Hold 'CLOCK_50'",
+          "slack_ns": 0.354,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 0C",
+          "analysis": "Hold",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 0C Model Recovery 'CLOCK_50'",
+          "slack_ns": 15.389,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 0C",
+          "analysis": "Recovery",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 0C Model Removal 'CLOCK_50'",
+          "slack_ns": 1.162,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 0C",
+          "analysis": "Removal",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 9.685,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 0C",
+          "analysis": "Minimum Pulse Width",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Fast 1200mV 0C Model Setup 'CLOCK_50'",
+          "slack_ns": 9.918,
+          "tns_ns": 0.0,
+          "model": "Fast 1200mV 0C",
+          "analysis": "Setup",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Fast 1200mV 0C Model Hold 'CLOCK_50'",
+          "slack_ns": 0.183,
+          "tns_ns": 0.0,
+          "model": "Fast 1200mV 0C",
+          "analysis": "Hold",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Fast 1200mV 0C Model Recovery 'CLOCK_50'",
+          "slack_ns": 17.316,
+          "tns_ns": 0.0,
+          "model": "Fast 1200mV 0C",
+          "analysis": "Recovery",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Fast 1200mV 0C Model Removal 'CLOCK_50'",
+          "slack_ns": 0.586,
+          "tns_ns": 0.0,
+          "model": "Fast 1200mV 0C",
+          "analysis": "Removal",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Fast 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 9.263,
+          "tns_ns": 0.0,
+          "model": "Fast 1200mV 0C",
+          "analysis": "Minimum Pulse Width",
+          "clock": "CLOCK_50"
+        }
+      ],
+      "worst_setup_slack_ns": 0.35,
+      "worst_hold_slack_ns": 0.183,
+      "timing_met": true,
+      "unconstrained_paths": [
+        [
+          "Illegal Clocks",
+          "0",
+          "0"
+        ],
+        [
+          "Unconstrained Clocks",
+          "0",
+          "0"
+        ],
+        [
+          "Unconstrained Input Ports",
+          "19",
+          "19"
+        ],
+        [
+          "Unconstrained Input Port Paths",
+          "7066",
+          "7066"
+        ],
+        [
+          "Unconstrained Output Ports",
+          "79",
+          "79"
+        ],
+        [
+          "Unconstrained Output Port Paths",
+          "35733",
+          "35733"
+        ]
+      ],
+      "worst_paths": [],
+      "explanations": [
+        "Unconstrained Input Ports: 19 (setup) / 19 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "Unconstrained Input Port Paths: 7066 (setup) / 7066 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "Unconstrained Output Ports: 79 (setup) / 79 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "Unconstrained Output Port Paths: 35733 (setup) / 35733 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "No negative slack reported in the Quartus summaries for the analysed models."
+      ]
+    }
+  },
+  "ex6_reports_overview": {
+    "status": "ok",
+    "project": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\lab8_exp6.qpf",
+    "revision": "lab8_exp6",
+    "output_directory": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files",
+    "stage_status": {
+      "map": "Successful - Tue Dec 29 03:18:50 2026",
+      "fit": "Successful - Tue Dec 29 03:20:10 2026"
+    },
+    "flow_summary": {
+      "Flow Status": "Successful - Tue Dec 29 03:20:15 2026",
+      "Quartus Prime Version": "24.1std.0 Build 1077 03/04/2025 SC Lite Edition",
+      "Revision Name": "lab8_exp6",
+      "Top-level Entity Name": "lab8_top",
+      "Family": "Cyclone IV E",
+      "Device": "EP4CE115F29C7",
+      "Timing Models": "Final",
+      "Total logic elements": "5,462 / 114,480 ( 5 % )",
+      "Total combinational functions": "4,770 / 114,480 ( 4 % )",
+      "Dedicated logic registers": "3,187 / 114,480 ( 3 % )",
+      "Total registers": "3187",
+      "Total pins": "106 / 529 ( 20 % )",
+      "Total virtual pins": "0",
+      "Total memory bits": "0 / 3,981,312 ( 0 % )",
+      "Embedded Multiplier 9-bit elements": "0 / 532 ( 0 % )",
+      "Total PLLs": "0 / 4 ( 0 % )"
+    },
+    "compilation_status": "Successful - Tue Dec 29 03:20:15 2026",
+    "message_counts": {
+      "errors": 0,
+      "critical_warnings": 0,
+      "warnings": 18
+    },
+    "errors": [],
+    "critical_warnings": [],
+    "warnings": [
+      {
+        "severity": "Warning",
+        "id": 18236,
+        "message": "Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.",
+        "file": null,
+        "line": null,
+        "source_report": "lab8_exp6.asm.rpt",
+        "count": 3
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.data_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "source_report": "lab8_exp6.map.rpt",
+        "count": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.waddr_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "source_report": "lab8_exp6.map.rpt",
+        "count": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.we_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "source_report": "lab8_exp6.map.rpt",
+        "count": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 13024,
+        "message": "Output pins are stuck at VCC or GND",
+        "file": null,
+        "line": null,
+        "source_report": "lab8_exp6.map.rpt",
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[3]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "source_report": "lab8_exp6.map.rpt",
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[4]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "source_report": "lab8_exp6.map.rpt",
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[5]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "source_report": "lab8_exp6.map.rpt",
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[6]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "source_report": "lab8_exp6.map.rpt",
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 21074,
+        "message": "Design contains 3 input pin(s) that do not drive logic",
+        "file": null,
+        "line": null,
+        "source_report": "lab8_exp6.map.rpt",
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"KEY[2]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 26",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 26,
+        "source_report": "lab8_exp6.map.rpt",
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"KEY[3]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 26",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 26,
+        "source_report": "lab8_exp6.map.rpt",
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"SW[11]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 27",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 27,
+        "source_report": "lab8_exp6.map.rpt",
+        "count": 1
+      }
+    ],
+    "resource_utilization": {
+      "Total logic elements": "5,462 / 114,480 ( 5 % )",
+      "Total combinational functions": "4,770 / 114,480 ( 4 % )",
+      "Dedicated logic registers": "3,187 / 114,480 ( 3 % )",
+      "Total registers": "3187",
+      "Total pins": "106 / 529 ( 20 % )",
+      "Total virtual pins": "0",
+      "Total memory bits": "0 / 3,981,312 ( 0 % )",
+      "Embedded Multiplier 9-bit elements": "0 / 532 ( 0 % )",
+      "Total PLLs": "0 / 4 ( 0 % )"
+    },
+    "resource_source": "lab8_exp6.fit.summary",
+    "timing_summary": [
+      {
+        "type": "Slow 1200mV 85C Model Setup 'CLOCK_50'",
+        "slack_ns": 0.35,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 85C",
+        "analysis": "Setup",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 85C Model Hold 'CLOCK_50'",
+        "slack_ns": 0.402,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 85C",
+        "analysis": "Hold",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 85C Model Recovery 'CLOCK_50'",
+        "slack_ns": 15.035,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 85C",
+        "analysis": "Recovery",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 85C Model Removal 'CLOCK_50'",
+        "slack_ns": 1.258,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 85C",
+        "analysis": "Removal",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 85C Model Minimum Pulse Width 'CLOCK_50'",
+        "slack_ns": 9.673,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 85C",
+        "analysis": "Minimum Pulse Width",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 0C Model Setup 'CLOCK_50'",
+        "slack_ns": 1.767,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 0C",
+        "analysis": "Setup",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 0C Model Hold 'CLOCK_50'",
+        "slack_ns": 0.354,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 0C",
+        "analysis": "Hold",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 0C Model Recovery 'CLOCK_50'",
+        "slack_ns": 15.389,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 0C",
+        "analysis": "Recovery",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 0C Model Removal 'CLOCK_50'",
+        "slack_ns": 1.162,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 0C",
+        "analysis": "Removal",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Slow 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'",
+        "slack_ns": 9.685,
+        "tns_ns": 0.0,
+        "model": "Slow 1200mV 0C",
+        "analysis": "Minimum Pulse Width",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Fast 1200mV 0C Model Setup 'CLOCK_50'",
+        "slack_ns": 9.918,
+        "tns_ns": 0.0,
+        "model": "Fast 1200mV 0C",
+        "analysis": "Setup",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Fast 1200mV 0C Model Hold 'CLOCK_50'",
+        "slack_ns": 0.183,
+        "tns_ns": 0.0,
+        "model": "Fast 1200mV 0C",
+        "analysis": "Hold",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Fast 1200mV 0C Model Recovery 'CLOCK_50'",
+        "slack_ns": 17.316,
+        "tns_ns": 0.0,
+        "model": "Fast 1200mV 0C",
+        "analysis": "Recovery",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Fast 1200mV 0C Model Removal 'CLOCK_50'",
+        "slack_ns": 0.586,
+        "tns_ns": 0.0,
+        "model": "Fast 1200mV 0C",
+        "analysis": "Removal",
+        "clock": "CLOCK_50"
+      },
+      {
+        "type": "Fast 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'",
+        "slack_ns": 9.263,
+        "tns_ns": 0.0,
+        "model": "Fast 1200mV 0C",
+        "analysis": "Minimum Pulse Width",
+        "clock": "CLOCK_50"
+      }
+    ],
+    "available_reports": [
+      {
+        "file": "lab8_exp6.asm.rpt",
+        "bytes": 4895
+      },
+      {
+        "file": "lab8_exp6.done",
+        "bytes": 26
+      },
+      {
+        "file": "lab8_exp6.fit.rpt",
+        "bytes": 572308
+      },
+      {
+        "file": "lab8_exp6.fit.smsg",
+        "bytes": 703
+      },
+      {
+        "file": "lab8_exp6.fit.summary",
+        "bytes": 631
+      },
+      {
+        "file": "lab8_exp6.flow.rpt",
+        "bytes": 8079
+      },
+      {
+        "file": "lab8_exp6.jdi",
+        "bytes": 229
+      },
+      {
+        "file": "lab8_exp6.map.rpt",
+        "bytes": 58817
+      },
+      {
+        "file": "lab8_exp6.map.summary",
+        "bytes": 483
+      },
+      {
+        "file": "lab8_exp6.pin",
+        "bytes": 92375
+      },
+      {
+        "file": "lab8_exp6.sld",
+        "bytes": 21
+      },
+      {
+        "file": "lab8_exp6.sof",
+        "bytes": 3541742
+      },
+      {
+        "file": "lab8_exp6.sta.rpt",
+        "bytes": 440030
+      },
+      {
+        "file": "lab8_exp6.sta.summary",
+        "bytes": 1460
+      }
+    ],
+    "note": null
+  },
+  "ex6_error_analysis": {
+    "status": "ok",
+    "source": "reports in C:\\Users\\ADMIN\\Documents\\DSD_lab\\lab5\\DSD_Lab5\\quartus\\exp6_board\\output_files + last run log C:\\Users\\ADMIN\\AppData\\Local\\quartus-fpga-assistant\\logs\\20261229-032024-quartus_sta-20672.log",
+    "distinct_errors": 0,
+    "distinct_critical_warnings": 0,
+    "distinct_warnings": 13,
+    "by_category": {
+      "unclassified": 4,
+      "stuck_outputs": 1,
+      "stuck_pin": 4,
+      "unused_input_pins": 4
+    },
+    "analysis": [
+      {
+        "severity": "Warning",
+        "id": 18236,
+        "message": "Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.",
+        "file": null,
+        "line": null,
+        "category": "unclassified",
+        "likely_cause": "No built-in explanation for this message ID; read the full message text.",
+        "suggested_fixes": [
+          "Search the Quartus message ID in the Quartus Help / Altera knowledge base.",
+          "Fix errors in order: the first error often causes the following ones."
+        ],
+        "recommended_files": [],
+        "occurrences": 3
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.data_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "category": "unclassified",
+        "likely_cause": "No built-in explanation for this message ID; read the full message text.",
+        "suggested_fixes": [
+          "Search the Quartus message ID in the Quartus Help / Altera knowledge base.",
+          "Fix errors in order: the first error often causes the following ones."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v"
+        ],
+        "occurrences": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.waddr_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "category": "unclassified",
+        "likely_cause": "No built-in explanation for this message ID; read the full message text.",
+        "suggested_fixes": [
+          "Search the Quartus message ID in the Quartus Help / Altera knowledge base.",
+          "Fix errors in order: the first error often causes the following ones."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v"
+        ],
+        "occurrences": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 10030,
+        "message": "Net \"RAM.we_a\" at imem.v(8) has no driver or initial value, using a default initial value '0' File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v Line: 8",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v",
+        "line": 8,
+        "category": "unclassified",
+        "likely_cause": "No built-in explanation for this message ID; read the full message text.",
+        "suggested_fixes": [
+          "Search the Quartus message ID in the Quartus Help / Altera knowledge base.",
+          "Fix errors in order: the first error often causes the following ones."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v"
+        ],
+        "occurrences": 2
+      },
+      {
+        "severity": "Warning",
+        "id": 13024,
+        "message": "Output pins are stuck at VCC or GND",
+        "file": null,
+        "line": null,
+        "category": "stuck_outputs",
+        "likely_cause": "Output pins are stuck at VCC/GND, i.e. the logic driving them was optimised away or is constant.",
+        "suggested_fixes": [
+          "Check that the outputs depend on live inputs/registers.",
+          "Check resets and enables are not tied constant."
+        ],
+        "recommended_files": [],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[3]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "category": "stuck_pin",
+        "likely_cause": "A pin is stuck at a constant level.",
+        "suggested_fixes": [
+          "Check the logic driving this pin for constant propagation."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v"
+        ],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[4]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "category": "stuck_pin",
+        "likely_cause": "A pin is stuck at a constant level.",
+        "suggested_fixes": [
+          "Check the logic driving this pin for constant propagation."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v"
+        ],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[5]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "category": "stuck_pin",
+        "likely_cause": "A pin is stuck at a constant level.",
+        "suggested_fixes": [
+          "Check the logic driving this pin for constant propagation."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v"
+        ],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[6]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 29",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 29,
+        "category": "stuck_pin",
+        "likely_cause": "A pin is stuck at a constant level.",
+        "suggested_fixes": [
+          "Check the logic driving this pin for constant propagation."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v"
+        ],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 21074,
+        "message": "Design contains 3 input pin(s) that do not drive logic",
+        "file": null,
+        "line": null,
+        "category": "unused_input_pins",
+        "likely_cause": "Input pins do not drive any logic.",
+        "suggested_fixes": [
+          "Harmless if intentional; otherwise connect them."
+        ],
+        "recommended_files": [],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"KEY[2]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 26",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 26,
+        "category": "unused_input_pins",
+        "likely_cause": "No output depends on an input pin.",
+        "suggested_fixes": [
+          "Harmless if intentional; otherwise connect them."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v"
+        ],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"KEY[3]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 26",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 26,
+        "category": "unused_input_pins",
+        "likely_cause": "No output depends on an input pin.",
+        "suggested_fixes": [
+          "Harmless if intentional; otherwise connect them."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v"
+        ],
+        "occurrences": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 15610,
+        "message": "No output dependent on input pin \"SW[11]\" File: C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v Line: 27",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v",
+        "line": 27,
+        "category": "unused_input_pins",
+        "likely_cause": "No output depends on an input pin.",
+        "suggested_fixes": [
+          "Harmless if intentional; otherwise connect them."
+        ],
+        "recommended_files": [
+          "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v"
+        ],
+        "occurrences": 1
+      }
+    ],
+    "truncated": false,
+    "files_to_review": {
+      "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v": [
+        8
+      ],
+      "C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v": [
+        26,
+        27,
+        29
+      ]
+    },
+    "advice": "Fix errors in the order reported; later errors are often consequences of the first. No files were modified - ask the user before editing source files.",
+    "no_messages_found": false
+  },
+  "jtag_detect": {
+    "status": "no_hardware",
+    "executed": false,
+    "usb_blaster_detected": false,
+    "cables": [],
+    "details": {
+      "commands": [
+        {
+          "argv": [
+            "C:\\altera_lite\\24.1std\\quartus\\bin64\\jtagconfig.exe"
+          ],
+          "return_code": 4,
+          "error": null
+        },
+        {
+          "argv": [
+            "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_pgm.exe",
+            "-l"
+          ],
+          "return_code": 0,
+          "error": null
+        }
+      ],
+      "jtagconfig_output": "No JTAG hardware available",
+      "pgm_list_output": "*****************\r\nInfo: Running Quartus Prime Programmer\r\n    Info: Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition\r\n    Info: Copyright (C) 2025  Altera Corporation. All rights reserved.\r\n    Info: Your use of Altera Corporation's design tools, logic functions \r\n    Info: and other software and tools, and any partner logic \r\n    Info: functions, and any output files from any of the foregoing \r\n    Info: (including device programming or simulation files), and any \r\n    Info: associated documentation or information are expressly subject \r\n    Info: to the terms and conditions of the Altera Program License \r\n    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,\r\n    Info: the Altera IP License Agreement, or other applicable license\r\n    Info: agreement, including, without limitation, that your use is for\r\n    Info: the sole purpose of programming logic devices manufactured by\r\n    Info: Altera and sold by Altera or its authorized distributors.  Please\r\n    Info: refer to the Altera Software License Subscription Agreements \r\n    Info: on the Quartus Prime software download page.\r\n    Info: Processing started: Tue Dec 29 03:20:24 2026\r\nInfo: Command: quartus_pgm -l\r\nInfo: Quartus Prime Programmer was successful. 0 errors, 0 warnings\r\n    Info: Peak virtual memory: 4429 megabytes\r\n    Info: Processing ended: Tue Dec 29 03:20:24 2026\r\n    Info: Elapsed time: 00:00:00\r\n    Info: Total CPU time (on all processors): 00:00:00\r\nNo JTAG hardware available",
+      "usb_blaster_detected": false
+    },
+    "guidance": [
+      "No JTAG cable detected. Check: board powered and USB-Blaster cable connected to the DE2-115 'USB Blaster' port, the Altera USB-Blaster driver installed (Windows Device Manager), and RUN/PROG switch in RUN for JTAG.",
+      "If another tool holds the cable (e.g. an open Quartus Programmer), close it and retry."
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+VCD info: dumpfile hex7seg_debounce.vcd opened for output.
+ok  hex7seg x=0 -> seg=1000000
+ok  hex7seg x=1 -> seg=1111001
+ok  hex7seg x=2 -> seg=0100100
+ok  hex7seg x=3 -> seg=0110000
+ok  hex7seg x=4 -> seg=0011001
+ok  hex7seg x=5 -> seg=0010010
+ok  hex7seg x=6 -> seg=0000010
+ok  hex7seg x=7 -> seg=1111000
+ok  hex7seg x=8 -> seg=0000000
+ok  hex7seg x=9 -> seg=0010000
+ok  hex7seg x=a -> seg=0001000
+ok  hex7seg x=b -> seg=0000011
+ok  hex7seg x=c -> seg=1000110
+ok  hex7seg x=d -> seg=0100001
+ok  hex7seg x=e -> seg=0000110
+ok  hex7seg x=f -> seg=0001110
+ok  debounce rejected 2-cycle bounce (q=0)
+ok  debounce accepted stable high (q=1)
+ok  debounce rejected release glitch (q=1)
+ok  debounce accepted stable low (q=0)
+hex7seg_debounce: 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\tb\tb_hex7seg_debounce.v:64: $finish called at 346 (1s)
+

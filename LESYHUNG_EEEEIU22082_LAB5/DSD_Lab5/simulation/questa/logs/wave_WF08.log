@@ -1,0 +1,87 @@
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 03:13:45 on Dec 29,2026
+# vlog -work work_exp6 C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/mux2.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/adder.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/sl2.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/immext.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/flopenr.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/regfile.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/alu.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/aludec.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/maindec.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/controller.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/datapath.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/mips.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/dmem.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/top.v C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v 
+# -- Compiling module mux2
+# -- Compiling module adder
+# -- Compiling module sl2
+# -- Compiling module immext
+# -- Compiling module flopenr
+# -- Compiling module regfile
+# -- Compiling module alu
+# -- Compiling module aludec
+# -- Compiling module maindec
+# -- Compiling module controller
+# -- Compiling module datapath
+# -- Compiling module mips
+# -- Compiling module imem
+# -- Compiling module dmem
+# -- Compiling module top
+# -- Compiling module tb_top
+# 
+# Top level modules:
+# 	tb_top
+# End time: 03:13:45 on Dec 29,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/WF08.wlf work_exp6.tb_top -GPROG="test_ext" 
+# Start time: 03:13:45 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 win64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.tb_top(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.immext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# delete wave not supported in batch mode
+# configure wave not supported in batch mode
+# configure wave not supported in batch mode
+# configure wave not supported in batch mode
+# 0
+# 0
+# test_ext: 22 instructions checked, 0 errors -> PASS
+# registers at the end (non-zero):
+#   $8 = 00008001
+#   $9 = 000080f1
+#   $11 = 0000000f
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v(47)
+#    Time: 245 ns  Iteration: 1  Instance: /tb_top
+# Break in Module tb_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v line 47
+# wave deletecursor not supported in batch mode
+# wave addcursor not supported in batch mode
+# wave addcursor not supported in batch mode
+# wave addcursor not supported in batch mode
+# wave addcursor not supported in batch mode
+# wave addcursor not supported in batch mode
+# wave zoomfull not supported in batch mode
+# 0
+# WF08 ready. Export GUI screenshot via: File -> Export -> Image... -> simulation/questa/screenshots/WF08_exp6_bne_ori.png
+#  quit -f
+# End time: 03:13:49 on Dec 29,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 1

@@ -1,0 +1,42 @@
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+Start time: 22:12:24 on Dec 28,2026
+vlog -work C:\Users\ADMIN\AppData\Local\Temp\tmpwed7jmgk\lint_work -lint -pedanticerrors c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\alu.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\aludec.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\controller.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\datapath.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\dp_fetch.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\dp_mem.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\dp_rtype.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\flopenr.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\flopr.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\maindec.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\mem.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\mips.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\mux2.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\mux3.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\mux4.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\regfile.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\signext.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\sl2.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\top.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\fpga\hex7seg.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\fpga\debounce.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\fpga\regfile_dbg.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\fpga\mem_dbg.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\fpga\datapath_dbg.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\fpga\mips_dbg.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\fpga\cpu_board.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\fpga\lab_demos.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\fpga\top_de2_115.v c:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\fpga\top_de2_115_lab.v 
+-- Compiling module alu
+-- Compiling module aludec
+-- Compiling module controller
+-- Compiling module datapath
+-- Compiling module dp_fetch
+-- Compiling module dp_mem
+-- Compiling module dp_rtype
+-- Compiling module flopenr
+-- Compiling module flopr
+-- Compiling module maindec
+-- Compiling module mem
+-- Compiling module mips
+-- Compiling module mux2
+-- Compiling module mux3
+-- Compiling module mux4
+-- Compiling module regfile
+-- Compiling module signext
+-- Compiling module sl2
+-- Compiling module top
+-- Compiling module hex7seg
+-- Compiling module debounce
+-- Compiling module regfile_dbg
+-- Compiling module mem_dbg
+-- Compiling module datapath_dbg
+-- Compiling module mips_dbg
+-- Compiling module cpu_board
+-- Compiling module lab_demos
+-- Compiling module top_de2_115
+-- Compiling module top_de2_115_lab
+
+Top level modules:
+	dp_fetch
+	dp_mem
+	dp_rtype
+	top
+	top_de2_115
+	top_de2_115_lab
+End time: 22:12:24 on Dec 28,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

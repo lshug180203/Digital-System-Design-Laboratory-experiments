@@ -1,0 +1,50 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/waveforms/tb_bne_edge_and_fpga.wlf work.tb_bne_edge_and_fpga 
+# Start time: 22:37:39 on Dec 28,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-143) Recognized 1 FSM in module "maindec(fast__1)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "maindec(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_bne_edge_and_fpga(fast)
+# Loading work.top_de2_115(fast)
+# Loading work.cpu_board(fast)
+# Loading work.debounce(fast)
+# Loading work.mips_dbg(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath_dbg(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux2(fast)
+# Loading work.flopr(fast)
+# Loading work.mux2(fast__1)
+# Loading work.regfile_dbg(fast)
+# Loading work.signext(fast)
+# Loading work.sl2(fast)
+# Loading work.mux4(fast)
+# Loading work.alu(fast)
+# Loading work.mux3(fast)
+# Loading work.mem_dbg(fast)
+# Loading work.hex7seg(fast)
+# Loading work.lab_demos(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast__1)
+# ok  lab_demos(9) BNE -> S12 (led[4]=1, hex[9]=1)
+# ok  BNE edge $0==$0 -> zero=1, pcen=0 (not taken)
+# ok  BNE edge 0x80000000!=0x7FFFFFFF (ovf) -> zero=0, pcen=1 (taken)
+# ok  BNE edge 0x80000000==0x80000000 -> zero=1, pcen=0 (not taken)
+# ok  BNE_STEP15 PC  = 00000014
+# ok  BNE_STEP15 IR  = 14430001
+# ok  BNE_STEP15 cyc = 0000000f
+# ok  BNE_RUN R[2]   = 00000007
+# ok  BNE_RUN R[3]   = 0000000a
+# ok  BNE_RUN R[4]   = 00000001
+# ok  BNE_RUN R[5]   = 0000000b
+# ok  BNE_RUN R[6]   = 00000007
+# ok  BNE_RUN R[7]   = 00000001
+# ok  BNE_RUN M[80]  = 00000007
+# ok  BNE_RUN M[84]  = 00000007
+# bne_edge_and_fpga: done=1, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_bne_edge_and_fpga.v(141)
+#    Time: 21630 ns  Iteration: 0  Instance: /tb_bne_edge_and_fpga
+# Break in Module tb_bne_edge_and_fpga at C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_bne_edge_and_fpga.v line 141
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_bne_edge_and_fpga.v line 141

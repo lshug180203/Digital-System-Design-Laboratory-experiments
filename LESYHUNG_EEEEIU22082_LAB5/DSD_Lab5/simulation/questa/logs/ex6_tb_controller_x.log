@@ -1,0 +1,30 @@
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_controller_x.log -voptargs=""+acc"" work_exp6.tb_controller_x 
+# Start time: 03:15:59 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_controller_x(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# add   zero=0 -> RegW=1 RegDst=1 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=010         ok
+# slt   zero=0 -> RegW=1 RegDst=1 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=111         ok
+# addi  zero=0 -> RegW=1 RegDst=0 ALUSrc=1 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=010         ok
+# lw    zero=0 -> RegW=1 RegDst=0 ALUSrc=1 MemW=0 MemtoReg=1 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=010         ok
+# sw    zero=0 -> RegW=0 RegDst=0 ALUSrc=1 MemW=1 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=010         ok
+# beq   zero=0 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=110         ok
+# beq   zero=1 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=1 ALUCtl=110         ok
+# bne   zero=0 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=1 ALUCtl=110         ok
+# bne   zero=1 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=110         ok
+# ori   zero=0 -> RegW=1 RegDst=0 ALUSrc=1 MemW=0 MemtoReg=0 Jump=0 ZeroExt=1 PCSrc=0 ALUCtl=001         ok
+# j     zero=0 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=1 ZeroExt=0 PCSrc=0 ALUCtl=010         ok
+# controller (Exp. 6): 11 rows, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller_x.v(42)
+#    Time: 11 ns  Iteration: 0  Instance: /tb_controller_x
+# Break in Module tb_controller_x at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller_x.v line 42
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller_x.v line 42
+# End time: 03:16:01 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex6_tb_controller_x (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex6_tb_controller_x.log) <<<
+# 
+# >>> Running ex6_tb_topx_test_ext (work_exp6.tb_top -GPROG="test_ext") <<<

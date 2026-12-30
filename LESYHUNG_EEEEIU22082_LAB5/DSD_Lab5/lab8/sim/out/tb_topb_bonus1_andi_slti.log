@@ -1,0 +1,10 @@
+﻿VCD info: dumpfile bonus1_andi_slti.vcd opened for output.
+bonus1_andi_slti: 16 instructions checked, 0 errors -> PASS
+registers at the end (non-zero):
+  $8 = ffffffec
+  $9 = 0000ffec
+  $10 = 0000800c
+  $11 = 00000001
+  $14 = 00000001
+  $15 = 00000007
+tb/tb_top.v:47: $finish called at 185000 (1ps)

@@ -1,0 +1,4 @@
+BEGIN 1:lab8_top:fast:work_base
+    show :  1:tb_lab8_top:fast:work_base
+    pc :  1:tb_lab8_top:fast:work_base
+END 

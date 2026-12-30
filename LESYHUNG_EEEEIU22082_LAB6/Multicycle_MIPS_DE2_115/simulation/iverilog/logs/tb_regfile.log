@@ -1,0 +1,7 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+$0 = 00000000   $31 = 1f1f1f1f
+regfile: 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\tb\tb_regfile.v:30: $finish called at 358 (1s)
+

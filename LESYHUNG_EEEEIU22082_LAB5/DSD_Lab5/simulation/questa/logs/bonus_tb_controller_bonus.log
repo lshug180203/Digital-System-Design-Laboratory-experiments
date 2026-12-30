@@ -1,0 +1,37 @@
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/bonus_tb_controller_bonus.log -voptargs=""+acc"" work_bonus.tb_controller_bonus 
+# Start time: 03:16:15 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_controller_bonus(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# add   z=0 -> RW=1 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=010         ok
+# sub   z=0 -> RW=1 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=110         ok
+# and   z=0 -> RW=1 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=000         ok
+# or    z=0 -> RW=1 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=001         ok
+# slt   z=0 -> RW=1 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=111         ok
+# jr    z=0 -> RW=0 RD=1 AS=0 MW=0 MR=0 J=0 JAL=0 JR=1 ZE=0 PS=0 ALU=010         ok
+# addi  z=0 -> RW=1 RD=0 AS=1 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=010         ok
+# slti  z=0 -> RW=1 RD=0 AS=1 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=111         ok
+# andi  z=0 -> RW=1 RD=0 AS=1 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=1 PS=0 ALU=000         ok
+# ori   z=0 -> RW=1 RD=0 AS=1 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=1 PS=0 ALU=001         ok
+# lw    z=0 -> RW=1 RD=0 AS=1 MW=0 MR=1 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=010         ok
+# sw    z=0 -> RW=0 RD=0 AS=1 MW=1 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=010         ok
+# beq   z=0 -> RW=0 RD=0 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=110         ok
+# beq   z=1 -> RW=0 RD=0 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=1 ALU=110         ok
+# bne   z=0 -> RW=0 RD=0 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=1 ALU=110         ok
+# bne   z=1 -> RW=0 RD=0 AS=0 MW=0 MR=0 J=0 JAL=0 JR=0 ZE=0 PS=0 ALU=110         ok
+# j     z=0 -> RW=0 RD=0 AS=0 MW=0 MR=0 J=1 JAL=0 JR=0 ZE=0 PS=0 ALU=010         ok
+# jal   z=0 -> RW=1 RD=0 AS=0 MW=0 MR=0 J=1 JAL=1 JR=0 ZE=0 PS=0 ALU=010         ok
+# controller (Bonus): 18 rows, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_controller_bonus.v(50)
+#    Time: 18 ns  Iteration: 0  Instance: /tb_controller_bonus
+# Break in Module tb_controller_bonus at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_controller_bonus.v line 50
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_controller_bonus.v line 50
+# End time: 03:16:17 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed bonus_tb_controller_bonus (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/bonus_tb_controller_bonus.log) <<<
+# 
+# >>> Running bonus1_tb_top_andi_slti (work_bonus.tb_top -GPROG="bonus1_andi_slti") <<<

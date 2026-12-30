@@ -1,0 +1,6 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+mux3: 16384 tests, 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\tb\tb_mux3.v:18: $finish called at 16384 (1s)
+

@@ -1,0 +1,9 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+a=0005  SignImm=00000005  SignImm<<2=00000014
+a=fff7  SignImm=fffffff7  SignImm<<2=ffffffdc
+a=8000  SignImm=ffff8000  SignImm<<2=fffe0000
+signext + sl2: 65536 tests, 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\tb\tb_signext_sl2.v:19: $finish called at 65539 (1s)
+

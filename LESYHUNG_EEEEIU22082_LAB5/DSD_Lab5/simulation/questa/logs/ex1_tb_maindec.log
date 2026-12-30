@@ -1,0 +1,23 @@
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_maindec.log -voptargs=""+acc"" work_base.tb_maindec 
+# Start time: 03:15:34 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_maindec(fast)
+# Loading work.maindec(fast)
+# op=000000 -> 110000010  expected 110000010     ok
+# op=100011 -> 101001000  expected 101001000     ok
+# op=101011 -> 001010000  expected 0x101x000     ok
+# op=000100 -> 000100001  expected 0x010x001     ok
+# op=001000 -> 101000000  expected 101000000     ok
+# op=000010 -> 000000100  expected 0xxx0x1xx     ok
+# maindec: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_maindec.v(32)
+#    Time: 6 ns  Iteration: 0  Instance: /tb_maindec
+# Break in Module tb_maindec at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_maindec.v line 32
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_maindec.v line 32
+# End time: 03:15:36 on Dec 29,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 1
+# >>> Completed ex1_tb_maindec (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex1_tb_maindec.log) <<<
+# 
+# >>> Running ex1_tb_mem (work_base.tb_mem ) <<<

@@ -1,0 +1,15 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/waveforms/tb_building_blocks_wave.wlf work.tb_building_blocks_wave 
+# Start time: 22:36:34 on Dec 28,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_building_blocks_wave(fast)
+# Loading work.flopenr(fast)
+# Loading work.mux4(fast)
+# Loading work.signext(fast)
+# Loading work.sl2(fast)
+# building_blocks_wave: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_building_blocks_wave.v(80)
+#    Time: 57 ns  Iteration: 0  Instance: /tb_building_blocks_wave
+# Break in Module tb_building_blocks_wave at C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_building_blocks_wave.v line 80
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_building_blocks_wave.v line 80

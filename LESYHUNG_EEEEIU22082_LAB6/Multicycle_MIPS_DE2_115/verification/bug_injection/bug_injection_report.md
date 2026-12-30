@@ -1,0 +1,11 @@
+# Bug Injection & Verification Report (Labs 3, 10, and 12)
+
+Five deliberate RTL bugs (exceeding the minimum of 3) were injected into isolated temporary copies of the verified RTL (leaving production `src/` clean) and executed against the verification suite. **Detection Rate: 5 / 5 (100%).** Full verbatim failure logs are archived in `verification/bug_injection/*.log`.
+
+| Bug ID | Modified Module | Injected Defect | Expected Failure | Detecting Testbench | Actual Verbatim First Failure Output | Corrective Action |
+|---|---|---|---|---|---|---|
+| **B1** | `src/maindec.v` | `BEQEX` (`S8`) sets `PCSrc = 2'b00` (`ALUResult`) instead of `2'b01` (`ALUOut`) | Taken `beq` loads `A - B = 0` into `PC` instead of BTA `0x28` | `tb_top` (`prog/main`) | `ERROR instr 9: pc=00000000 expected 00000028` | Restore `PCSrc = 2'b01` in row `BEQEX` (`16'b0000110000_00_01_01`) |
+| **B2** | `src/datapath.v` | `instrreg` changed from `flopenr` (enable `irwrite`) to `flopr` (always loads) | `IR` overwritten every cycle outside `S0`; protocol monitor fires before write mismatch | `mips_monitor` inside `tb_top` (`prog/main`) | `ASSERTION FAILED at 45: IR changed without IRWrite (state S9)` | Restore `flopenr #(32) instrreg (clk, reset, irwrite, readdata, instr);` |
+| **B3** | `src/controller.v` | Inverted `bne` polarity: `bne & zero` instead of `bne & ~zero` (Lab 12 logic) | Forward `bne $2, $3, loop` (`4 != 0`) not taken; falls into trap `addi $3, $0, 99` at `0x10` | `tb_top` (`prog/bne_test`) | `ERROR instr 4: pc=00000010 expected 00000014` / `reg write $3=00000063, expected $3=00000004` | Restore `assign pcen = pcwrite \| (branch & zero) \| (bne & ~zero);` |
+| **B4** | `src/maindec.v` | `BNEEX` (`S12`) sets `PCSrc = 2'b00` instead of `2'b01` (Lab 12 FSM output) | Taken `bne $2, $3, loop` loads `ALUResult = 4 - 0 = 0x00000004` into `PC` instead of `0x14` | `tb_top` (`prog/bne_test`) | `ERROR instr 4: pc=00000004 expected 00000014` | Restore `PCSrc = 2'b01` in row `BNEEX` (`16'b0000101000_00_01_01`) |
+| **B5** | `src/alu.v` | Removed overflow correction in `SLT`: `sum[31]` instead of `sum[31] ^ ovf` | Signed-overflow `SLT` comparisons invert polarity (`0x80000000 < 0x7FFFFFFF` yields `0`) | `tb_alu` (vectors #14–#19) | `ERROR #14: ctl=111 a=80000000 b=7fffffff -> 00000000 z=1 (exp 00000001 z=0)` | Restore `2'b11: result = {31'b0, sum[31] ^ ovf};` |

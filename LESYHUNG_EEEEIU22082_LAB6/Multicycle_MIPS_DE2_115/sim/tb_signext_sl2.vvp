@@ -1,0 +1,118 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\Users\ADMIN\IVERIL~1\lib\ivl\system.vpi";
+:vpi_module "C:\Users\ADMIN\IVERIL~1\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\Users\ADMIN\IVERIL~1\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\Users\ADMIN\IVERIL~1\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\Users\ADMIN\IVERIL~1\lib\ivl\va_math.vpi";
+S_0000025249206520 .scope module, "tb_signext_sl2" "tb_signext_sl2" 2 2;
+ .timescale 0 0;
+v0000025249217720_0 .var "a", 15 0;
+v00000252492177c0_0 .var/i "errors", 31 0;
+v0000025249217860_0 .var/i "i", 31 0;
+v0000025249217900_0 .net "y", 31 0, L_0000025249264250;  1 drivers
+v0000025249208a90_0 .net "ysh", 31 0, L_00000252492642f0;  1 drivers
+S_0000025249206ac0 .scope module, "se" "signext" 2 6, 3 2 0, S_0000025249206520;
+ .timescale 0 0;
+    .port_info 0 /INPUT 16 "a";
+    .port_info 1 /OUTPUT 32 "y";
+v00000252491e2eb0_0 .net *"_ivl_1", 0 0, L_0000025249264570;  1 drivers
+v000002524915b210_0 .net *"_ivl_2", 15 0, L_0000025249264070;  1 drivers
+v00000252492066b0_0 .net "a", 15 0, v0000025249217720_0;  1 drivers
+v0000025249206750_0 .net "y", 31 0, L_0000025249264250;  alias, 1 drivers
+L_0000025249264570 .part v0000025249217720_0, 15, 1;
+LS_0000025249264070_0_0 .concat [ 1 1 1 1], L_0000025249264570, L_0000025249264570, L_0000025249264570, L_0000025249264570;
+LS_0000025249264070_0_4 .concat [ 1 1 1 1], L_0000025249264570, L_0000025249264570, L_0000025249264570, L_0000025249264570;
+LS_0000025249264070_0_8 .concat [ 1 1 1 1], L_0000025249264570, L_0000025249264570, L_0000025249264570, L_0000025249264570;
+LS_0000025249264070_0_12 .concat [ 1 1 1 1], L_0000025249264570, L_0000025249264570, L_0000025249264570, L_0000025249264570;
+L_0000025249264070 .concat [ 4 4 4 4], LS_0000025249264070_0_0, LS_0000025249264070_0_4, LS_0000025249264070_0_8, LS_0000025249264070_0_12;
+L_0000025249264250 .concat [ 16 16 0 0], v0000025249217720_0, L_0000025249264070;
+S_0000025249206c50 .scope module, "sh" "sl2" 2 7, 4 2 0, S_0000025249206520;
+ .timescale 0 0;
+    .port_info 0 /INPUT 32 "a";
+    .port_info 1 /OUTPUT 32 "y";
+v0000025249206de0_0 .net *"_ivl_1", 29 0, L_00000252492646b0;  1 drivers
+L_0000025249265048 .functor BUFT 1, C4<00>, C4<0>, C4<0>, C4<0>;
+v0000025249217540_0 .net/2u *"_ivl_2", 1 0, L_0000025249265048;  1 drivers
+v00000252492175e0_0 .net "a", 31 0, L_0000025249264250;  alias, 1 drivers
+v0000025249217680_0 .net "y", 31 0, L_00000252492642f0;  alias, 1 drivers
+L_00000252492646b0 .part L_0000025249264250, 0, 30;
+L_00000252492642f0 .concat [ 2 30 0 0], L_0000025249265048, L_00000252492646b0;
+    .scope S_0000025249206520;
+T_0 ;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v00000252492177c0_0, 0, 32;
+    %end;
+    .thread T_0;
+    .scope S_0000025249206520;
+T_1 ;
+    %pushi/vec4 0, 0, 32;
+    %store/vec4 v0000025249217860_0, 0, 32;
+T_1.0 ;
+    %load/vec4 v0000025249217860_0;
+    %cmpi/s 65536, 0, 32;
+    %jmp/0xz T_1.1, 5;
+    %load/vec4 v0000025249217860_0;
+    %pad/s 16;
+    %store/vec4 v0000025249217720_0, 0, 16;
+    %delay 1, 0;
+    %load/vec4 v0000025249217900_0;
+    %load/vec4 v0000025249217720_0;
+    %pad/s 32;
+    %cmp/ne;
+    %jmp/1 T_1.4, 6;
+    %flag_mov 8, 6;
+    %load/vec4 v0000025249208a90_0;
+    %load/vec4 v0000025249217900_0;
+    %muli 4, 0, 32;
+    %cmp/ne;
+    %flag_or 6, 8;
+T_1.4;
+    %jmp/0xz  T_1.2, 6;
+    %vpi_call 2 12 "$display", "ERROR a=%h y=%h ysh=%h", v0000025249217720_0, v0000025249217900_0, v0000025249208a90_0 {0 0 0};
+    %load/vec4 v00000252492177c0_0;
+    %addi 1, 0, 32;
+    %store/vec4 v00000252492177c0_0, 0, 32;
+T_1.2 ;
+    %load/vec4 v0000025249217860_0;
+    %addi 1, 0, 32;
+    %store/vec4 v0000025249217860_0, 0, 32;
+    %jmp T_1.0;
+T_1.1 ;
+    %pushi/vec4 5, 0, 16;
+    %store/vec4 v0000025249217720_0, 0, 16;
+    %delay 1, 0;
+    %vpi_call 2 15 "$display", "a=%h  SignImm=%h  SignImm<<2=%h", v0000025249217720_0, v0000025249217900_0, v0000025249208a90_0 {0 0 0};
+    %pushi/vec4 65527, 0, 16;
+    %store/vec4 v0000025249217720_0, 0, 16;
+    %delay 1, 0;
+    %vpi_call 2 16 "$display", "a=%h  SignImm=%h  SignImm<<2=%h", v0000025249217720_0, v0000025249217900_0, v0000025249208a90_0 {0 0 0};
+    %pushi/vec4 32768, 0, 16;
+    %store/vec4 v0000025249217720_0, 0, 16;
+    %delay 1, 0;
+    %vpi_call 2 17 "$display", "a=%h  SignImm=%h  SignImm<<2=%h", v0000025249217720_0, v0000025249217900_0, v0000025249208a90_0 {0 0 0};
+    %load/vec4 v00000252492177c0_0;
+    %cmpi/ne 0, 0, 32;
+    %flag_mov 8, 4;
+    %jmp/0 T_1.5, 8;
+    %pushi/vec4 1178683724, 0, 32; draw_string_vec4
+    %jmp/1 T_1.6, 8;
+T_1.5 ; End of true expr.
+    %pushi/vec4 1346458451, 0, 32; draw_string_vec4
+    %jmp/0 T_1.6, 8;
+ ; End of false expr.
+    %blend;
+T_1.6;
+    %vpi_call 2 18 "$display", "signext + sl2: %0d tests, %0d errors -> %s", v0000025249217860_0, v00000252492177c0_0, S<0,vec4,u32> {1 0 0};
+    %vpi_call 2 19 "$finish" {0 0 0};
+    %end;
+    .thread T_1;
+# The file index is used to find the file name in the following table.
+:file_names 5;
+    "N/A";
+    "<interactive>";
+    "C:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\tb\tb_signext_sl2.v";
+    "C:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\signext.v";
+    "C:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\src\sl2.v";

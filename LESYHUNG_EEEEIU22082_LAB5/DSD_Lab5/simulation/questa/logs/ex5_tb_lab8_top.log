@@ -1,0 +1,47 @@
+# vsim -l C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex5_tb_lab8_top.log -voptargs=""+acc"" work_base.tb_lab8_top 
+# Start time: 03:15:56 on Dec 29,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_lab8_top(fast)
+# Loading work.lab8_top(fast)
+# Loading work.key_pulse(fast)
+# Loading work.tick_gen(fast)
+# Loading work.tick_gen(fast__1)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.regfile(fast)
+# Loading work.mux2(fast)
+# Loading work.signext(fast)
+# Loading work.mux2(fast__1)
+# Loading work.alu(fast)
+# Loading work.sl2(fast)
+# Loading work.imem(fast)
+# Loading work.imem(fast__1)
+# Loading work.dmem(fast)
+# Loading work.hex7seg(fast)
+# ok    PC after reset = 00000000
+# ok    PC after 1 step = 00000004
+# ok    PC after 3 steps = 0000000c
+# ok    display R[7] (= 3) = 00000003
+# ok    PASS LED = 00000001
+# ok    display mem[84] = 00000007
+# ok    halted LED = 00000001
+# ok    display $s0 = 000003db
+# ok    display mem[60] = 00000262
+# ok    HEX0 shows 2 = 00000024
+# lab8_top: 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_lab8_top.v(45)
+#    Time: 6272 ns  Iteration: 0  Instance: /tb_lab8_top
+# Break in Module tb_lab8_top at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_lab8_top.v line 45
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_lab8_top.v line 45
+# End time: 03:15:59 on Dec 29,2026, Elapsed time: 0:00:03
+# Errors: 0, Warnings: 1
+# >>> Completed ex5_tb_lab8_top (saved to C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/logs/ex5_tb_lab8_top.log) <<<
+# 
+# >>> Running ex6_tb_controller_x (work_exp6.tb_controller_x ) <<<

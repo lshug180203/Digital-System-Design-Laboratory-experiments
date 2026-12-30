@@ -1,0 +1,1401 @@
+m255
+K4
+z2
+Z0 !s12c _opt1
+Z1 !s99 nomlopt
+Z2 !s12c _opt
+R1
+Z3 !s12c _opt2
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R0
+R1
+R2
+R1
+!s11f vlog 2024.3 2024.09, Sep 10 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z4 dC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa
+T_opt
+!s110 1798472257
+V6DDfYTk9dNPT?gl59dAfb0
+04 6 4 work tb_top fast 0
+=1-d8bbc1b3c671-6b328241-15-7330
+R1
+Z5 !s12f OEM100
+Z6 !s12b OEM100
+!s124 OEM10U25 
+Z7 !s135 nogc
+Z8 o-quiet -auto_acc_if_foreign -work work +acc
+Z9 tCvgOpt 0
+n@_opt
+Z10 OL;O;2024.3;79
+R4
+T_opt1
+!s110 1798472260
+VY_8D58H;k;M^?k6:ZjLog1
+04 20 4 work tb_bne_edge_and_fpga fast 0
+=1-d8bbc1b3c671-6b328243-368-6098
+R1
+R5
+R6
+!s124 OEM10U40 
+R7
+R8
+R9
+n@_opt1
+R10
+T_opt2
+!s110 1798472255
+V`Y?HZ:Cz?ZmMMn^2_`z^=2
+04 14 4 work tb_top_de2_115 fast 0
+=1-d8bbc1b3c671-6b32823e-10e-3fb0
+R1
+R5
+R6
+!s124 OEM10U34 
+R7
+R8
+R9
+n@_opt2
+R10
+R4
+valu
+Z11 2C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux2.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux3.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux4.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/signext.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/sl2.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/flopr.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/flopenr.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/alu.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/aludec.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/regfile.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mem.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_fetch.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_rtype.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_mem.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/datapath.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/maindec.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/controller.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mips.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/top.v
+Z12 !s110 1798472190
+!i10b 1
+!s100 MJ_5[KU7[F4dWVA5g4Mn73
+IJJzcY]@<B6FNDeG=acmU^2
+R4
+Z13 w1798448301
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/alu.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/alu.v
+!i122 0
+L0 8 16
+Z14 VDg1SIo80bB@j0V0VzS_@n1
+Z15 OL;L;2024.3;79
+r1
+!s85 0
+31
+Z16 !s108 1798472190.000000
+Z17 !s107 C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/top.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mips.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/controller.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/maindec.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/datapath.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_mem.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_rtype.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_fetch.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mem.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/regfile.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/aludec.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/alu.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/flopenr.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/flopr.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/sl2.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/signext.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux4.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux3.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux2.v|
+Z18 !s90 -work|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/work|-lint|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux2.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux3.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux4.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/signext.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/sl2.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/flopr.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/flopenr.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/alu.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/aludec.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/regfile.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mem.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_fetch.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_rtype.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_mem.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/datapath.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/maindec.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/controller.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mips.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/top.v|
+!i113 0
+Z19 o-work C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/work -lint -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R9
+valudec
+R11
+R12
+!i10b 1
+!s100 FTd6E<M>3>72JPO=_eSn42
+I6aEY=AWh1B^o4:<161LY`1
+R4
+Z20 w1798448300
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/aludec.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/aludec.v
+!i122 0
+L0 4 17
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vcontroller
+R11
+R12
+!i10b 1
+!s100 ebHYIXbhO^oRjk8NWG5hj1
+ITbAoCLQV]JTlUiJH8ODWi1
+R4
+Z21 w1798470569
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/controller.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/controller.v
+!i122 0
+Z22 L0 2 18
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vcpu_board
+Z23 2C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/hex7seg.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/debounce.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/regfile_dbg.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/mem_dbg.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/datapath_dbg.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/mips_dbg.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/cpu_board.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/lab_demos.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115_lab.v
+R12
+!i10b 1
+!s100 4Y1:9K;6_^AD5QNP6S;J>1
+IGd17<5m8[l6aM6Dh6:3`[3
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/cpu_board.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/cpu_board.v
+!i122 1
+L0 8 39
+R14
+R15
+r1
+!s85 0
+31
+R16
+Z24 !s107 C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115_lab.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/lab_demos.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/cpu_board.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/mips_dbg.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/datapath_dbg.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/mem_dbg.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/regfile_dbg.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/debounce.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/hex7seg.v|
+Z25 !s90 -work|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/work|-lint|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/hex7seg.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/debounce.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/regfile_dbg.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/mem_dbg.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/datapath_dbg.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/mips_dbg.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/cpu_board.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/lab_demos.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115_lab.v|
+!i113 0
+R19
+R9
+vdatapath
+R11
+R12
+!i10b 1
+!s100 5hl9CaXo8hI2@JaE6F:^C1
+I;dKF[4]bQ9mTz<jM;E7Do3
+R4
+R20
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/datapath.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/datapath.v
+!i122 0
+L0 3 38
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vdatapath_dbg
+R23
+R12
+!i10b 1
+!s100 8Zje@d>3;?_9n[T[XoV4g2
+I_32hQ:8idE2j14f>k;D`z3
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/datapath_dbg.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/datapath_dbg.v
+!i122 1
+L0 3 41
+R14
+R15
+r1
+!s85 0
+31
+R16
+R24
+R25
+!i113 0
+R19
+R9
+vdebounce
+R23
+R12
+!i10b 1
+!s100 5LWVZZ_`;PYQ>ghjRBj4Y0
+I^CViJ_I3]dNNZnjJeK^jM3
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/debounce.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/debounce.v
+!i122 1
+Z26 L0 3 14
+R14
+R15
+r1
+!s85 0
+31
+R16
+R24
+R25
+!i113 0
+R19
+R9
+vdp_fetch
+R11
+R12
+!i10b 1
+!s100 Q4?9?nC>fYA<BT_F[NXc20
+I_?A5DC`@CLjkC9jMoJVEb1
+R4
+R20
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_fetch.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_fetch.v
+!i122 0
+L0 4 14
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vdp_mem
+R11
+R12
+!i10b 1
+!s100 oa5Q1HU5RaJZc[KgMSaQk1
+IRNc8=;F>V?ZefV24HU0<F3
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_mem.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_mem.v
+!i122 0
+L0 4 30
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vdp_rtype
+R11
+R12
+!i10b 1
+!s100 P1[kd5X0JB^gog^l?C@M41
+I7SFYjd`8LNYVW8ol;k5UC2
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_rtype.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_rtype.v
+!i122 0
+L0 4 28
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vflopenr
+R11
+R12
+!i10b 1
+!s100 MTblQ;gBN^>;o6XJO8f>Q1
+IHC=`o;?VIE_CiN>O`]>?j0
+R4
+R20
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/flopenr.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/flopenr.v
+!i122 0
+L0 5 8
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vflopr
+R11
+R12
+!i10b 1
+!s100 ez0X]`[1FUk19Q6AhfjA=3
+IMnHca8Gb<91RJOTkCzG=F2
+R4
+R20
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/flopr.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/flopr.v
+!i122 0
+L0 2 8
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vhex7seg
+R23
+R12
+!i10b 1
+!s100 lAo2n8Fj:[;]79Fce:9Zk3
+I2mUBa[GjbW0Y7P]mz;`h23
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/hex7seg.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/hex7seg.v
+!i122 1
+R26
+R14
+R15
+r1
+!s85 0
+31
+R16
+R24
+R25
+!i113 0
+R19
+R9
+vlab_demos
+R23
+R12
+!i10b 1
+!s100 03=L:]fl7ZACGHQZY@7[M0
+IZUohJG34BPT@m;4`a07]f0
+R4
+Z27 w1798470570
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/lab_demos.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/lab_demos.v
+!i122 1
+L0 5 64
+R14
+R15
+r1
+!s85 0
+31
+R16
+R24
+R25
+!i113 0
+R19
+R9
+vmaindec
+R11
+R12
+!i10b 1
+!s100 AIQC`egIfTVQW:ef?][0A2
+IYzW13ORX>Q?1fa?Oz]hJ;0
+R4
+R21
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/maindec.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/maindec.v
+!i122 0
+L0 4 82
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vmem
+R11
+R12
+!i10b 1
+!s100 ff0C_eDN<i?d`@8j1G5ii2
+I7d3]0XPQcgPlAYdo9L]732
+R4
+R20
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mem.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mem.v
+!i122 0
+Z28 L0 4 13
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vmem_dbg
+R23
+R12
+!i10b 1
+!s100 nWAYoXUigY55F>W]Lj`c00
+II<Hg9Bz@oPJoGWINLTMiS1
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/mem_dbg.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/mem_dbg.v
+!i122 1
+Z29 L0 2 16
+R14
+R15
+r1
+!s85 0
+31
+R16
+R24
+R25
+!i113 0
+R19
+R9
+vmips
+R11
+R12
+!i10b 1
+!s100 UVFEWBeHYBG0F@W315h563
+IT<LYNA`MB6NW]H]PKQdE@0
+R4
+R20
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mips.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mips.v
+!i122 0
+R22
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vmips_dbg
+R23
+R12
+!i10b 1
+!s100 JLk6JN`1Y1;:Dz?jUPJ890
+I_N6AhAS]KWJAL>1i@=R6L1
+R4
+R27
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/mips_dbg.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/mips_dbg.v
+!i122 1
+Z30 L0 3 22
+R14
+R15
+r1
+!s85 0
+31
+R16
+R24
+R25
+!i113 0
+R19
+R9
+vmips_monitor
+Z31 2C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/mips_monitor.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_hex7seg_debounce.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux2.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux3.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux4.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_signext_sl2.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_flopr.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_flopenr.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_alu.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_aludec.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_regfile.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mem.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_fetch.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_rtype.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_mem.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_full.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_maindec_manual.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_maindec.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_controller.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top_manual.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_lab_demos.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_cpu_board.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top_de2_115.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_building_blocks_wave.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_bne_edge_and_fpga.v
+Z32 !s110 1798472191
+!i10b 1
+!s100 Zf]B^PLh2AkN0]kN3oWM]1
+IaE[Xf2[GO6eV1m5ED<acX1
+R4
+Z33 w1798470606
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/mips_monitor.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/mips_monitor.v
+!i122 2
+L0 4 56
+R14
+R15
+r1
+!s85 0
+31
+Z34 !s108 1798472191.000000
+Z35 !s107 C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/ctrl_words.vh|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_bne_edge_and_fpga.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_building_blocks_wave.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top_de2_115.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_cpu_board.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_lab_demos.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top_manual.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_controller.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_maindec.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_maindec_manual.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_full.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_mem.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_rtype.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_fetch.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mem.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_regfile.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_aludec.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_alu.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_flopenr.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_flopr.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_signext_sl2.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux4.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux3.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux2.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_hex7seg_debounce.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/mips_monitor.v|
+Z36 !s90 -work|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/work|+incdir+C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/mips_monitor.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_hex7seg_debounce.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux2.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux3.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux4.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_signext_sl2.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_flopr.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_flopenr.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_alu.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_aludec.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_regfile.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mem.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_fetch.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_rtype.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_mem.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_full.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_maindec_manual.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_maindec.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_controller.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top_manual.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_lab_demos.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_cpu_board.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top_de2_115.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_building_blocks_wave.v|C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_bne_edge_and_fpga.v|
+!i113 0
+Z37 o-work C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z38 !s92 -work C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/work +incdir+C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R9
+vmux2
+R11
+R12
+!i10b 1
+!s100 EoZY03HA>m1Q@UOhB:5_62
+IWojW`i7fbKGZ^]6bLCYl]3
+R4
+R20
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux2.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux2.v
+!i122 0
+Z39 L0 3 6
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vmux3
+R11
+R12
+!i10b 1
+!s100 6O2_V9T03hRM2^B5ooAEe0
+IhcjRO<k4=?<3lm]5;Ol0<0
+R4
+R20
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux3.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux3.v
+!i122 0
+R39
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vmux4
+R11
+R12
+!i10b 1
+!s100 FA2aCcWXT9Tb5j8MRoEW>2
+IAQXzoI[zOMNZ7VJ7HREaD0
+R4
+R20
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux4.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux4.v
+!i122 0
+L0 3 12
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vregfile
+R11
+R12
+!i10b 1
+!s100 P62]47b8o;Mf=@HK4WSlc0
+IZcn`Z=nIzWRzQ?W^LE7HH0
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/regfile.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/regfile.v
+!i122 0
+R28
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vregfile_dbg
+R23
+R12
+!i10b 1
+!s100 B<zlHe_NXCRNWi9BNd`I=3
+I=P1efc=NH456zIa4L>=So3
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/regfile_dbg.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/regfile_dbg.v
+!i122 1
+R29
+R14
+R15
+r1
+!s85 0
+31
+R16
+R24
+R25
+!i113 0
+R19
+R9
+vsignext
+R11
+R12
+!i10b 1
+!s100 ]X40>bki;m>SSiMW`4iHG3
+I;Admengg0CYEIIdcfC^c?2
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/signext.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/signext.v
+!i122 0
+L0 2 4
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vsl2
+R11
+R12
+!i10b 1
+!s100 oH3[EgA=23ThQ_8liTTZ03
+I8Ea10Z_89O=P16A]Uglj:3
+R4
+R20
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/sl2.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/sl2.v
+!i122 0
+L0 2 6
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vtb_alu
+R31
+R32
+!i10b 1
+!s100 nRTPNZF;U<g1KUchNjX;62
+IOE=_nh9n>lI4;hJc<oNVV2
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_alu.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_alu.v
+!i122 2
+L0 2 30
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_aludec
+R31
+R32
+!i10b 1
+!s100 <moPIJ3O4hkY@kkV?af_Z0
+IldCVFLb=V58m_V;J4WKmA0
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_aludec.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_aludec.v
+!i122 2
+L0 2 28
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_bne_edge_and_fpga
+R31
+R32
+!i10b 1
+!s100 0W<eBMgEUI9[2`n?c5MbJ1
+InCE@YjMo5Z1j;9:SASbVB2
+R4
+w1798472179
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_bne_edge_and_fpga.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_bne_edge_and_fpga.v
+!i122 2
+L0 6 138
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_building_blocks_wave
+R31
+R32
+!i10b 1
+!s100 4?lLAM4UPBIk?m`C6JOzT2
+IzZlV5YNandL]zLOIa82PU3
+R4
+w1798472111
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_building_blocks_wave.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_building_blocks_wave.v
+!i122 2
+L0 4 79
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_controller
+R31
+R32
+!i10b 1
+!s100 OfS8EP991jomd5hOQh8c;0
+I4Tc0HW=OiTzlG;B^70NLh0
+R4
+R33
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_controller.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_controller.v
+!i122 2
+L0 3 37
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_cpu_board
+R31
+R32
+!i10b 1
+!s100 ^KOoEj9MY:^]_WcJ]ACnd2
+I1C?1^>gQkVecaOg[ZeBM63
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_cpu_board.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_cpu_board.v
+!i122 2
+L0 3 43
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_dp_fetch
+R31
+R32
+!i10b 1
+!s100 6X5dKWmd2hLYeJGSCHX^Z1
+IYiM86O2Y49JSi`m]G`1cX1
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_fetch.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_fetch.v
+!i122 2
+L0 3 35
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_dp_full
+R31
+R32
+!i10b 1
+!s100 nbJZDgz4PRF7=H9d]]jfk0
+IGQdUi^Cf[^lM=NY33]Ec<2
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_full.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_full.v
+Z40 FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/ctrl_words.vh
+!i122 2
+L0 4 77
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_dp_mem
+R31
+R32
+!i10b 1
+!s100 U0MO8RbgbSoD[hRfD2T:V1
+I0dCVToZV2S63z_3_0H6=M3
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_mem.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_mem.v
+R40
+!i122 2
+L0 2 77
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_dp_rtype
+R31
+R32
+!i10b 1
+!s100 z:AT:X@H^HE?RVbICi1GX3
+I^0G8R3STf5O@5dJfG=l;W3
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_rtype.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_rtype.v
+R40
+!i122 2
+L0 3 69
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_flopenr
+R31
+R32
+!i10b 1
+!s100 oE[SWfd1f2fLY>3NWGDC32
+I;m:]7`MG2;AOfmH;=Xf?D1
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_flopenr.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_flopenr.v
+!i122 2
+L0 2 24
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_flopr
+R31
+R32
+!i10b 1
+!s100 7`N71]lM`LmXnP6dDdbER0
+IAnnQ5h1VIdIL`dMf7<bo10
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_flopr.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_flopr.v
+!i122 2
+L0 2 23
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_hex7seg_debounce
+R31
+R32
+!i10b 1
+!s100 A]d<f>MlI`Wal;n7<=GBY3
+I173Q];Mz=j7i^=91UW5HE1
+R4
+Z41 w1798470191
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_hex7seg_debounce.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_hex7seg_debounce.v
+!i122 2
+L0 3 64
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_lab_demos
+R31
+R32
+!i10b 1
+!s100 >z`a4cBF=Jk[4]`bjW9g_1
+IENVDD@nG`cD73ZV6E?PMe2
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_lab_demos.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_lab_demos.v
+!i122 2
+L0 2 40
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_maindec
+R31
+R32
+!i10b 1
+!s100 zZkN`]zf18[97FDV1B:XE0
+I6XIbcb_>BkXB4RYn_E_ZZ2
+R4
+R33
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_maindec.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_maindec.v
+!i122 2
+L0 4 67
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_maindec_manual
+R31
+R32
+!i10b 1
+!s100 nS2k_=8W>A[YQ`KG^;:8T2
+ID4[AhcC=6_H=^>@l5nY5c0
+R4
+R33
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_maindec_manual.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_maindec_manual.v
+!i122 2
+R30
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_mem
+R31
+R32
+!i10b 1
+!s100 kl17H5lb5gESTa`T>cL4:2
+I712dCT8]n33f3d^m7jKIO2
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mem.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mem.v
+!i122 2
+L0 3 28
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_mux2
+R31
+R32
+!i10b 1
+!s100 1Rd?;b5EYZhlo1FVeMcPW0
+I6>bHeR7zE@II6?kZGFYh20
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux2.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux2.v
+!i122 2
+L0 3 21
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_mux3
+R31
+R32
+!i10b 1
+!s100 HTmH4a:0SNZPPBQPeehQo0
+Io55Dc^1@T6InLI]NnHQ2g1
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux3.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux3.v
+!i122 2
+L0 2 19
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_mux4
+R31
+R32
+!i10b 1
+!s100 G2;0ZGKHY:RiODZ2l@V0]1
+ILKI1FU4z[_M3kF;lg<kSN2
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux4.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux4.v
+!i122 2
+Z42 L0 2 20
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_regfile
+R31
+R32
+!i10b 1
+!s100 :z=NzV9cG1l2hE3HkEn0f1
+IM^YBk2NJRWd<SDV4B<^@K1
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_regfile.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_regfile.v
+!i122 2
+L0 2 31
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_signext_sl2
+R31
+R32
+!i10b 1
+!s100 =W7R>;5nV9>7d3Neh?Ill0
+Ioj`RmhMzNm7PL?Ck5=OhQ2
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_signext_sl2.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_signext_sl2.v
+!i122 2
+R42
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_top
+R31
+R32
+!i10b 1
+!s100 M_Kd7FYJKJ3TgYf76LFO=2
+Ie803MP;VGKEX>?CeDB<`a1
+R4
+R33
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top.v
+!i122 2
+L0 7 85
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_top_de2_115
+R31
+R32
+!i10b 1
+!s100 cT]LK2D=F`PY0^hWacGDS0
+IEn745Y7cRX[M6iI=iFIRz3
+R4
+R41
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top_de2_115.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top_de2_115.v
+!i122 2
+L0 3 97
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtb_top_manual
+R31
+R32
+!i10b 1
+!s100 6i=h0SHzc5CobAIbfIamI3
+IB>SAE=QNc3J2Y=i`A6nNC1
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top_manual.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top_manual.v
+!i122 2
+L0 3 26
+R14
+R15
+r1
+!s85 0
+31
+R34
+R35
+R36
+!i113 0
+R37
+R38
+R9
+vtop
+R11
+R12
+!i10b 1
+!s100 4OZPYXgiMbgZ0><KCU_XJ0
+I9TiD=DjTz9>^XJK96PjBK2
+R4
+R13
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/top.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/top.v
+!i122 0
+L0 2 7
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R9
+vtop_de2_115
+R23
+R12
+!i10b 1
+!s100 0MebC0XVOFETHW5_2LBY@3
+I9mE`O=I`Xf4?<>?f9;EbY1
+R4
+Z43 w1798448185
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v
+!i122 1
+L0 5 26
+R14
+R15
+r1
+!s85 0
+31
+R16
+R24
+R25
+!i113 0
+R19
+R9
+vtop_de2_115_lab
+R23
+R12
+!i10b 1
+!s100 >lAEIjoiR1z3851O7[z460
+I4SJiVOz`IhoM7DfKoh;V20
+R4
+R43
+8C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115_lab.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115_lab.v
+!i122 1
+L0 6 24
+R14
+R15
+r1
+!s85 0
+31
+R16
+R24
+R25
+!i113 0
+R19
+R9

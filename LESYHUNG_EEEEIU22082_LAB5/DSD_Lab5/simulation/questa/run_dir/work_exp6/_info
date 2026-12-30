@@ -1,0 +1,573 @@
+m255
+K4
+z2
+Z0 !s12c _opt2
+Z1 !s99 nomlopt
+Z2 !s12c _opt1
+R1
+Z3 !s12c _opt
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+!s11f vlog 2024.3 2024.09, Sep 10 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z4 dC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/simulation/questa/run_dir
+T_opt
+!s110 1798488967
+V]GHez>^Y92ca;nH?9_z<S0
+Z5 04 6 4 work tb_top fast 0
+=1-d8bbc1b3c671-6b32c387-25-4c80
+R1
+Z6 !s12f OEM100
+Z7 !s12b OEM100
+Z8 !s124 OEM10U21 
+Z9 !s135 nogc
+o-quiet -auto_acc_if_foreign -work work_exp6 -G PROG=\"lab6_prog2\" +acc
+Z10 tCvgOpt 0
+n@_opt
+Z11 OL;O;2024.3;79
+R4
+T_opt1
+!s110 1798488969
+VoRfBfGGb61l>:5GGTe_?o3
+R5
+=1-d8bbc1b3c671-6b32c389-fc-7584
+R1
+R6
+R7
+R8
+R9
+o-quiet -auto_acc_if_foreign -work work_exp6 -G PROG=\"memfile\" +acc
+R10
+n@_opt1
+R11
+R4
+T_opt2
+!s110 1798488972
+VU:YAAiZfg:cDcPKn27:];3
+04 16 4 work tb_lab8_top_exp6 fast 0
+=1-d8bbc1b3c671-6b32c38b-1b3-260c
+R1
+R6
+R7
+!s124 OEM10U33 
+R9
+o-quiet -auto_acc_if_foreign -work work_exp6 +acc
+R10
+n@_opt2
+R11
+vadder
+Z12 2C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/mux2.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/adder.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/sl2.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/immext.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/flopenr.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/regfile.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/alu.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/aludec.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/maindec.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/controller.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/datapath.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/mips.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/dmem.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/top.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_board.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller_x.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_lab8_top_exp6.v
+Z13 !s110 1798488917
+!i10b 1
+!s100 =?;Je6ZQC6<@K0U?SjgQb3
+IGmS4LFH:7aeL0NdQRg:<C1
+R4
+Z14 w1794759316
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/adder.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/adder.v
+!i122 0
+Z15 L0 3 4
+Z16 VDg1SIo80bB@j0V0VzS_@n1
+Z17 OL;L;2024.3;79
+r1
+!s85 0
+31
+Z18 !s108 1798488917.000000
+Z19 !s107 C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_lab8_top_exp6.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller_x.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_board.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/top.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/dmem.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/mips.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/datapath.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/controller.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/maindec.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/aludec.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/alu.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/regfile.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/flopenr.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/immext.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/sl2.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/adder.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/mux2.v|
+Z20 !s90 -work|work_exp6|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/mux2.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/adder.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/sl2.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/immext.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/flopenr.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/regfile.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/alu.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/aludec.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/maindec.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/controller.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/datapath.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/mips.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/dmem.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/top.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_board.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller_x.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v|C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_lab8_top_exp6.v|
+!i113 0
+Z21 o-work work_exp6 -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R10
+valu
+R12
+R13
+!i10b 1
+!s100 JJRA4i>kQ1:;8V>n^03EH2
+IjR8^:b2ZD0B_aJW5]BV1j0
+R4
+Z22 w1798488126
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/alu.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/alu.v
+!i122 0
+L0 10 16
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+valudec
+R12
+R13
+!i10b 1
+!s100 c;@m4gaSgh32BB99<5W=m3
+I]ndcE^oci;B>CYK<RDH3B0
+R4
+Z23 w1798488153
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/aludec.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/aludec.v
+!i122 0
+L0 3 18
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vcontroller
+R12
+R13
+!i10b 1
+!s100 1A;kcZA:mLL3cgGN@gABB2
+IUG0V0KR^lHGJMh<adia2Y0
+R4
+R23
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/controller.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/controller.v
+!i122 0
+L0 3 16
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vdatapath
+R12
+R13
+!i10b 1
+!s100 lPCZ]VjVCJz;EW7FbQKe<0
+IJ7^FQD07UBD38GFekCR[d0
+R4
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/datapath.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/datapath.v
+!i122 0
+L0 6 42
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vdmem
+R12
+R13
+!i10b 1
+!s100 P2mW3iL=a>PgkEGgk`ISo0
+IWmaQ3dkAJbEk766:aF4>G0
+R4
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/dmem.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/dmem.v
+!i122 0
+L0 4 13
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vflopenr
+R12
+R13
+!i10b 1
+!s100 <jWUc4]<dT3mg6[PXQo>F2
+IeXMXI94BLmegW1<Liejz[1
+R4
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/flopenr.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/flopenr.v
+!i122 0
+L0 6 8
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vhex7seg
+R12
+R13
+!i10b 1
+!s100 gfkbbP812i:>4iWBCWV1<3
+IXO3d=2dRjDnXLkPS@<Nm;1
+R4
+Z24 w1794759372
+Z25 8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_board.v
+Z26 FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_board.v
+!i122 0
+L0 8 13
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vimem
+R12
+R13
+!i10b 1
+!s100 HVGdcj6C_XN9Y5eeh:fDB1
+IM2Ez7YBG^Iddd:nkJ4Dfz1
+R4
+w1794759456
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/imem.v
+!i122 0
+L0 5 7
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vimmext
+R12
+R13
+!i10b 1
+!s100 0XDRPE>Tdi2AKi[iQNIof0
+ISLLf3[16YACV:KB<=AA>K0
+R4
+R23
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/immext.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/immext.v
+!i122 0
+L0 5 5
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vkey_pulse
+R12
+R13
+!i10b 1
+!s100 GRad?3_5K@zPhcncd?Tee1
+IkiTS?U0CGXY2zZ<S4cVHz1
+R4
+R24
+R25
+R26
+!i122 0
+L0 34 9
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vlab8_top
+R12
+R13
+!i10b 1
+!s100 JPYO1=]dda:X>BI]?M>gd1
+I[S6?Jlzlh^B6jYZXXVB3?1
+R4
+R23
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/board/lab8_top.v
+!i122 0
+L0 21 81
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vmaindec
+R12
+R13
+!i10b 1
+!s100 SzI<og2LIDj1E^];@C7NW2
+I6fUkGFJjJPVMjZU:>i0OI1
+R4
+R23
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/maindec.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/maindec.v
+!i122 0
+L0 7 20
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vmips
+R12
+R13
+!i10b 1
+!s100 MN2EJC9SJd[LP6`UE_:062
+I;>MlL:XgQDMeAU[QW802h2
+R4
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/mips.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/exp6/mips.v
+!i122 0
+L0 6 24
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vmux2
+R12
+R13
+!i10b 1
+!s100 C3J>VO00D^0;01QXKR?m>1
+I08H1UiMml1Hi3EP4P^dFT2
+R4
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/mux2.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/mux2.v
+!i122 0
+L0 4 6
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vregfile
+R12
+R13
+!i10b 1
+!s100 6SD98Qg[`hLS@kkzmh?5Y0
+I0J5W=42^iQRh;6d]ngAcH1
+R4
+R22
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/regfile.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/regfile.v
+!i122 0
+L0 7 14
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vsl2
+R12
+R13
+!i10b 1
+!s100 I4>hCUOg2lTkRXA5C5:m43
+IelOUc;QaAD?bi@klF_HPj0
+R4
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/sl2.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/sl2.v
+!i122 0
+R15
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vtb_controller_x
+R12
+R13
+!i10b 1
+!s100 zhD5OJ9bAe3o_YjfASbSZ2
+IJYz>zK0B8o41bR03`0R:@3
+R4
+w1794759484
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller_x.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_controller_x.v
+!i122 0
+L0 4 41
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vtb_lab8_top_exp6
+R12
+R13
+!i10b 1
+!s100 aQ>S`5dl?N93g2>^`4E=I2
+IDYfd[eQ2O?0GoIX0jY4nE3
+R4
+w1798488369
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_lab8_top_exp6.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/bonus/tb_lab8_top_exp6.v
+!i122 0
+L0 4 46
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vtb_top
+R12
+R13
+!i10b 1
+!s100 iTA?NnC^[cPUS^0<WU2Wl0
+IMZ3=fI>mf0`1Z>JU=MnZ60
+R4
+w1794759758
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/tb/tb_top.v
+!i122 0
+L0 8 61
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vtick_gen
+R12
+R13
+!i10b 1
+!s100 FDc]Zg33zn:6;>nQ:DIFK3
+IGMIeGXWlU>>kLoViYYKK82
+R4
+R24
+R25
+R26
+!i122 0
+L0 23 9
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vtop
+R12
+R13
+!i10b 1
+!s100 IK`2SSPYPSJ7P[b2RM4g51
+IaaOGORhnM1QXlYMOmN_kn3
+R4
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/top.v
+FC:/Users/ADMIN/Documents/DSD_lab/lab5/DSD_Lab5/lab8/rtl/top.v
+!i122 0
+L0 4 14
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10

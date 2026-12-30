@@ -1,0 +1,30 @@
+﻿=== Ex1 Report Q1: ALU slt without overflow correction (result = {31'b0, sum[31]}) ===
+--- 1) Unit test tb_alu ---
+ok #0: ctl=000 a=0000000f b=000000f0 -> 00000000 z=1
+ok #1: ctl=000 a=ffffffff b=12345678 -> 12345678 z=0
+ok #2: ctl=001 a=0000000f b=000000f0 -> 000000ff z=0
+ok #3: ctl=001 a=00000000 b=00000000 -> 00000000 z=1
+ok #4: ctl=010 a=00000005 b=00000007 -> 0000000c z=0
+ok #5: ctl=010 a=ffffffff b=00000001 -> 00000000 z=1
+ok #6: ctl=010 a=7fffffff b=00000001 -> 80000000 z=0
+ok #7: ctl=110 a=0000000c b=00000005 -> 00000007 z=0
+ok #8: ctl=110 a=00000005 b=00000005 -> 00000000 z=1
+ok #9: ctl=110 a=00000005 b=0000000c -> fffffff9 z=0
+ok #10: ctl=111 a=00000003 b=00000005 -> 00000001 z=0
+ok #11: ctl=111 a=00000005 b=00000003 -> 00000000 z=1
+ok #12: ctl=111 a=ffffffff b=00000001 -> 00000001 z=0
+ok #13: ctl=111 a=00000001 b=ffffffff -> 00000000 z=1
+ERROR #14: ctl=111 a=80000000 b=7fffffff -> 00000000 z=1 (expected 00000001 z=0)
+ERROR #15: ctl=111 a=7fffffff b=80000000 -> 00000001 z=0 (expected 00000000 z=1)
+alu: 16 vectors, 2 errors -> FAIL
+c:\Users\ADMIN\Documents\DSD_lab\lab5\DSD_Lab5\lab8\tb\tb_alu.v:31: $finish called at 16000 (1ps)
+--- 2) Full CPU test tb_top with memfile.asm ---
+VCD info: dumpfile memfile.vcd opened for output.
+memfile: 16 instructions checked, 0 errors -> PASS
+registers at the end (non-zero):
+  $2 = 00000007
+  $3 = 0000000c
+  $4 = 00000001
+  $5 = 0000000b
+  $7 = 00000007
+tb/tb_top.v:47: $finish called at 185000 (1ps)

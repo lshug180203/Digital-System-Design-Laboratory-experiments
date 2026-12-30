@@ -1,0 +1,12 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+VCD info: dumpfile flopr.vcd opened for output.
+  12 q=00000000 ok
+  22 q=00000004 ok
+  25 q=00000004 ok
+  32 q=00000044 ok
+  33 q=00000000 ok
+flopr: 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\lab6\Multicycle_MIPS_DE2_115\tb\tb_flopr.v:22: $finish called at 33 (1s)
+

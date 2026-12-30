@@ -1,0 +1,121 @@
+# do run_all.do
+# C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa
+# C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115
+# C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/sim
+# C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/logs
+# C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/waveforms
+# C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/work
+# C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa
+# C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115
+# C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/work
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/work 
+# Modifying modelsim.ini
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 22:36:30 on Dec 28,2026
+# vlog -work C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/work -lint C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux2.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux3.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mux4.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/signext.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/sl2.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/flopr.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/flopenr.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/alu.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/aludec.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/regfile.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mem.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_fetch.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_rtype.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/dp_mem.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/datapath.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/maindec.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/controller.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/mips.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/src/top.v 
+# -- Compiling module mux2
+# -- Compiling module mux3
+# -- Compiling module mux4
+# -- Compiling module signext
+# -- Compiling module sl2
+# -- Compiling module flopr
+# -- Compiling module flopenr
+# -- Compiling module alu
+# -- Compiling module aludec
+# -- Compiling module regfile
+# -- Compiling module mem
+# -- Compiling module dp_fetch
+# -- Compiling module dp_rtype
+# -- Compiling module dp_mem
+# -- Compiling module datapath
+# -- Compiling module maindec
+# -- Compiling module controller
+# -- Compiling module mips
+# -- Compiling module top
+# 
+# Top level modules:
+# 	dp_fetch
+# 	dp_rtype
+# 	dp_mem
+# 	top
+# End time: 22:36:30 on Dec 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 22:36:30 on Dec 28,2026
+# vlog -work C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/work -lint C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/hex7seg.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/debounce.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/regfile_dbg.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/mem_dbg.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/datapath_dbg.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/mips_dbg.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/cpu_board.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/lab_demos.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/fpga/top_de2_115_lab.v 
+# -- Compiling module hex7seg
+# -- Compiling module debounce
+# -- Compiling module regfile_dbg
+# -- Compiling module mem_dbg
+# -- Compiling module datapath_dbg
+# -- Compiling module mips_dbg
+# -- Compiling module cpu_board
+# -- Compiling module lab_demos
+# -- Compiling module top_de2_115
+# -- Compiling module top_de2_115_lab
+# 
+# Top level modules:
+# 	top_de2_115
+# 	top_de2_115_lab
+# End time: 22:36:30 on Dec 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 22:36:31 on Dec 28,2026
+# vlog -work C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/simulation/questa/work "+incdir+C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb" C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/mips_monitor.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_hex7seg_debounce.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux2.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux3.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mux4.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_signext_sl2.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_flopr.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_flopenr.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_alu.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_aludec.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_regfile.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_mem.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_fetch.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_rtype.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_mem.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_dp_full.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_maindec_manual.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_maindec.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_controller.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top_manual.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_lab_demos.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_cpu_board.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_top_de2_115.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_building_blocks_wave.v C:/Users/ADMIN/Documents/DSD_lab/lab6/Multicycle_MIPS_DE2_115/tb/tb_bne_edge_and_fpga.v 
+# -- Compiling module mips_monitor
+# -- Compiling module tb_hex7seg_debounce
+# -- Compiling module tb_mux2
+# -- Compiling module tb_mux3
+# -- Compiling module tb_mux4
+# -- Compiling module tb_signext_sl2
+# -- Compiling module tb_flopr
+# -- Compiling module tb_flopenr
+# -- Compiling module tb_alu
+# -- Compiling module tb_aludec
+# -- Compiling module tb_regfile
+# -- Compiling module tb_mem
+# -- Compiling module tb_dp_fetch
+# -- Compiling module tb_dp_rtype
+# -- Compiling module tb_dp_mem
+# -- Compiling module tb_dp_full
+# -- Compiling module tb_maindec_manual
+# -- Compiling module tb_maindec
+# -- Compiling module tb_controller
+# -- Compiling module tb_top_manual
+# -- Compiling module tb_top
+# -- Compiling module tb_lab_demos
+# -- Compiling module tb_cpu_board
+# -- Compiling module tb_top_de2_115
+# -- Compiling module tb_building_blocks_wave
+# -- Compiling module tb_bne_edge_and_fpga
+# 
+# Top level modules:
+# 	tb_hex7seg_debounce
+# 	tb_mux2
+# 	tb_mux3
+# 	tb_mux4
+# 	tb_signext_sl2
+# 	tb_flopr
+# 	tb_flopenr
+# 	tb_alu
+# 	tb_aludec
+# 	tb_regfile
+# 	tb_mem
+# 	tb_dp_fetch
+# 	tb_dp_rtype
+# 	tb_dp_mem
+# 	tb_dp_full
+# 	tb_maindec_manual
+# 	tb_maindec
+# 	tb_controller
+# 	tb_top_manual
+# 	tb_top
+# 	tb_lab_demos
+# 	tb_cpu_board
+# 	tb_top_de2_115
+# 	tb_building_blocks_wave
+# 	tb_bne_edge_and_fpga
+# End time: 22:36:31 on Dec 28,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# reading C:/altera_lite/24.1std/questa_fse/win64/../modelsim.ini
