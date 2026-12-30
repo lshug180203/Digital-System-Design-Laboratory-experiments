@@ -1,0 +1,1893 @@
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 win64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# do results/modelsim/waveforms/lab01_pipeline_regs/sim_lab01_flops.do
+# set ROOT "c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code
+# set WORK_DIR "$ROOT/results/modelsim/work/lab01_pipeline_regs_tb_flops"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab01_pipeline_regs_tb_flops
+# if {![file exists $WORK_DIR]} { vlib $WORK_DIR }
+# vmap work $WORK_DIR
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab01_pipeline_regs_tb_flops 
+# Modifying modelsim.ini
+# vlog -work work  "$ROOT/src/flopr.v" "$ROOT/src/flopenr.v" "$ROOT/src/floprc.v" "$ROOT/src/flopenrc.v" "$ROOT/tb/tb_flops.v"
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 21:40:58 on Dec 27,2026
+# vlog -reportprogress 300 -work work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_flops.v 
+# -- Compiling module flopr
+# -- Compiling module flopenr
+# -- Compiling module floprc
+# -- Compiling module flopenrc
+# -- Compiling module tb_flops
+# 
+# Top level modules:
+# 	tb_flops
+# End time: 21:40:59 on Dec 27,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_flops
+# vsim -voptargs=""+acc"" work.tb_flops 
+# Start time: 21:40:59 on Dec 27,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_flops(fast)
+# Loading work.flopr(fast)
+# Loading work.flopenr(fast)
+# Loading work.floprc(fast)
+# Loading work.flopenrc(fast)
+# onerror {resume}
+# quietly WaveActivateNextPane {} 0
+# add wave -divider "Clock & Control"
+# add wave -noupdate /tb_flops/clk
+# add wave -noupdate /tb_flops/reset
+# add wave -noupdate /tb_flops/en
+# add wave -noupdate /tb_flops/clear
+# add wave -noupdate -radix hex /tb_flops/d
+# add wave -divider "Register Outputs"
+# add wave -noupdate -label "q_r (flopr)" -radix hex /tb_flops/q_r
+# add wave -noupdate -label "q_en (flopenr)" -radix hex /tb_flops/q_en
+# add wave -noupdate -label "q_rc (floprc)" -radix hex /tb_flops/q_rc
+# add wave -noupdate -label "q_enc (flopenrc)" -radix hex /tb_flops/q_enc
+# add wave -divider "Verification"
+# add wave -noupdate -radix unsigned /tb_flops/errors
+# TreeUpdate [SetDefaultTree]
+# configure wave -namecolwidth 260
+# configure wave -valuecolwidth 110
+# configure wave -justifyvalue left
+# configure wave -signalnamewidth 1
+# configure wave -snapdistance 10
+# configure wave -datasetprefix 0
+# configure wave -rowmargin 4
+# configure wave -childrowmargin 2
+# configure wave -gridoffset 0
+# configure wave -gridperiod 1
+# configure wave -griddelta 40
+# configure wave -timeline 0
+# configure wave -timelineunits ns
+# update
+# run -all
+# ok   reset    : r=00 en=00 rc=00 enrc=00
+# ok   load     : r=aa en=aa rc=aa enrc=aa
+# ok   stall    : r=55 en=aa rc=55 enrc=aa
+# ok   flush    : r=77 en=77 rc=00 enrc=00
+# ok   load     : r=3c en=3c rc=3c enrc=3c
+# ok   stall+clr: r=99 en=3c rc=00 enrc=3c
+# ok   async rst: r=00 en=00 rc=00 enrc=00
+# PASS tb_flops
+# ** Note: $finish    : c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_flops.v(39)
+#    Time: 62 ns  Iteration: 0  Instance: /tb_flops
+# 1
+# Break in Module tb_flops at c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_flops.v line 39
+# wave zoom full
+# 0 ps
+# 65100 ps
+do results/modelsim/waveforms/lab01_pipeline_regs/sim_lab01_flops.do
+# set ROOT "c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code
+# set WORK_DIR "$ROOT/results/modelsim/work/lab01_pipeline_regs_tb_flops"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab01_pipeline_regs_tb_flops
+# if {![file exists $WORK_DIR]} { vlib $WORK_DIR }
+# vmap work $WORK_DIR
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab01_pipeline_regs_tb_flops 
+# Modifying modelsim.ini
+# vlog -work work  "$ROOT/src/flopr.v" "$ROOT/src/flopenr.v" "$ROOT/src/floprc.v" "$ROOT/src/flopenrc.v" "$ROOT/tb/tb_flops.v"
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 21:42:48 on Dec 27,2026
+# vlog -reportprogress 300 -work work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_flops.v 
+# -- Compiling module flopr
+# -- Compiling module flopenr
+# -- Compiling module floprc
+# -- Compiling module flopenrc
+# -- Compiling module tb_flops
+# 
+# Top level modules:
+# 	tb_flops
+# End time: 21:42:48 on Dec 27,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_flops
+# End time: 21:42:49 on Dec 27,2026, Elapsed time: 0:01:50
+# Errors: 0, Warnings: 1
+# vsim -voptargs=""+acc"" work.tb_flops 
+# Start time: 21:42:49 on Dec 27,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt1
+# Loading work.tb_flops(fast)
+# Loading work.flopr(fast)
+# Loading work.flopenr(fast)
+# Loading work.floprc(fast)
+# Loading work.flopenrc(fast)
+# onerror {resume}
+# quietly WaveActivateNextPane {} 0
+# add wave -divider "Clock & Control"
+# add wave -noupdate /tb_flops/clk
+# add wave -noupdate /tb_flops/reset
+# add wave -noupdate /tb_flops/en
+# add wave -noupdate /tb_flops/clear
+# add wave -noupdate -radix hex /tb_flops/d
+# add wave -divider "Register Outputs"
+# add wave -noupdate -label "q_r (flopr)" -radix hex /tb_flops/q_r
+# add wave -noupdate -label "q_en (flopenr)" -radix hex /tb_flops/q_en
+# add wave -noupdate -label "q_rc (floprc)" -radix hex /tb_flops/q_rc
+# add wave -noupdate -label "q_enc (flopenrc)" -radix hex /tb_flops/q_enc
+# add wave -divider "Verification"
+# add wave -noupdate -radix unsigned /tb_flops/errors
+# TreeUpdate [SetDefaultTree]
+# configure wave -namecolwidth 260
+# configure wave -valuecolwidth 110
+# configure wave -justifyvalue left
+# configure wave -signalnamewidth 1
+# configure wave -snapdistance 10
+# configure wave -datasetprefix 0
+# configure wave -rowmargin 4
+# configure wave -childrowmargin 2
+# configure wave -gridoffset 0
+# configure wave -gridperiod 1
+# configure wave -griddelta 40
+# configure wave -timeline 0
+# configure wave -timelineunits ns
+# update
+# run -all
+# ok   reset    : r=00 en=00 rc=00 enrc=00
+# ok   load     : r=aa en=aa rc=aa enrc=aa
+# ok   stall    : r=55 en=aa rc=55 enrc=aa
+# ok   flush    : r=77 en=77 rc=00 enrc=00
+# ok   load     : r=3c en=3c rc=3c enrc=3c
+# ok   stall+clr: r=99 en=3c rc=00 enrc=3c
+# ok   async rst: r=00 en=00 rc=00 enrc=00
+# PASS tb_flops
+# ** Note: $finish    : c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_flops.v(39)
+#    Time: 62 ns  Iteration: 0  Instance: /tb_flops
+# 1
+# Break in Module tb_flops at c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_flops.v line 39
+# wave zoom full
+# 0 ps
+# 65100 ps
+quit -sim
+# End time: 21:45:09 on Dec 27,2026, Elapsed time: 0:02:20
+# Errors: 0, Warnings: 0
+do results/modelsim/waveforms/lab03_alu_regfile/sim_lab03_regfile.do
+# set ROOT "c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code
+# set WORK_DIR "$ROOT/results/modelsim/work/lab03_alu_regfile_tb_regfile"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab03_alu_regfile_tb_regfile
+# if {![file exists $WORK_DIR]} { vlib $WORK_DIR }
+# vmap work $WORK_DIR
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab03_alu_regfile_tb_regfile 
+# Modifying modelsim.ini
+# vlog -work work  "$ROOT/src/regfile.v" "$ROOT/tb/tb_regfile.v"
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 21:46:20 on Dec 27,2026
+# vlog -reportprogress 300 -work work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/regfile.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_regfile.v 
+# -- Compiling module regfile
+# -- Compiling module tb_regfile
+# 
+# Top level modules:
+# 	tb_regfile
+# End time: 21:46:20 on Dec 27,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_regfile
+# vsim -voptargs=""+acc"" work.tb_regfile 
+# Start time: 21:46:20 on Dec 27,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_regfile(fast)
+# Loading work.regfile(fast)
+# onerror {resume}
+# quietly WaveActivateNextPane {} 0
+# add wave -divider "Clock & Write Port"
+# add wave -noupdate /tb_regfile/clk
+# add wave -noupdate /tb_regfile/we3
+# add wave -noupdate -label "wa3" -radix unsigned /tb_regfile/a3
+# add wave -noupdate -radix hex /tb_regfile/wd3
+# add wave -divider "Combinational Read Ports"
+# add wave -noupdate -label "ra1" -radix unsigned /tb_regfile/a1
+# add wave -noupdate -radix hex /tb_regfile/rd1
+# add wave -noupdate -label "ra2" -radix unsigned /tb_regfile/a2
+# add wave -noupdate -radix hex /tb_regfile/rd2
+# add wave -divider "Verification"
+# add wave -noupdate -radix unsigned /tb_regfile/errors
+# TreeUpdate [SetDefaultTree]
+# configure wave -namecolwidth 260
+# configure wave -valuecolwidth 110
+# configure wave -justifyvalue left
+# configure wave -signalnamewidth 1
+# configure wave -snapdistance 10
+# configure wave -datasetprefix 0
+# configure wave -rowmargin 4
+# configure wave -childrowmargin 2
+# configure wave -gridoffset 0
+# configure wave -gridperiod 1
+# configure wave -griddelta 40
+# configure wave -timeline 0
+# configure wave -timelineunits ns
+# update
+# run -all
+# ok   $0 reads 00000000 after writing to it (hard-wired zero)
+# t=363000 first half : rd1($9)=09090909  (old value)
+# t=366000 second half: rd1($9)=cafef00d  (new value, same cycle)
+# PASS tb_regfile
+# ** Note: $finish    : c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_regfile.v(38)
+#    Time: 366 ns  Iteration: 0  Instance: /tb_regfile
+# 1
+# Break in Module tb_regfile at c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_regfile.v line 38
+# wave zoom full
+# 0 ps
+# 384300 ps
+# 3. Fetch stage (Lab 5)
+quit -sim
+do results/modelsim/waveforms/lab05_fetch/sim_lab05_fetch.do
+# End time: 21:48:23 on Dec 27,2026, Elapsed time: 0:02:03
+# Errors: 0, Warnings: 1
+# set ROOT "c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code
+# set WORK_DIR "$ROOT/results/modelsim/work/lab05_fetch_tb_lab05_fetch"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab05_fetch_tb_lab05_fetch
+# if {![file exists $WORK_DIR]} { vlib $WORK_DIR }
+# vmap work $WORK_DIR
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab05_fetch_tb_lab05_fetch 
+# Modifying modelsim.ini
+# vlog -work work  "$ROOT/src/flopr.v" "$ROOT/src/flopenr.v" "$ROOT/src/floprc.v" "$ROOT/src/flopenrc.v" "$ROOT/src/mux2.v" "$ROOT/src/mux3.v" "$ROOT/src/adder.v" "$ROOT/src/sl2.v" "$ROOT/src/signext.v" "$ROOT/src/eqcmp.v" "$ROOT/src/regfile.v" "$ROOT/src/alu.v" "$ROOT/src/maindec.v" "$ROOT/src/aludec.v" "$ROOT/src/imem.v" "$ROOT/src/dmem.v" "$ROOT/steps/lab05_fetch/fetch.v" "$ROOT/tb/tb_lab05_fetch.v"
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 21:48:23 on Dec 27,2026
+# vlog -reportprogress 300 -work work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux3.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/adder.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/sl2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/signext.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/eqcmp.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/regfile.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/alu.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/maindec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/aludec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/imem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/dmem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/steps/lab05_fetch/fetch.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab05_fetch.v 
+# -- Compiling module flopr
+# -- Compiling module flopenr
+# -- Compiling module floprc
+# -- Compiling module flopenrc
+# -- Compiling module mux2
+# -- Compiling module mux3
+# -- Compiling module adder
+# -- Compiling module sl2
+# -- Compiling module signext
+# -- Compiling module eqcmp
+# -- Compiling module regfile
+# -- Compiling module alu
+# -- Compiling module maindec
+# -- Compiling module aludec
+# -- Compiling module imem
+# -- Compiling module dmem
+# -- Compiling module fetch
+# -- Compiling module tb_lab05_fetch
+# 
+# Top level modules:
+# 	flopenr
+# 	floprc
+# 	flopenrc
+# 	mux2
+# 	mux3
+# 	sl2
+# 	signext
+# 	eqcmp
+# 	regfile
+# 	alu
+# 	maindec
+# 	aludec
+# 	dmem
+# 	tb_lab05_fetch
+# End time: 21:48:24 on Dec 27,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_lab05_fetch
+# vsim -voptargs=""+acc"" work.tb_lab05_fetch 
+# Start time: 21:48:24 on Dec 27,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_lab05_fetch(fast)
+# Loading work.fetch(fast)
+# Loading work.flopr(fast)
+# Loading work.adder(fast)
+# Loading work.imem(fast)
+# onerror {resume}
+# quietly WaveActivateNextPane {} 0
+# add wave -divider "Clock & Cycle"
+# add wave -noupdate /tb_lab05_fetch/clk
+# add wave -noupdate /tb_lab05_fetch/reset
+# add wave -noupdate -radix unsigned /tb_lab05_fetch/cycle
+# add wave -divider "Fetch Stage Signals"
+# add wave -noupdate -radix hex /tb_lab05_fetch/PCF
+# add wave -noupdate -label "imem_addr PCF[7:2]" -radix unsigned /tb_lab05_fetch/dut/imem/a
+# add wave -noupdate -radix hex /tb_lab05_fetch/InstrF
+# add wave -noupdate -radix hex /tb_lab05_fetch/PCPlus4F
+# add wave -divider "Verification"
+# add wave -noupdate -radix unsigned /tb_lab05_fetch/errors
+# TreeUpdate [SetDefaultTree]
+# configure wave -namecolwidth 260
+# configure wave -valuecolwidth 110
+# configure wave -justifyvalue left
+# configure wave -signalnamewidth 1
+# configure wave -snapdistance 10
+# configure wave -datasetprefix 0
+# configure wave -rowmargin 4
+# configure wave -childrowmargin 2
+# configure wave -gridoffset 0
+# configure wave -gridperiod 1
+# configure wave -griddelta 40
+# configure wave -timeline 0
+# configure wave -timelineunits ns
+# update
+# run -all
+# cycle  PCF       InstrF    PCPlus4F
+#    1   00000000  20020005  00000004        ok
+#    2   00000004  2003000c  00000008        ok
+#    3   00000008  2067fff7  0000000c        ok
+#    4   0000000c  00e22025  00000010        ok
+#    5   00000010  00642824  00000014        ok
+#    6   00000014  00a42820  00000018        ok
+#    7   00000018  10a7000a  0000001c        ok
+#    8   0000001c  0064202a  00000020        ok
+#    9   00000020  10800001  00000024        ok
+#   10   00000024  20050000  00000028        ok
+#   11   00000028  00e2202a  0000002c        ok
+#   12   0000002c  00853820  00000030        ok
+#   13   00000030  00e23822  00000034        ok
+#   14   00000034  ac670044  00000038        ok
+# PASS tb_lab05_fetch
+# ** Note: $finish    : c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab05_fetch.v(24)
+#    Time: 155 ns  Iteration: 1  Instance: /tb_lab05_fetch
+# 1
+# Break in Module tb_lab05_fetch at c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab05_fetch.v line 24
+# wave zoom full
+# 0 ps
+# 162750 ps
+quit -sim
+do results/modelsim/waveforms/lab05_fetch/sim_lab05_fetch.do
+# End time: 21:50:37 on Dec 27,2026, Elapsed time: 0:02:13
+# Errors: 0, Warnings: 1
+# set ROOT "c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code
+# set WORK_DIR "$ROOT/results/modelsim/work/lab05_fetch_tb_lab05_fetch"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab05_fetch_tb_lab05_fetch
+# if {![file exists $WORK_DIR]} { vlib $WORK_DIR }
+# vmap work $WORK_DIR
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab05_fetch_tb_lab05_fetch 
+# Modifying modelsim.ini
+# vlog -work work  "$ROOT/src/flopr.v" "$ROOT/src/flopenr.v" "$ROOT/src/floprc.v" "$ROOT/src/flopenrc.v" "$ROOT/src/mux2.v" "$ROOT/src/mux3.v" "$ROOT/src/adder.v" "$ROOT/src/sl2.v" "$ROOT/src/signext.v" "$ROOT/src/eqcmp.v" "$ROOT/src/regfile.v" "$ROOT/src/alu.v" "$ROOT/src/maindec.v" "$ROOT/src/aludec.v" "$ROOT/src/imem.v" "$ROOT/src/dmem.v" "$ROOT/steps/lab05_fetch/fetch.v" "$ROOT/tb/tb_lab05_fetch.v"
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 21:50:38 on Dec 27,2026
+# vlog -reportprogress 300 -work work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux3.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/adder.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/sl2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/signext.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/eqcmp.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/regfile.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/alu.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/maindec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/aludec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/imem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/dmem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/steps/lab05_fetch/fetch.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab05_fetch.v 
+# -- Compiling module flopr
+# -- Compiling module flopenr
+# -- Compiling module floprc
+# -- Compiling module flopenrc
+# -- Compiling module mux2
+# -- Compiling module mux3
+# -- Compiling module adder
+# -- Compiling module sl2
+# -- Compiling module signext
+# -- Compiling module eqcmp
+# -- Compiling module regfile
+# -- Compiling module alu
+# -- Compiling module maindec
+# -- Compiling module aludec
+# -- Compiling module imem
+# -- Compiling module dmem
+# -- Compiling module fetch
+# -- Compiling module tb_lab05_fetch
+# 
+# Top level modules:
+# 	flopenr
+# 	floprc
+# 	flopenrc
+# 	mux2
+# 	mux3
+# 	sl2
+# 	signext
+# 	eqcmp
+# 	regfile
+# 	alu
+# 	maindec
+# 	aludec
+# 	dmem
+# 	tb_lab05_fetch
+# End time: 21:50:38 on Dec 27,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_lab05_fetch
+# vsim -voptargs=""+acc"" work.tb_lab05_fetch 
+# Start time: 21:50:38 on Dec 27,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt1
+# Loading work.tb_lab05_fetch(fast)
+# Loading work.fetch(fast)
+# Loading work.flopr(fast)
+# Loading work.adder(fast)
+# Loading work.imem(fast)
+# onerror {resume}
+# quietly WaveActivateNextPane {} 0
+# add wave -divider "Clock & Cycle"
+# add wave -noupdate /tb_lab05_fetch/clk
+# add wave -noupdate /tb_lab05_fetch/reset
+# add wave -noupdate -radix unsigned /tb_lab05_fetch/cycle
+# add wave -divider "Fetch Stage Signals"
+# add wave -noupdate -radix hex /tb_lab05_fetch/PCF
+# add wave -noupdate -label "imem_addr PCF[7:2]" -radix unsigned /tb_lab05_fetch/dut/imem/a
+# add wave -noupdate -radix hex /tb_lab05_fetch/InstrF
+# add wave -noupdate -radix hex /tb_lab05_fetch/PCPlus4F
+# add wave -divider "Verification"
+# add wave -noupdate -radix unsigned /tb_lab05_fetch/errors
+# TreeUpdate [SetDefaultTree]
+# configure wave -namecolwidth 260
+# configure wave -valuecolwidth 110
+# configure wave -justifyvalue left
+# configure wave -signalnamewidth 1
+# configure wave -snapdistance 10
+# configure wave -datasetprefix 0
+# configure wave -rowmargin 4
+# configure wave -childrowmargin 2
+# configure wave -gridoffset 0
+# configure wave -gridperiod 1
+# configure wave -griddelta 40
+# configure wave -timeline 0
+# configure wave -timelineunits ns
+# update
+# run -all
+# cycle  PCF       InstrF    PCPlus4F
+#    1   00000000  20020005  00000004        ok
+#    2   00000004  2003000c  00000008        ok
+#    3   00000008  2067fff7  0000000c        ok
+#    4   0000000c  00e22025  00000010        ok
+#    5   00000010  00642824  00000014        ok
+#    6   00000014  00a42820  00000018        ok
+#    7   00000018  10a7000a  0000001c        ok
+#    8   0000001c  0064202a  00000020        ok
+#    9   00000020  10800001  00000024        ok
+#   10   00000024  20050000  00000028        ok
+#   11   00000028  00e2202a  0000002c        ok
+#   12   0000002c  00853820  00000030        ok
+#   13   00000030  00e23822  00000034        ok
+#   14   00000034  ac670044  00000038        ok
+# PASS tb_lab05_fetch
+# ** Note: $finish    : c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab05_fetch.v(24)
+#    Time: 155 ns  Iteration: 1  Instance: /tb_lab05_fetch
+# 1
+# Break in Module tb_lab05_fetch at c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab05_fetch.v line 24
+# wave zoom full
+# 0 ps
+# 162750 ps
+# Paste insertion failed: quit: ** UI-Msg (Warning): (vish-4014) No objects found matching 'quit'.
+# Paste insertion failed: -sim: Unrecognized option: "-sim" ignored.
+# Missing signal name or pattern.
+# Paste insertion failed: do: ** UI-Msg (Warning): (vish-4014) No objects found matching 'do'.
+# Paste insertion failed: results/modelsim/waveforms/lab06_decode/sim_lab06_decode.do: ** UI-Msg (Warning): (vish-4014) No objects found matching 'results/modelsim/waveforms/lab06_decode/sim_lab06_decode.do'.
+quit -sim
+do results/modelsim/waveforms/lab06_decode/sim_lab06_decode.do
+# End time: 21:51:36 on Dec 27,2026, Elapsed time: 0:00:58
+# Errors: 0, Warnings: 0
+# set ROOT "c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code
+# set WORK_DIR "$ROOT/results/modelsim/work/lab06_decode_tb_lab06_decode"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab06_decode_tb_lab06_decode
+# if {![file exists $WORK_DIR]} { vlib $WORK_DIR }
+# vmap work $WORK_DIR
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab06_decode_tb_lab06_decode 
+# Modifying modelsim.ini
+# vlog -work work  "$ROOT/src/flopr.v" "$ROOT/src/flopenr.v" "$ROOT/src/floprc.v" "$ROOT/src/flopenrc.v" "$ROOT/src/mux2.v" "$ROOT/src/mux3.v" "$ROOT/src/adder.v" "$ROOT/src/sl2.v" "$ROOT/src/signext.v" "$ROOT/src/eqcmp.v" "$ROOT/src/regfile.v" "$ROOT/src/alu.v" "$ROOT/src/maindec.v" "$ROOT/src/aludec.v" "$ROOT/src/imem.v" "$ROOT/src/dmem.v" "$ROOT/steps/lab06_decode/decode.v" "$ROOT/tb/tb_lab06_decode.v"
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 21:51:36 on Dec 27,2026
+# vlog -reportprogress 300 -work work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux3.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/adder.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/sl2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/signext.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/eqcmp.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/regfile.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/alu.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/maindec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/aludec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/imem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/dmem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/steps/lab06_decode/decode.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab06_decode.v 
+# -- Compiling module flopr
+# -- Compiling module flopenr
+# -- Compiling module floprc
+# -- Compiling module flopenrc
+# -- Compiling module mux2
+# -- Compiling module mux3
+# -- Compiling module adder
+# -- Compiling module sl2
+# -- Compiling module signext
+# -- Compiling module eqcmp
+# -- Compiling module regfile
+# -- Compiling module alu
+# -- Compiling module maindec
+# -- Compiling module aludec
+# -- Compiling module imem
+# -- Compiling module dmem
+# -- Compiling module decode
+# -- Compiling module tb_lab06_decode
+# 
+# Top level modules:
+# 	flopenr
+# 	floprc
+# 	mux2
+# 	mux3
+# 	sl2
+# 	eqcmp
+# 	alu
+# 	maindec
+# 	aludec
+# 	dmem
+# 	tb_lab06_decode
+# End time: 21:51:36 on Dec 27,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_lab06_decode
+# vsim -voptargs=""+acc"" work.tb_lab06_decode 
+# Start time: 21:51:36 on Dec 27,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_lab06_decode(fast)
+# Loading work.decode(fast)
+# Loading work.flopr(fast)
+# Loading work.adder(fast)
+# Loading work.imem(fast)
+# Loading work.flopenrc(fast)
+# Loading work.regfile(fast)
+# Loading work.signext(fast)
+# onerror {resume}
+# quietly WaveActivateNextPane {} 0
+# add wave -divider "Clock & Cycle"
+# add wave -noupdate /tb_lab06_decode/clk
+# add wave -noupdate /tb_lab06_decode/reset
+# add wave -noupdate -radix unsigned /tb_lab06_decode/cycle
+# add wave -divider "Fetch -> Decode Boundary"
+# add wave -noupdate -radix hex /tb_lab06_decode/PCF
+# add wave -noupdate -radix hex /tb_lab06_decode/InstrF
+# add wave -noupdate -radix hex /tb_lab06_decode/InstrD
+# add wave -noupdate -radix hex /tb_lab06_decode/PCPlus4D
+# add wave -divider "Decoded Fields & Operands"
+# add wave -noupdate -radix unsigned /tb_lab06_decode/rsD
+# add wave -noupdate -radix unsigned /tb_lab06_decode/rtD
+# add wave -noupdate -radix unsigned /tb_lab06_decode/rdD
+# add wave -noupdate -radix hex /tb_lab06_decode/RD1D
+# add wave -noupdate -radix hex /tb_lab06_decode/RD2D
+# add wave -noupdate -radix hex /tb_lab06_decode/SignImmD
+# add wave -divider "Verification"
+# add wave -noupdate -radix unsigned /tb_lab06_decode/errors
+# TreeUpdate [SetDefaultTree]
+# configure wave -namecolwidth 260
+# configure wave -valuecolwidth 110
+# configure wave -justifyvalue left
+# configure wave -signalnamewidth 1
+# configure wave -snapdistance 10
+# configure wave -datasetprefix 0
+# configure wave -rowmargin 4
+# configure wave -childrowmargin 2
+# configure wave -gridoffset 0
+# configure wave -gridperiod 1
+# configure wave -griddelta 40
+# configure wave -timeline 0
+# configure wave -timelineunits ns
+# update
+# run -all
+# cycle  InstrD    rs rt rd  RD1D      RD2D      SignImmD
+#    1   00000000   0  0  0  00000000  00000000  00000000        ok
+#    2   00224020   1  2  8  00000005  0000000c  00004020        ok
+#    3   00a34822   5  3  9  0000000b  00000003  00004822        ok
+#    4   00445024   2  4 10  0000000c  00000007  00005024        ok
+#    5   00245825   1  4 11  00000005  00000007  00005825        ok
+#    6   00c1602a   6  1 12  fffffff6  00000005  0000602a        ok
+#    7   204dffec   2 13 31  0000000c  00000000  ffffffec        ok
+#    8   8cee0008   7 14  0  00000080  00000000  00000008        ok
+#    9   ace4fffc   7  4 31  00000080  00000007  fffffffc        ok
+#   10   10220001   1  2  0  00000005  0000000c  00000001        ok
+#   11   08000010   0  0  0  00000000  00000000  00000010        ok
+#   12   00000000   0  0  0  00000000  00000000  00000000        ok
+#   13   00000000   0  0  0  00000000  00000000  00000000        ok
+#   14   00000000   0  0  0  00000000  00000000  00000000        ok
+# PASS tb_lab06_decode
+# ** Note: $finish    : c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab06_decode.v(30)
+#    Time: 155 ns  Iteration: 1  Instance: /tb_lab06_decode
+# 1
+# Break in Module tb_lab06_decode at c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab06_decode.v line 30
+# wave zoom full
+# 0 ps
+# 162750 ps
+quit -sim
+do results/modelsim/waveforms/lab07_execute/sim_lab07_execute.do
+# End time: 21:52:07 on Dec 27,2026, Elapsed time: 0:00:31
+# Errors: 0, Warnings: 1
+# set ROOT "c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code
+# set WORK_DIR "$ROOT/results/modelsim/work/lab07_execute_tb_lab07_execute"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab07_execute_tb_lab07_execute
+# if {![file exists $WORK_DIR]} { vlib $WORK_DIR }
+# vmap work $WORK_DIR
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab07_execute_tb_lab07_execute 
+# Modifying modelsim.ini
+# vlog -work work  "$ROOT/src/flopr.v" "$ROOT/src/flopenr.v" "$ROOT/src/floprc.v" "$ROOT/src/flopenrc.v" "$ROOT/src/mux2.v" "$ROOT/src/mux3.v" "$ROOT/src/adder.v" "$ROOT/src/sl2.v" "$ROOT/src/signext.v" "$ROOT/src/eqcmp.v" "$ROOT/src/regfile.v" "$ROOT/src/alu.v" "$ROOT/src/maindec.v" "$ROOT/src/aludec.v" "$ROOT/src/imem.v" "$ROOT/src/dmem.v" "$ROOT/steps/lab07_execute/execute.v" "$ROOT/tb/tb_lab07_execute.v"
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 21:52:08 on Dec 27,2026
+# vlog -reportprogress 300 -work work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux3.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/adder.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/sl2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/signext.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/eqcmp.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/regfile.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/alu.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/maindec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/aludec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/imem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/dmem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/steps/lab07_execute/execute.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab07_execute.v 
+# -- Compiling module flopr
+# -- Compiling module flopenr
+# -- Compiling module floprc
+# -- Compiling module flopenrc
+# -- Compiling module mux2
+# -- Compiling module mux3
+# -- Compiling module adder
+# -- Compiling module sl2
+# -- Compiling module signext
+# -- Compiling module eqcmp
+# -- Compiling module regfile
+# -- Compiling module alu
+# -- Compiling module maindec
+# -- Compiling module aludec
+# -- Compiling module imem
+# -- Compiling module dmem
+# -- Compiling module execute
+# -- Compiling module tb_lab07_execute
+# 
+# Top level modules:
+# 	flopenr
+# 	mux3
+# 	sl2
+# 	eqcmp
+# 	dmem
+# 	tb_lab07_execute
+# End time: 21:52:08 on Dec 27,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_lab07_execute
+# vsim -voptargs=""+acc"" work.tb_lab07_execute 
+# Start time: 21:52:08 on Dec 27,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_lab07_execute(fast)
+# Loading work.execute(fast)
+# Loading work.flopr(fast)
+# Loading work.adder(fast)
+# Loading work.imem(fast)
+# Loading work.flopenrc(fast)
+# Loading work.regfile(fast)
+# Loading work.signext(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.floprc(fast)
+# Loading work.floprc(fast__1)
+# Loading work.mux2(fast)
+# Loading work.alu(fast)
+# Loading work.mux2(fast__1)
+# onerror {resume}
+# quietly WaveActivateNextPane {} 0
+# add wave -divider "Clock & Cycle"
+# add wave -noupdate /tb_lab07_execute/clk
+# add wave -noupdate /tb_lab07_execute/reset
+# add wave -noupdate -radix unsigned /tb_lab07_execute/cycle
+# add wave -divider "Pipeline Context"
+# add wave -noupdate -radix hex /tb_lab07_execute/PCF
+# add wave -noupdate -radix hex /tb_lab07_execute/InstrD
+# add wave -divider "Execute Stage Datapath"
+# add wave -noupdate -radix hex /tb_lab07_execute/RD1E
+# add wave -noupdate -radix hex /tb_lab07_execute/RD2E
+# add wave -noupdate -radix hex /tb_lab07_execute/SignImmE
+# add wave -noupdate -radix hex /tb_lab07_execute/SrcBE
+# add wave -noupdate -radix hex /tb_lab07_execute/ALUOutE
+# add wave -noupdate /tb_lab07_execute/dut/ZeroE
+# add wave -noupdate -radix unsigned /tb_lab07_execute/WriteRegE
+# add wave -divider "Execute Stage Control"
+# add wave -noupdate -radix binary /tb_lab07_execute/ALUControlE
+# add wave -noupdate /tb_lab07_execute/ALUSrcE
+# add wave -noupdate /tb_lab07_execute/RegDstE
+# add wave -noupdate /tb_lab07_execute/RegWriteE
+# add wave -noupdate /tb_lab07_execute/MemtoRegE
+# add wave -noupdate /tb_lab07_execute/MemWriteE
+# add wave -noupdate -radix unsigned /tb_lab07_execute/errors
+# TreeUpdate [SetDefaultTree]
+# configure wave -namecolwidth 260
+# configure wave -valuecolwidth 110
+# configure wave -justifyvalue left
+# configure wave -signalnamewidth 1
+# configure wave -snapdistance 10
+# configure wave -datasetprefix 0
+# configure wave -rowmargin 4
+# configure wave -childrowmargin 2
+# configure wave -gridoffset 0
+# configure wave -gridperiod 1
+# configure wave -griddelta 40
+# configure wave -timeline 0
+# configure wave -timelineunits ns
+# update
+# run -all
+# cycle  ALUCtl ALUSrc RegDst RegWr MtoR MemWr  SrcAE     SrcBE     ALUOutE   WriteRegE
+#    1    000     0      0      0     0    0     00000000  00000000  00000000   0        ok
+#    2    010     0      1      1     0    0     00000000  00000000  00000000   0        ok
+#    3    010     0      1      1     0    0     00000005  0000000c  00000011   8        ok
+#    4    110     0      1      1     0    0     0000000b  00000003  00000008   9        ok
+#    5    000     0      1      1     0    0     0000000c  00000007  00000004  10        ok
+#    6    001     0      1      1     0    0     00000005  00000007  00000007  11        ok
+#    7    111     0      1      1     0    0     fffffff6  00000005  00000001  12        ok
+#    8    010     1      0      1     0    0     0000000c  ffffffec  fffffff8  13        ok
+#    9    010     1      0      1     1    0     00000080  00000008  00000088  14        ok
+#   10    010     1      0      0     0    1     00000080  fffffffc  0000007c   4        ok
+#   11    110     0      0      0     0    0     00000005  0000000c  fffffff9   2        ok
+#   12    010     0      0      0     0    0     00000000  00000000  00000000   0        ok
+#   13    010     0      1      1     0    0     00000000  00000000  00000000   0        ok
+#   14    010     0      1      1     0    0     00000000  00000000  00000000   0        ok
+# PASS tb_lab07_execute
+# ** Note: $finish    : c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab07_execute.v(35)
+#    Time: 155 ns  Iteration: 1  Instance: /tb_lab07_execute
+# 1
+# Break in Module tb_lab07_execute at c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab07_execute.v line 35
+# wave zoom full
+# 0 ps
+# 162750 ps
+quit -sim
+do results/modelsim/waveforms/lab08_memwb/sim_lab08_nohazard.do
+# End time: 21:52:48 on Dec 27,2026, Elapsed time: 0:00:40
+# Errors: 0, Warnings: 1
+# set ROOT "c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code
+# set WORK_DIR "$ROOT/results/modelsim/work/lab08_memwb_tb_lab"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab08_memwb_tb_lab
+# if {![file exists $WORK_DIR]} { vlib $WORK_DIR }
+# vmap work $WORK_DIR
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab08_memwb_tb_lab 
+# Modifying modelsim.ini
+# vlog -work work +define+LAB8 "$ROOT/src/flopr.v" "$ROOT/src/flopenr.v" "$ROOT/src/floprc.v" "$ROOT/src/flopenrc.v" "$ROOT/src/mux2.v" "$ROOT/src/mux3.v" "$ROOT/src/adder.v" "$ROOT/src/sl2.v" "$ROOT/src/signext.v" "$ROOT/src/eqcmp.v" "$ROOT/src/regfile.v" "$ROOT/src/alu.v" "$ROOT/src/maindec.v" "$ROOT/src/aludec.v" "$ROOT/src/imem.v" "$ROOT/src/dmem.v" "$ROOT/src/controller.v" "$ROOT/src/top.v" "$ROOT/steps/lab08_memwb/datapath.v" "$ROOT/steps/lab08_memwb/mips.v" "$ROOT/tb/tb_lab.v"
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 21:52:48 on Dec 27,2026
+# vlog -reportprogress 300 -work work "+define+LAB8" c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux3.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/adder.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/sl2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/signext.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/eqcmp.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/regfile.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/alu.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/maindec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/aludec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/imem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/dmem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/controller.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/top.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/steps/lab08_memwb/datapath.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/steps/lab08_memwb/mips.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab.v 
+# -- Compiling module flopr
+# -- Compiling module flopenr
+# -- Compiling module floprc
+# -- Compiling module flopenrc
+# -- Compiling module mux2
+# -- Compiling module mux3
+# -- Compiling module adder
+# -- Compiling module sl2
+# -- Compiling module signext
+# -- Compiling module eqcmp
+# -- Compiling module regfile
+# -- Compiling module alu
+# -- Compiling module maindec
+# -- Compiling module aludec
+# -- Compiling module imem
+# -- Compiling module dmem
+# -- Compiling module controller
+# -- Compiling module top
+# -- Compiling module datapath
+# -- Compiling module mips
+# -- Compiling module tb_lab
+# 
+# Top level modules:
+# 	flopenr
+# 	flopenrc
+# 	mux3
+# 	sl2
+# 	eqcmp
+# 	tb_lab
+# End time: 21:52:48 on Dec 27,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_lab +dir=sim/nohazard +trace
+# vsim -voptargs=""+acc"" work.tb_lab "+dir=sim/nohazard" "+trace" 
+# Start time: 21:52:48 on Dec 27,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_lab(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.floprc(fast)
+# Loading work.flopr(fast)
+# Loading work.flopr(fast__1)
+# Loading work.datapath(fast)
+# Loading work.flopr(fast__2)
+# Loading work.adder(fast)
+# Loading work.flopr(fast__3)
+# Loading work.regfile(fast)
+# Loading work.signext(fast)
+# Loading work.flopr(fast__4)
+# Loading work.mux2(fast)
+# Loading work.alu(fast)
+# Loading work.mux2(fast__1)
+# Loading work.flopr(fast__5)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# onerror {resume}
+# quietly WaveActivateNextPane {} 0
+# add wave -divider "Clock & Cycle"
+# add wave -noupdate /tb_lab/clk
+# add wave -noupdate /tb_lab/reset
+# add wave -noupdate -radix unsigned /tb_lab/cycle
+# add wave -divider "Pipeline Instructions"
+# add wave -noupdate -radix hex /tb_lab/dut/PCF
+# add wave -noupdate -radix hex /tb_lab/dut/InstrF
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/InstrD
+# add wave -noupdate -label "instrE (tb shadow)" -radix hex /tb_lab/instrE
+# add wave -noupdate -label "instrM (tb shadow)" -radix hex /tb_lab/instrM
+# add wave -noupdate -label "instrW (tb shadow)" -radix hex /tb_lab/instrW
+# add wave -divider "Memory & Writeback"
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/ALUOutE
+# add wave -noupdate -radix hex /tb_lab/dut/mips/ALUOutM
+# add wave -noupdate -radix hex /tb_lab/dut/mips/WriteDataM
+# add wave -noupdate /tb_lab/dut/mips/MemWriteM
+# add wave -noupdate -radix hex /tb_lab/dut/ReadDataM
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/ResultW
+# add wave -noupdate /tb_lab/dut/mips/RegWriteW
+# add wave -noupdate -radix unsigned /tb_lab/dut/mips/dp/WriteRegW
+# TreeUpdate [SetDefaultTree]
+# configure wave -namecolwidth 260
+# configure wave -valuecolwidth 110
+# configure wave -justifyvalue left
+# configure wave -signalnamewidth 1
+# configure wave -snapdistance 10
+# configure wave -datasetprefix 0
+# configure wave -rowmargin 4
+# configure wave -childrowmargin 2
+# configure wave -gridoffset 0
+# configure wave -gridperiod 1
+# configure wave -griddelta 40
+# configure wave -timeline 0
+# configure wave -timelineunits ns
+# update
+# run -all
+# c  1 PCF=00000000 D=00000000 E=00000000 M=00000000 W=00000000
+# c  2 PCF=00000004 D=20010005 E=00000000 M=00000000 W=00000000
+# c  3 PCF=00000008 D=2002000c E=20010005 M=00000000 W=00000000
+# c  4 PCF=0000000c D=20030064 E=2002000c M=20010005 W=00000000
+# c  5 PCF=00000010 D=00000000 E=20030064 M=2002000c W=20010005 | $1 <- 5
+# c  6 PCF=00000014 D=00222020 E=00000000 M=20030064 W=2002000c | $2 <- 12
+# c  7 PCF=00000018 D=00412822 E=00222020 M=00000000 W=20030064 | $3 <- 100
+# c  8 PCF=0000001c D=0022302a E=00412822 M=00222020 W=00000000
+# c  9 PCF=00000020 D=00000000 E=0022302a M=00412822 W=00222020 | $4 <- 17
+# c 10 PCF=00000024 D=00853824 E=00000000 M=0022302a W=00412822 | $5 <- 7
+# c 11 PCF=00000028 D=00854025 E=00853824 M=00000000 W=0022302a | $6 <- 1
+# c 12 PCF=0000002c D=ac640000 E=00854025 M=00853824 W=00000000
+# c 13 PCF=00000030 D=00000000 E=ac640000 M=00854025 W=00853824 | $7 <- 1
+# c 14 PCF=00000034 D=ac680004 E=00000000 M=ac640000 W=00854025 | $8 <- 23 | Mem[100] <- 17
+# c 15 PCF=00000038 D=8c690000 E=ac680004 M=00000000 W=ac640000
+# c 16 PCF=0000003c D=00000000 E=8c690000 M=ac680004 W=00000000 | Mem[104] <- 23
+# c 17 PCF=00000040 D=00000000 E=00000000 M=8c690000 W=ac680004
+# c 18 PCF=00000044 D=01265020 E=00000000 M=00000000 W=8c690000 | $9 <- 17
+# c 19 PCF=00000048 D=00000000 E=01265020 M=00000000 W=00000000
+# c 20 PCF=0000004c D=00000000 E=00000000 M=01265020 W=00000000
+# c 21 PCF=00000050 D=00000000 E=00000000 M=00000000 W=01265020 | $10 <- 18
+# c 22 PCF=00000054 D=ac6a0008 E=00000000 M=00000000 W=00000000
+# c 23 PCF=00000058 D=00000000 E=ac6a0008 M=00000000 W=00000000
+# c 24 PCF=0000005c D=00000000 E=00000000 M=ac6a0008 W=00000000 | Mem[108] <- 18
+# c 25 PCF=00000060 D=00000000 E=00000000 M=00000000 W=ac6a0008
+# c 26 PCF=00000064 D=00000000 E=00000000 M=00000000 W=00000000
+# c 27 PCF=00000068 D=00000000 E=00000000 M=00000000 W=00000000
+# c 28 PCF=0000006c D=00000000 E=00000000 M=00000000 W=00000000
+# c 29 PCF=00000070 D=00000000 E=00000000 M=00000000 W=00000000
+# c 30 PCF=00000074 D=00000000 E=00000000 M=00000000 W=00000000
+# c 31 PCF=00000078 D=00000000 E=00000000 M=00000000 W=00000000
+# c 32 PCF=0000007c D=00000000 E=00000000 M=00000000 W=00000000
+# c 33 PCF=00000080 D=00000000 E=00000000 M=00000000 W=00000000
+# PASS sim/nohazard : 13 writes/stores checked
+# ** Note: $finish    : c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab.v(95)
+#    Time: 345 ns  Iteration: 1  Instance: /tb_lab
+# 1
+# Break in Task finish at c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab.v line 95
+# wave zoom full
+# 0 ps
+# 362250 ps
+quit -sim
+do results/modelsim/waveforms/lab09_forwarding/sim_lab09_forward.do
+# End time: 21:53:44 on Dec 27,2026, Elapsed time: 0:00:56
+# Errors: 0, Warnings: 1
+# set ROOT "c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code
+# set WORK_DIR "$ROOT/results/modelsim/work/lab09_forwarding_tb_lab"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab09_forwarding_tb_lab
+# if {![file exists $WORK_DIR]} { vlib $WORK_DIR }
+# vmap work $WORK_DIR
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab09_forwarding_tb_lab 
+# Modifying modelsim.ini
+# vlog -work work +define+LAB9 "$ROOT/src/flopr.v" "$ROOT/src/flopenr.v" "$ROOT/src/floprc.v" "$ROOT/src/flopenrc.v" "$ROOT/src/mux2.v" "$ROOT/src/mux3.v" "$ROOT/src/adder.v" "$ROOT/src/sl2.v" "$ROOT/src/signext.v" "$ROOT/src/eqcmp.v" "$ROOT/src/regfile.v" "$ROOT/src/alu.v" "$ROOT/src/maindec.v" "$ROOT/src/aludec.v" "$ROOT/src/imem.v" "$ROOT/src/dmem.v" "$ROOT/src/controller.v" "$ROOT/src/top.v" "$ROOT/steps/lab09_forward/datapath.v" "$ROOT/steps/lab09_forward/hazard.v" "$ROOT/steps/lab09_forward/mips.v" "$ROOT/tb/tb_lab.v"
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 21:53:44 on Dec 27,2026
+# vlog -reportprogress 300 -work work "+define+LAB9" c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux3.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/adder.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/sl2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/signext.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/eqcmp.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/regfile.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/alu.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/maindec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/aludec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/imem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/dmem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/controller.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/top.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/steps/lab09_forward/datapath.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/steps/lab09_forward/hazard.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/steps/lab09_forward/mips.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab.v 
+# -- Compiling module flopr
+# -- Compiling module flopenr
+# -- Compiling module floprc
+# -- Compiling module flopenrc
+# -- Compiling module mux2
+# -- Compiling module mux3
+# -- Compiling module adder
+# -- Compiling module sl2
+# -- Compiling module signext
+# -- Compiling module eqcmp
+# -- Compiling module regfile
+# -- Compiling module alu
+# -- Compiling module maindec
+# -- Compiling module aludec
+# -- Compiling module imem
+# -- Compiling module dmem
+# -- Compiling module controller
+# -- Compiling module top
+# -- Compiling module datapath
+# -- Compiling module hazard
+# -- Compiling module mips
+# -- Compiling module tb_lab
+# 
+# Top level modules:
+# 	flopenr
+# 	flopenrc
+# 	sl2
+# 	eqcmp
+# 	tb_lab
+# End time: 21:53:44 on Dec 27,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_lab +dir=sim/forward +trace
+# vsim -voptargs=""+acc"" work.tb_lab "+dir=sim/forward" "+trace" 
+# Start time: 21:53:45 on Dec 27,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_lab(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.floprc(fast)
+# Loading work.flopr(fast)
+# Loading work.flopr(fast__1)
+# Loading work.datapath(fast)
+# Loading work.flopr(fast__2)
+# Loading work.adder(fast)
+# Loading work.flopr(fast__3)
+# Loading work.regfile(fast)
+# Loading work.signext(fast)
+# Loading work.flopr(fast__4)
+# Loading work.mux3(fast)
+# Loading work.mux2(fast)
+# Loading work.alu(fast)
+# Loading work.mux2(fast__1)
+# Loading work.flopr(fast__5)
+# Loading work.hazard(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# onerror {resume}
+# quietly WaveActivateNextPane {} 0
+# add wave -divider "Clock & Instructions"
+# add wave -noupdate /tb_lab/clk
+# add wave -noupdate /tb_lab/reset
+# add wave -noupdate -radix unsigned /tb_lab/cycle
+# add wave -noupdate -radix hex /tb_lab/dut/PCF
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/InstrD
+# add wave -noupdate -label "instrE (tb shadow)" -radix hex /tb_lab/instrE
+# add wave -noupdate -label "instrM (tb shadow)" -radix hex /tb_lab/instrM
+# add wave -noupdate -label "instrW (tb shadow)" -radix hex /tb_lab/instrW
+# add wave -divider "Forwarding Controls & Operands"
+# add wave -noupdate -radix binary /tb_lab/dut/mips/h/ForwardAE
+# add wave -noupdate -radix binary /tb_lab/dut/mips/h/ForwardBE
+# add wave -noupdate -radix unsigned /tb_lab/dut/mips/dp/rsE
+# add wave -noupdate -radix unsigned /tb_lab/dut/mips/dp/rtE
+# add wave -noupdate -radix unsigned /tb_lab/dut/mips/dp/WriteRegM
+# add wave -noupdate -radix unsigned /tb_lab/dut/mips/dp/WriteRegW
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/SrcAE
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/SrcBE
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/ALUOutE
+# add wave -noupdate -radix hex /tb_lab/dut/mips/ALUOutM
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/ResultW
+# TreeUpdate [SetDefaultTree]
+# configure wave -namecolwidth 260
+# configure wave -valuecolwidth 110
+# configure wave -justifyvalue left
+# configure wave -signalnamewidth 1
+# configure wave -snapdistance 10
+# configure wave -datasetprefix 0
+# configure wave -rowmargin 4
+# configure wave -childrowmargin 2
+# configure wave -gridoffset 0
+# configure wave -gridperiod 1
+# configure wave -griddelta 40
+# configure wave -timeline 0
+# configure wave -timelineunits ns
+# update
+# run -all
+# c  1 PCF=00000000 D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00
+# c  2 PCF=00000004 D=20010005 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00
+# c  3 PCF=00000008 D=20220007 E=20010005 M=00000000 W=00000000 | FAE=00 FBE=00
+# c  4 PCF=0000000c D=00221820 E=20220007 M=20010005 W=00000000 | FAE=10 FBE=00
+# c  5 PCF=00000010 D=00612022 E=00221820 M=20220007 W=20010005 | FAE=01 FBE=10 | $1 <- 5
+# c  6 PCF=00000014 D=00642824 E=00612022 M=00221820 W=20220007 | FAE=10 FBE=00 | $2 <- 12
+# c  7 PCF=00000018 D=00833025 E=00642824 M=00612022 W=00221820 | FAE=01 FBE=10 | $3 <- 17
+# c  8 PCF=0000001c D=20c60001 E=00833025 M=00642824 W=00612022 | FAE=01 FBE=00 | $4 <- 12
+# c  9 PCF=00000020 D=20c60001 E=20c60001 M=00833025 W=00642824 | FAE=10 FBE=10 | $5 <- 0
+# c 10 PCF=00000024 D=00a6382a E=20c60001 M=20c60001 W=00833025 | FAE=10 FBE=10 | $6 <- 29
+# c 11 PCF=00000028 D=20000063 E=00a6382a M=20c60001 W=20c60001 | FAE=00 FBE=10 | $6 <- 30
+# c 12 PCF=0000002c D=00074020 E=20000063 M=00a6382a W=20c60001 | FAE=00 FBE=00 | $6 <- 31
+# c 13 PCF=00000030 D=20090040 E=00074020 M=20000063 W=00a6382a | FAE=00 FBE=01 | $7 <- 1
+# c 14 PCF=00000034 D=ad260000 E=20090040 M=00074020 W=20000063 | FAE=00 FBE=00
+# c 15 PCF=00000038 D=ad290004 E=ad260000 M=20090040 W=00074020 | FAE=10 FBE=00 | $8 <- 1
+# c 16 PCF=0000003c D=00000000 E=ad290004 M=ad260000 W=20090040 | FAE=01 FBE=01 | $9 <- 64 | Mem[64] <- 31
+# c 17 PCF=00000040 D=00000000 E=00000000 M=ad290004 W=ad260000 | FAE=00 FBE=00 | Mem[68] <- 64
+# c 18 PCF=00000044 D=00000000 E=00000000 M=00000000 W=ad290004 | FAE=00 FBE=00
+# c 19 PCF=00000048 D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00
+# c 20 PCF=0000004c D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00
+# c 21 PCF=00000050 D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00
+# c 22 PCF=00000054 D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00
+# c 23 PCF=00000058 D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00
+# c 24 PCF=0000005c D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00
+# c 25 PCF=00000060 D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00
+# c 26 PCF=00000064 D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00
+# PASS sim/forward : 13 writes/stores checked
+# ** Note: $finish    : c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab.v(95)
+#    Time: 275 ns  Iteration: 1  Instance: /tb_lab
+# 1
+# Break in Task finish at c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab.v line 95
+# wave zoom full
+# 0 ps
+# 288750 ps
+quit -sim
+# End time: 21:54:26 on Dec 27,2026, Elapsed time: 0:00:41
+# Errors: 0, Warnings: 1
+# 8. Load-Use Hazard Stall (Lab 10  loaduse.asm)
+quit -sim
+do results/modelsim/waveforms/lab10_loaduse_stall/sim_lab10_loaduse.do
+# set ROOT "c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code
+# set WORK_DIR "$ROOT/results/modelsim/work/lab10_loaduse_stall_tb_lab"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab10_loaduse_stall_tb_lab
+# if {![file exists $WORK_DIR]} { vlib $WORK_DIR }
+# vmap work $WORK_DIR
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab10_loaduse_stall_tb_lab 
+# Modifying modelsim.ini
+# vlog -work work +define+LAB10 "$ROOT/src/flopr.v" "$ROOT/src/flopenr.v" "$ROOT/src/floprc.v" "$ROOT/src/flopenrc.v" "$ROOT/src/mux2.v" "$ROOT/src/mux3.v" "$ROOT/src/adder.v" "$ROOT/src/sl2.v" "$ROOT/src/signext.v" "$ROOT/src/eqcmp.v" "$ROOT/src/regfile.v" "$ROOT/src/alu.v" "$ROOT/src/maindec.v" "$ROOT/src/aludec.v" "$ROOT/src/imem.v" "$ROOT/src/dmem.v" "$ROOT/src/controller.v" "$ROOT/src/top.v" "$ROOT/steps/lab10_stall/datapath.v" "$ROOT/steps/lab10_stall/hazard.v" "$ROOT/steps/lab10_stall/mips.v" "$ROOT/tb/tb_lab.v"
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 21:55:02 on Dec 27,2026
+# vlog -reportprogress 300 -work work "+define+LAB10" c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux3.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/adder.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/sl2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/signext.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/eqcmp.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/regfile.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/alu.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/maindec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/aludec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/imem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/dmem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/controller.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/top.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/steps/lab10_stall/datapath.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/steps/lab10_stall/hazard.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/steps/lab10_stall/mips.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab.v 
+# -- Compiling module flopr
+# -- Compiling module flopenr
+# -- Compiling module floprc
+# -- Compiling module flopenrc
+# -- Compiling module mux2
+# -- Compiling module mux3
+# -- Compiling module adder
+# -- Compiling module sl2
+# -- Compiling module signext
+# -- Compiling module eqcmp
+# -- Compiling module regfile
+# -- Compiling module alu
+# -- Compiling module maindec
+# -- Compiling module aludec
+# -- Compiling module imem
+# -- Compiling module dmem
+# -- Compiling module controller
+# -- Compiling module top
+# -- Compiling module datapath
+# -- Compiling module hazard
+# -- Compiling module mips
+# -- Compiling module tb_lab
+# 
+# Top level modules:
+# 	sl2
+# 	eqcmp
+# 	tb_lab
+# End time: 21:55:02 on Dec 27,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_lab +dir=sim/loaduse +trace
+# vsim -voptargs=""+acc"" work.tb_lab "+dir=sim/loaduse" "+trace" 
+# Start time: 21:55:03 on Dec 27,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_lab(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.floprc(fast)
+# Loading work.flopr(fast)
+# Loading work.flopr(fast__1)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.flopenrc(fast)
+# Loading work.regfile(fast)
+# Loading work.signext(fast)
+# Loading work.floprc(fast__1)
+# Loading work.mux3(fast)
+# Loading work.mux2(fast)
+# Loading work.alu(fast)
+# Loading work.mux2(fast__1)
+# Loading work.flopr(fast__2)
+# Loading work.hazard(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# onerror {resume}
+# quietly WaveActivateNextPane {} 0
+# add wave -divider "Clock & Instructions"
+# add wave -noupdate /tb_lab/clk
+# add wave -noupdate /tb_lab/reset
+# add wave -noupdate -radix unsigned /tb_lab/cycle
+# add wave -noupdate -radix hex /tb_lab/dut/PCF
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/InstrD
+# add wave -noupdate -label "instrE (tb shadow)" -radix hex /tb_lab/instrE
+# add wave -noupdate -label "instrM (tb shadow)" -radix hex /tb_lab/instrM
+# add wave -noupdate -label "instrW (tb shadow)" -radix hex /tb_lab/instrW
+# add wave -divider "Load-Use Stall Detection"
+# add wave -noupdate -radix unsigned /tb_lab/dut/mips/dp/rsD
+# add wave -noupdate -radix unsigned /tb_lab/dut/mips/dp/rtD
+# add wave -noupdate -radix unsigned /tb_lab/dut/mips/dp/rtE
+# add wave -noupdate /tb_lab/dut/mips/MemtoRegE
+# add wave -noupdate /tb_lab/dut/mips/h/lwstall
+# add wave -noupdate /tb_lab/dut/mips/h/StallF
+# add wave -noupdate /tb_lab/dut/mips/h/StallD
+# add wave -noupdate /tb_lab/dut/mips/h/FlushE
+# add wave -divider "Forwarding & Writeback"
+# add wave -noupdate -radix binary /tb_lab/dut/mips/h/ForwardAE
+# add wave -noupdate -radix binary /tb_lab/dut/mips/h/ForwardBE
+# add wave -noupdate -radix hex /tb_lab/dut/ReadDataM
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/ResultW
+# TreeUpdate [SetDefaultTree]
+# configure wave -namecolwidth 260
+# configure wave -valuecolwidth 110
+# configure wave -justifyvalue left
+# configure wave -signalnamewidth 1
+# configure wave -snapdistance 10
+# configure wave -datasetprefix 0
+# configure wave -rowmargin 4
+# configure wave -childrowmargin 2
+# configure wave -gridoffset 0
+# configure wave -gridperiod 1
+# configure wave -griddelta 40
+# configure wave -timeline 0
+# configure wave -timelineunits ns
+# update
+# run -all
+# c  1 PCF=00000000 D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00 Stall=0 FlushE=0
+# c  2 PCF=00000004 D=20010028 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00 Stall=0 FlushE=0
+# c  3 PCF=00000008 D=2002007b E=20010028 M=00000000 W=00000000 | FAE=00 FBE=00 Stall=0 FlushE=0
+# c  4 PCF=0000000c D=ac220000 E=2002007b M=20010028 W=00000000 | FAE=00 FBE=00 Stall=0 FlushE=0
+# c  5 PCF=00000010 D=2003fffb E=ac220000 M=2002007b W=20010028 | FAE=01 FBE=10 Stall=0 FlushE=0 | $1 <- 40
+# c  6 PCF=00000014 D=ac230004 E=2003fffb M=ac220000 W=2002007b | FAE=00 FBE=00 Stall=0 FlushE=0 | $2 <- 123 | Mem[40] <- 123
+# c  7 PCF=00000018 D=8c240000 E=ac230004 M=2003fffb W=ac220000 | FAE=00 FBE=10 Stall=0 FlushE=0
+# c  8 PCF=0000001c D=00842820 E=8c240000 M=ac230004 W=2003fffb | FAE=00 FBE=00 Stall=1 FlushE=1 | $3 <- -5 | Mem[44] <- -5
+# c  9 PCF=0000001c D=00842820 E=00000000 M=8c240000 W=ac230004 | FAE=00 FBE=00 Stall=0 FlushE=0
+# c 10 PCF=00000020 D=8c260004 E=00842820 M=00000000 W=8c240000 | FAE=01 FBE=01 Stall=0 FlushE=0 | $4 <- 123
+# c 11 PCF=00000024 D=20070001 E=8c260004 M=00842820 W=00000000 | FAE=00 FBE=00 Stall=0 FlushE=0
+# c 12 PCF=00000028 D=00c74020 E=20070001 M=8c260004 W=00842820 | FAE=00 FBE=00 Stall=0 FlushE=0 | $5 <- 246
+# c 13 PCF=0000002c D=8c290000 E=00c74020 M=20070001 W=8c260004 | FAE=01 FBE=10 Stall=0 FlushE=0 | $6 <- -5
+# c 14 PCF=00000030 D=ac290008 E=8c290000 M=00c74020 W=20070001 | FAE=00 FBE=00 Stall=1 FlushE=1 | $7 <- 1
+# c 15 PCF=00000030 D=ac290008 E=00000000 M=8c290000 W=00c74020 | FAE=00 FBE=00 Stall=0 FlushE=0 | $8 <- -4
+# c 16 PCF=00000034 D=8c2a0008 E=ac290008 M=00000000 W=8c290000 | FAE=00 FBE=01 Stall=0 FlushE=0 | $9 <- 123
+# c 17 PCF=00000038 D=200b002c E=8c2a0008 M=ac290008 W=00000000 | FAE=00 FBE=00 Stall=0 FlushE=0 | Mem[48] <- 123
+# c 18 PCF=0000003c D=ac2b000c E=200b002c M=8c2a0008 W=ac290008 | FAE=00 FBE=00 Stall=0 FlushE=0
+# c 19 PCF=00000040 D=8c2c000c E=ac2b000c M=200b002c W=8c2a0008 | FAE=00 FBE=10 Stall=0 FlushE=0 | $10 <- 123
+# c 20 PCF=00000044 D=8d8d0000 E=8c2c000c M=ac2b000c W=200b002c | FAE=00 FBE=00 Stall=1 FlushE=1 | $11 <- 44 | Mem[52] <- 44
+# c 21 PCF=00000044 D=8d8d0000 E=00000000 M=8c2c000c W=ac2b000c | FAE=00 FBE=00 Stall=0 FlushE=0
+# c 22 PCF=00000048 D=014d7022 E=8d8d0000 M=00000000 W=8c2c000c | FAE=01 FBE=00 Stall=1 FlushE=1 | $12 <- 44
+# c 23 PCF=00000048 D=014d7022 E=00000000 M=8d8d0000 W=00000000 | FAE=00 FBE=00 Stall=0 FlushE=0
+# c 24 PCF=0000004c D=00000000 E=014d7022 M=00000000 W=8d8d0000 | FAE=00 FBE=01 Stall=0 FlushE=0 | $13 <- -5
+# c 25 PCF=00000050 D=00000000 E=00000000 M=014d7022 W=00000000 | FAE=00 FBE=00 Stall=0 FlushE=0
+# c 26 PCF=00000054 D=00000000 E=00000000 M=00000000 W=014d7022 | FAE=00 FBE=00 Stall=0 FlushE=0 | $14 <- 128
+# c 27 PCF=00000058 D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00 Stall=0 FlushE=0
+# c 28 PCF=0000005c D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00 Stall=0 FlushE=0
+# c 29 PCF=00000060 D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00 Stall=0 FlushE=0
+# c 30 PCF=00000064 D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00 Stall=0 FlushE=0
+# c 31 PCF=00000068 D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00 Stall=0 FlushE=0
+# c 32 PCF=0000006c D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00 Stall=0 FlushE=0
+# c 33 PCF=00000070 D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00 Stall=0 FlushE=0
+# c 34 PCF=00000074 D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00 Stall=0 FlushE=0
+# c 35 PCF=00000078 D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00 Stall=0 FlushE=0
+# PASS sim/loaduse : 18 writes/stores checked
+# ** Note: $finish    : c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab.v(95)
+#    Time: 365 ns  Iteration: 1  Instance: /tb_lab
+# 1
+# Break in Task finish at c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab.v line 95
+# wave zoom full
+# 0 ps
+# 383250 ps
+quit -sim
+do results/modelsim/waveforms/lab11_branch_jump/sim_lab11_branch.do
+# End time: 21:55:43 on Dec 27,2026, Elapsed time: 0:00:40
+# Errors: 0, Warnings: 1
+# set ROOT "c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code
+# set WORK_DIR "$ROOT/results/modelsim/work/lab11_branch_jump_tb_lab"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab11_branch_jump_tb_lab
+# if {![file exists $WORK_DIR]} { vlib $WORK_DIR }
+# vmap work $WORK_DIR
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab11_branch_jump_tb_lab 
+# Modifying modelsim.ini
+# vlog -work work +define+LAB11 "$ROOT/src/flopr.v" "$ROOT/src/flopenr.v" "$ROOT/src/floprc.v" "$ROOT/src/flopenrc.v" "$ROOT/src/mux2.v" "$ROOT/src/mux3.v" "$ROOT/src/adder.v" "$ROOT/src/sl2.v" "$ROOT/src/signext.v" "$ROOT/src/eqcmp.v" "$ROOT/src/regfile.v" "$ROOT/src/alu.v" "$ROOT/src/maindec.v" "$ROOT/src/aludec.v" "$ROOT/src/imem.v" "$ROOT/src/dmem.v" "$ROOT/src/controller.v" "$ROOT/src/hazard.v" "$ROOT/src/datapath.v" "$ROOT/src/mips.v" "$ROOT/src/top.v" "$ROOT/tb/tb_lab.v"
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 21:55:43 on Dec 27,2026
+# vlog -reportprogress 300 -work work "+define+LAB11" c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux3.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/adder.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/sl2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/signext.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/eqcmp.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/regfile.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/alu.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/maindec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/aludec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/imem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/dmem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/controller.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/hazard.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/datapath.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mips.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/top.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab.v 
+# -- Compiling module flopr
+# -- Compiling module flopenr
+# -- Compiling module floprc
+# -- Compiling module flopenrc
+# -- Compiling module mux2
+# -- Compiling module mux3
+# -- Compiling module adder
+# -- Compiling module sl2
+# -- Compiling module signext
+# -- Compiling module eqcmp
+# -- Compiling module regfile
+# -- Compiling module alu
+# -- Compiling module maindec
+# -- Compiling module aludec
+# -- Compiling module imem
+# -- Compiling module dmem
+# -- Compiling module controller
+# -- Compiling module hazard
+# -- Compiling module datapath
+# -- Compiling module mips
+# -- Compiling module top
+# -- Compiling module tb_lab
+# 
+# Top level modules:
+# 	tb_lab
+# End time: 21:55:43 on Dec 27,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_lab +dir=sim/t3_branch +trace
+# vsim -voptargs=""+acc"" work.tb_lab "+dir=sim/t3_branch" "+trace" 
+# Start time: 21:55:44 on Dec 27,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_lab(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.floprc(fast)
+# Loading work.flopr(fast)
+# Loading work.flopr(fast__1)
+# Loading work.datapath(fast)
+# Loading work.mux2(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.flopenrc(fast)
+# Loading work.regfile(fast)
+# Loading work.eqcmp(fast)
+# Loading work.signext(fast)
+# Loading work.sl2(fast)
+# Loading work.floprc(fast__1)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.mux2(fast__1)
+# Loading work.flopr(fast__2)
+# Loading work.hazard(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# onerror {resume}
+# quietly WaveActivateNextPane {} 0
+# add wave -divider "Clock & Instructions"
+# add wave -noupdate /tb_lab/clk
+# add wave -noupdate /tb_lab/reset
+# add wave -noupdate -radix unsigned /tb_lab/cycle
+# add wave -noupdate -radix hex /tb_lab/dut/PCF
+# add wave -noupdate -radix hex /tb_lab/dut/InstrF
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/InstrD
+# add wave -noupdate -label "instrE (tb shadow)" -radix hex /tb_lab/instrE
+# add wave -divider "Branch & Jump Control (Decode)"
+# add wave -noupdate /tb_lab/dut/mips/BranchD
+# add wave -noupdate /tb_lab/dut/mips/JumpD
+# add wave -noupdate /tb_lab/dut/mips/EqualD
+# add wave -noupdate /tb_lab/dut/mips/PCSrcD
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/PCBranchD
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/PCJumpD
+# add wave -divider "Branch Forwarding / Stall / Flush"
+# add wave -noupdate /tb_lab/dut/mips/h/ForwardAD
+# add wave -noupdate /tb_lab/dut/mips/h/ForwardBD
+# add wave -noupdate /tb_lab/dut/mips/h/branchstall
+# add wave -noupdate /tb_lab/dut/mips/h/StallF
+# add wave -noupdate /tb_lab/dut/mips/h/StallD
+# add wave -noupdate /tb_lab/dut/mips/h/FlushE
+# add wave -noupdate /tb_lab/dut/mips/h/FlushD
+# TreeUpdate [SetDefaultTree]
+# configure wave -namecolwidth 260
+# configure wave -valuecolwidth 110
+# configure wave -justifyvalue left
+# configure wave -signalnamewidth 1
+# configure wave -snapdistance 10
+# configure wave -datasetprefix 0
+# configure wave -rowmargin 4
+# configure wave -childrowmargin 2
+# configure wave -gridoffset 0
+# configure wave -gridperiod 1
+# configure wave -griddelta 40
+# configure wave -timeline 0
+# configure wave -timelineunits ns
+# update
+# run -all
+# c  1 PCF=00000000 D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c  2 PCF=00000004 D=20010003 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c  3 PCF=00000008 D=20020003 E=20010003 M=00000000 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c  4 PCF=0000000c D=10220002 E=20020003 M=20010003 W=00000000 | FAE=00 FBE=00 FAD=1 FBD=0 Stall=1 FlushD=x FlushE=1
+# c  5 PCF=0000000c D=10220002 E=00000000 M=20020003 W=20010003 | FAE=00 FBE=00 FAD=0 FBD=1 Stall=0 FlushD=x FlushE=0 | $1 <- 3
+# c  6 PCF=00000014 D=00000000 E=10220002 M=00000000 W=20020003 | FAE=00 FBE=01 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | $2 <- 3
+# c  7 PCF=00000018 D=20030004 E=00000000 M=10220002 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c  8 PCF=0000001c D=20140000 E=20030004 M=00000000 W=10220002 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c  9 PCF=00000020 D=20150000 E=20140000 M=20030004 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 10 PCF=00000024 D=1023000d E=20150000 M=20140000 W=20030004 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=x FlushE=0 | $3 <- 4
+# c 11 PCF=00000028 D=0800000b E=1023000d M=20150000 W=20140000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0 | $20 <- 0
+# c 12 PCF=0000002c D=00000000 E=0800000b M=1023000d W=20150000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | $21 <- 0
+# c 13 PCF=00000030 D=10000001 E=00000000 M=0800000b W=1023000d | FAE=00 FBE=00 FAD=0 FBD=0 Stall=1 FlushD=1 FlushE=1
+# c 14 PCF=00000030 D=10000001 E=00000000 M=00000000 W=0800000b | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0
+# c 15 PCF=00000034 D=00000000 E=10000001 M=00000000 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 16 PCF=00000038 D=20050000 E=00000000 M=10000001 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 17 PCF=0000003c D=20060000 E=20050000 M=00000000 W=10000001 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 18 PCF=00000040 D=20070005 E=20060000 M=20050000 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 19 PCF=00000044 D=20a50001 E=20070005 M=20060000 W=20050000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | $5 <- 0
+# c 20 PCF=00000048 D=00c53020 E=20a50001 M=20070005 W=20060000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | $6 <- 0
+# c 21 PCF=0000004c D=10a70001 E=00c53020 M=20a50001 W=20070005 | FAE=00 FBE=10 FAD=1 FBD=0 Stall=0 FlushD=x FlushE=0 | $7 <- 5
+# c 22 PCF=00000050 D=1000fffc E=10a70001 M=00c53020 W=20a50001 | FAE=01 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0 | $5 <- 1
+# c 23 PCF=00000040 D=00000000 E=1000fffc M=10a70001 W=00c53020 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | $6 <- 1
+# c 24 PCF=00000044 D=20a50001 E=00000000 M=1000fffc W=10a70001 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 25 PCF=00000048 D=00c53020 E=20a50001 M=00000000 W=1000fffc | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 26 PCF=0000004c D=10a70001 E=00c53020 M=20a50001 W=00000000 | FAE=00 FBE=10 FAD=1 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 27 PCF=00000050 D=1000fffc E=10a70001 M=00c53020 W=20a50001 | FAE=01 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0 | $5 <- 2
+# c 28 PCF=00000040 D=00000000 E=1000fffc M=10a70001 W=00c53020 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | $6 <- 3
+# c 29 PCF=00000044 D=20a50001 E=00000000 M=1000fffc W=10a70001 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 30 PCF=00000048 D=00c53020 E=20a50001 M=00000000 W=1000fffc | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 31 PCF=0000004c D=10a70001 E=00c53020 M=20a50001 W=00000000 | FAE=00 FBE=10 FAD=1 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 32 PCF=00000050 D=1000fffc E=10a70001 M=00c53020 W=20a50001 | FAE=01 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0 | $5 <- 3
+# c 33 PCF=00000040 D=00000000 E=1000fffc M=10a70001 W=00c53020 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | $6 <- 6
+# c 34 PCF=00000044 D=20a50001 E=00000000 M=1000fffc W=10a70001 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 35 PCF=00000048 D=00c53020 E=20a50001 M=00000000 W=1000fffc | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 36 PCF=0000004c D=10a70001 E=00c53020 M=20a50001 W=00000000 | FAE=00 FBE=10 FAD=1 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 37 PCF=00000050 D=1000fffc E=10a70001 M=00c53020 W=20a50001 | FAE=01 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0 | $5 <- 4
+# c 38 PCF=00000040 D=00000000 E=1000fffc M=10a70001 W=00c53020 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | $6 <- 10
+# c 39 PCF=00000044 D=20a50001 E=00000000 M=1000fffc W=10a70001 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 40 PCF=00000048 D=00c53020 E=20a50001 M=00000000 W=1000fffc | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 41 PCF=0000004c D=10a70001 E=00c53020 M=20a50001 W=00000000 | FAE=00 FBE=10 FAD=1 FBD=0 Stall=0 FlushD=1 FlushE=0
+# c 42 PCF=00000050 D=00000000 E=10a70001 M=00c53020 W=20a50001 | FAE=01 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | $5 <- 5
+# c 43 PCF=00000054 D=ac060010 E=00000000 M=10a70001 W=00c53020 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | $6 <- 15
+# c 44 PCF=00000058 D=08000017 E=ac060010 M=00000000 W=10a70001 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0
+# c 45 PCF=0000005c D=00000000 E=08000017 M=ac060010 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | Mem[16] <- 15
+# c 46 PCF=00000060 D=08000017 E=00000000 M=08000017 W=ac060010 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0
+# c 47 PCF=0000005c D=00000000 E=08000017 M=00000000 W=08000017 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 48 PCF=00000060 D=08000017 E=00000000 M=08000017 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0
+# c 49 PCF=0000005c D=00000000 E=08000017 M=00000000 W=08000017 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 50 PCF=00000060 D=08000017 E=00000000 M=08000017 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0
+# c 51 PCF=0000005c D=00000000 E=08000017 M=00000000 W=08000017 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 52 PCF=00000060 D=08000017 E=00000000 M=08000017 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0
+# c 53 PCF=0000005c D=00000000 E=08000017 M=00000000 W=08000017 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 54 PCF=00000060 D=08000017 E=00000000 M=08000017 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0
+# PASS sim/t3_branch : 19 writes/stores checked
+# ** Note: $finish    : c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab.v(95)
+#    Time: 555 ns  Iteration: 1  Instance: /tb_lab
+# 1
+# Break in Task finish at c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab.v line 95
+# wave zoom full
+# 0 ps
+# 582750 ps
+quit -sim
+do results/modelsim/waveforms/lab11_complete_mips/sim_lab11_mipstest.do
+# End time: 21:56:16 on Dec 27,2026, Elapsed time: 0:00:32
+# Errors: 0, Warnings: 1
+# set ROOT "c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code
+# set WORK_DIR "$ROOT/results/modelsim/work/lab11_complete_mips_tb_lab"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab11_complete_mips_tb_lab
+# if {![file exists $WORK_DIR]} { vlib $WORK_DIR }
+# vmap work $WORK_DIR
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab11_complete_mips_tb_lab 
+# Modifying modelsim.ini
+# vlog -work work +define+LAB11 "$ROOT/src/flopr.v" "$ROOT/src/flopenr.v" "$ROOT/src/floprc.v" "$ROOT/src/flopenrc.v" "$ROOT/src/mux2.v" "$ROOT/src/mux3.v" "$ROOT/src/adder.v" "$ROOT/src/sl2.v" "$ROOT/src/signext.v" "$ROOT/src/eqcmp.v" "$ROOT/src/regfile.v" "$ROOT/src/alu.v" "$ROOT/src/maindec.v" "$ROOT/src/aludec.v" "$ROOT/src/imem.v" "$ROOT/src/dmem.v" "$ROOT/src/controller.v" "$ROOT/src/hazard.v" "$ROOT/src/datapath.v" "$ROOT/src/mips.v" "$ROOT/src/top.v" "$ROOT/tb/tb_lab.v"
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 21:56:16 on Dec 27,2026
+# vlog -reportprogress 300 -work work "+define+LAB11" c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux3.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/adder.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/sl2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/signext.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/eqcmp.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/regfile.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/alu.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/maindec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/aludec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/imem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/dmem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/controller.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/hazard.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/datapath.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mips.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/top.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab.v 
+# -- Compiling module flopr
+# -- Compiling module flopenr
+# -- Compiling module floprc
+# -- Compiling module flopenrc
+# -- Compiling module mux2
+# -- Compiling module mux3
+# -- Compiling module adder
+# -- Compiling module sl2
+# -- Compiling module signext
+# -- Compiling module eqcmp
+# -- Compiling module regfile
+# -- Compiling module alu
+# -- Compiling module maindec
+# -- Compiling module aludec
+# -- Compiling module imem
+# -- Compiling module dmem
+# -- Compiling module controller
+# -- Compiling module hazard
+# -- Compiling module datapath
+# -- Compiling module mips
+# -- Compiling module top
+# -- Compiling module tb_lab
+# 
+# Top level modules:
+# 	tb_lab
+# End time: 21:56:16 on Dec 27,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_lab +dir=sim/mipstest +trace
+# vsim -voptargs=""+acc"" work.tb_lab "+dir=sim/mipstest" "+trace" 
+# Start time: 21:56:17 on Dec 27,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading work.tb_lab(fast)
+# Loading work.top(fast)
+# Loading work.mips(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.floprc(fast)
+# Loading work.flopr(fast)
+# Loading work.flopr(fast__1)
+# Loading work.datapath(fast)
+# Loading work.mux2(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.flopenrc(fast)
+# Loading work.regfile(fast)
+# Loading work.eqcmp(fast)
+# Loading work.signext(fast)
+# Loading work.sl2(fast)
+# Loading work.floprc(fast__1)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.mux2(fast__1)
+# Loading work.flopr(fast__2)
+# Loading work.hazard(fast)
+# Loading work.imem(fast)
+# Loading work.dmem(fast)
+# onerror {resume}
+# quietly WaveActivateNextPane {} 0
+# add wave -divider "Clock, Reset & Cycle"
+# add wave -noupdate /tb_lab/clk
+# add wave -noupdate /tb_lab/reset
+# add wave -noupdate -radix unsigned /tb_lab/cycle
+# add wave -divider "Fetch / Decode / Pipeline Instructions"
+# add wave -noupdate -radix hex /tb_lab/dut/PCF
+# add wave -noupdate -radix hex /tb_lab/dut/InstrF
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/InstrD
+# add wave -noupdate -label "InstrE (tb shadow)" -radix hex /tb_lab/instrE
+# add wave -noupdate -label "InstrM (tb shadow)" -radix hex /tb_lab/instrM
+# add wave -noupdate -label "InstrW (tb shadow)" -radix hex /tb_lab/instrW
+# add wave -divider "Execute Stage (ALUOutE = actual RTL name)"
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/SrcAE
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/SrcBE
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/ALUOutE
+# add wave -divider "Memory & Writeback Stages"
+# add wave -noupdate -radix hex /tb_lab/dut/mips/ALUOutM
+# add wave -noupdate -radix hex /tb_lab/dut/mips/WriteDataM
+# add wave -noupdate /tb_lab/dut/mips/MemWriteM
+# add wave -noupdate -radix hex /tb_lab/dut/ReadDataM
+# add wave -noupdate -radix hex /tb_lab/dut/mips/dp/ResultW
+# add wave -noupdate /tb_lab/dut/mips/RegWriteW
+# add wave -noupdate -radix unsigned /tb_lab/dut/mips/dp/WriteRegW
+# add wave -divider "Hazard Unit: Forwarding, Stalls, Flushes & Branch"
+# add wave -noupdate -radix binary /tb_lab/dut/mips/h/ForwardAE
+# add wave -noupdate -radix binary /tb_lab/dut/mips/h/ForwardBE
+# add wave -noupdate /tb_lab/dut/mips/h/ForwardAD
+# add wave -noupdate /tb_lab/dut/mips/h/ForwardBD
+# add wave -noupdate /tb_lab/dut/mips/h/StallF
+# add wave -noupdate /tb_lab/dut/mips/h/StallD
+# add wave -noupdate /tb_lab/dut/mips/h/FlushD
+# add wave -noupdate /tb_lab/dut/mips/h/FlushE
+# add wave -noupdate /tb_lab/dut/mips/PCSrcD
+# add wave -noupdate /tb_lab/dut/mips/BranchD
+# add wave -noupdate /tb_lab/dut/mips/JumpD
+# add wave -noupdate /tb_lab/dut/mips/EqualD
+# TreeUpdate [SetDefaultTree]
+# configure wave -namecolwidth 260
+# configure wave -valuecolwidth 110
+# configure wave -justifyvalue left
+# configure wave -signalnamewidth 1
+# configure wave -snapdistance 10
+# configure wave -datasetprefix 0
+# configure wave -rowmargin 4
+# configure wave -childrowmargin 2
+# configure wave -gridoffset 0
+# configure wave -gridperiod 1
+# configure wave -griddelta 40
+# configure wave -timeline 0
+# configure wave -timelineunits ns
+# update
+# run -all
+# c  1 PCF=00000000 D=00000000 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c  2 PCF=00000004 D=20020005 E=00000000 M=00000000 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c  3 PCF=00000008 D=2003000c E=20020005 M=00000000 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c  4 PCF=0000000c D=2067fff7 E=2003000c M=20020005 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c  5 PCF=00000010 D=00e22025 E=2067fff7 M=2003000c W=20020005 | FAE=10 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | $2 <- 5
+# c  6 PCF=00000014 D=00642824 E=00e22025 M=2067fff7 W=2003000c | FAE=10 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | $3 <- 12
+# c  7 PCF=00000018 D=00a42820 E=00642824 M=00e22025 W=2067fff7 | FAE=00 FBE=10 FAD=0 FBD=1 Stall=0 FlushD=0 FlushE=0 | $7 <- 3
+# c  8 PCF=0000001c D=10a7000a E=00a42820 M=00642824 W=00e22025 | FAE=10 FBE=01 FAD=1 FBD=0 Stall=1 FlushD=0 FlushE=1 | $4 <- 7
+# c  9 PCF=0000001c D=10a7000a E=00000000 M=00a42820 W=00642824 | FAE=00 FBE=00 FAD=1 FBD=0 Stall=0 FlushD=0 FlushE=0 | $5 <- 4
+# c 10 PCF=00000020 D=0064202a E=10a7000a M=00000000 W=00a42820 | FAE=01 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | $5 <- 11
+# c 11 PCF=00000024 D=10800001 E=0064202a M=10a7000a W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=1 FlushD=0 FlushE=1
+# c 12 PCF=00000024 D=10800001 E=00000000 M=0064202a W=10a7000a | FAE=00 FBE=00 FAD=1 FBD=0 Stall=0 FlushD=1 FlushE=0
+# c 13 PCF=00000028 D=00000000 E=10800001 M=00000000 W=0064202a | FAE=01 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | $4 <- 0
+# c 14 PCF=0000002c D=00e2202a E=00000000 M=10800001 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 15 PCF=00000030 D=00853820 E=00e2202a M=00000000 W=10800001 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 16 PCF=00000034 D=00e23822 E=00853820 M=00e2202a W=00000000 | FAE=10 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 17 PCF=00000038 D=ac670044 E=00e23822 M=00853820 W=00e2202a | FAE=10 FBE=00 FAD=0 FBD=1 Stall=0 FlushD=0 FlushE=0 | $4 <- 1
+# c 18 PCF=0000003c D=8c020050 E=ac670044 M=00e23822 W=00853820 | FAE=00 FBE=10 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | $7 <- 12
+# c 19 PCF=00000040 D=08000011 E=8c020050 M=ac670044 W=00e23822 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0 | $7 <- 7 | Mem[80] <- 7
+# c 20 PCF=00000044 D=00000000 E=08000011 M=8c020050 W=ac670044 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 21 PCF=00000048 D=ac020054 E=00000000 M=08000011 W=8c020050 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | $2 <- 7
+# c 22 PCF=0000004c D=08000012 E=ac020054 M=00000000 W=08000011 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0
+# c 23 PCF=00000048 D=00000000 E=08000012 M=ac020054 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0 | Mem[84] <- 7
+# c 24 PCF=0000004c D=08000012 E=00000000 M=08000012 W=ac020054 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0
+# c 25 PCF=00000048 D=00000000 E=08000012 M=00000000 W=08000012 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 26 PCF=0000004c D=08000012 E=00000000 M=08000012 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0
+# c 27 PCF=00000048 D=00000000 E=08000012 M=00000000 W=08000012 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 28 PCF=0000004c D=08000012 E=00000000 M=08000012 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0
+# c 29 PCF=00000048 D=00000000 E=08000012 M=00000000 W=08000012 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 30 PCF=0000004c D=08000012 E=00000000 M=08000012 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0
+# c 31 PCF=00000048 D=00000000 E=08000012 M=00000000 W=08000012 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=0 FlushE=0
+# c 32 PCF=0000004c D=08000012 E=00000000 M=08000012 W=00000000 | FAE=00 FBE=00 FAD=0 FBD=0 Stall=0 FlushD=1 FlushE=0
+# PASS sim/mipstest : 13 writes/stores checked
+# ** Note: $finish    : c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab.v(95)
+#    Time: 335 ns  Iteration: 1  Instance: /tb_lab
+# 1
+# Break in Task finish at c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_lab.v line 95
+# wave zoom full
+# 0 ps
+# 351750 ps
+quit -sim
+do results/modelsim/waveforms/lab13_de2_115_board/sim_lab13_de2_115.do
+# End time: 21:58:38 on Dec 27,2026, Elapsed time: 0:02:21
+# Errors: 0, Warnings: 0
+# set ROOT "c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code
+# set WORK_DIR "$ROOT/results/modelsim/work/lab13_de2_115_board_tb_top_de2_115"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab13_de2_115_board_tb_top_de2_115
+# if {![file exists $WORK_DIR]} { vlib $WORK_DIR }
+# vmap work $WORK_DIR
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab13_de2_115_board_tb_top_de2_115 
+# Modifying modelsim.ini
+# vlog -work work  "$ROOT/src/flopr.v" "$ROOT/src/flopenr.v" "$ROOT/src/floprc.v" "$ROOT/src/flopenrc.v" "$ROOT/src/mux2.v" "$ROOT/src/mux3.v" "$ROOT/src/adder.v" "$ROOT/src/sl2.v" "$ROOT/src/signext.v" "$ROOT/src/eqcmp.v" "$ROOT/src/regfile.v" "$ROOT/src/alu.v" "$ROOT/src/maindec.v" "$ROOT/src/aludec.v" "$ROOT/src/imem.v" "$ROOT/src/dmem.v" "$ROOT/src/controller.v" "$ROOT/src/hazard.v" "$ROOT/fpga/cpu_board.v" "$ROOT/fpga/mips_dbg.v" "$ROOT/fpga/datapath_dbg.v" "$ROOT/fpga/regfile_dbg.v" "$ROOT/fpga/dmem_dbg.v" "$ROOT/fpga/debounce.v" "$ROOT/fpga/hex7seg.v" "$ROOT/fpga/de2_115/top_de2_115.v" "$ROOT/fpga/de2_115/tb_top_de2_115.v"
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 21:58:39 on Dec 27,2026
+# vlog -reportprogress 300 -work work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux3.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/adder.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/sl2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/signext.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/eqcmp.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/regfile.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/alu.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/maindec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/aludec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/imem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/dmem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/controller.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/hazard.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/cpu_board.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/mips_dbg.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/datapath_dbg.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/regfile_dbg.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/dmem_dbg.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/debounce.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/hex7seg.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/de2_115/top_de2_115.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/de2_115/tb_top_de2_115.v 
+# -- Compiling module flopr
+# -- Compiling module flopenr
+# -- Compiling module floprc
+# -- Compiling module flopenrc
+# -- Compiling module mux2
+# -- Compiling module mux3
+# -- Compiling module adder
+# -- Compiling module sl2
+# -- Compiling module signext
+# -- Compiling module eqcmp
+# -- Compiling module regfile
+# -- Compiling module alu
+# -- Compiling module maindec
+# -- Compiling module aludec
+# -- Compiling module imem
+# -- Compiling module dmem
+# -- Compiling module controller
+# -- Compiling module hazard
+# -- Compiling module cpu_board
+# -- Compiling module mips_dbg
+# -- Compiling module datapath_dbg
+# -- Compiling module regfile_dbg
+# -- Compiling module dmem_dbg
+# -- Compiling module debounce
+# -- Compiling module hex7seg
+# -- Compiling module top_de2_115
+# -- Compiling module tb_top_de2_115
+# 
+# Top level modules:
+# 	regfile
+# 	dmem
+# 	tb_top_de2_115
+# End time: 21:58:39 on Dec 27,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_top_de2_115
+# vsim -voptargs=""+acc"" work.tb_top_de2_115 
+# Start time: 21:58:39 on Dec 27,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_top_de2_115(fast)
+# Loading work.top_de2_115(fast)
+# Loading work.cpu_board(fast)
+# Loading work.debounce(fast)
+# Loading work.mips_dbg(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.floprc(fast)
+# Loading work.flopr(fast)
+# Loading work.flopr(fast__1)
+# Loading work.datapath_dbg(fast)
+# Loading work.mux2(fast)
+# Loading work.flopenr(fast)
+# Loading work.adder(fast)
+# Loading work.flopenrc(fast)
+# Loading work.regfile_dbg(fast)
+# Loading work.eqcmp(fast)
+# Loading work.signext(fast)
+# Loading work.sl2(fast)
+# Loading work.floprc(fast__1)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.mux2(fast__1)
+# Loading work.flopr(fast__2)
+# Loading work.hazard(fast)
+# Loading work.imem(fast)
+# Loading work.dmem_dbg(fast)
+# Loading work.hex7seg(fast)
+# onerror {resume}
+# quietly WaveActivateNextPane {} 0
+# add wave -divider "DE2-115 Board Inputs"
+# add wave -noupdate /tb_top_de2_115/CLOCK_50
+# add wave -noupdate -radix binary /tb_top_de2_115/KEY
+# add wave -noupdate -radix hex /tb_top_de2_115/SW
+# add wave -divider "Internal cpu_board Signals"
+# add wave -noupdate /tb_top_de2_115/dut/board/reset
+# add wave -noupdate /tb_top_de2_115/dut/board/step
+# add wave -noupdate /tb_top_de2_115/dut/board/cpu_clk
+# add wave -noupdate -radix unsigned /tb_top_de2_115/dut/board/cycles
+# add wave -noupdate -radix hex /tb_top_de2_115/dut/board/pc
+# add wave -noupdate -radix hex /tb_top_de2_115/dut/board/instrd
+# add wave -noupdate -radix hex /tb_top_de2_115/dut/board/value
+# add wave -noupdate -radix binary /tb_top_de2_115/dut/board/hz
+# add wave -noupdate /tb_top_de2_115/dut/board/memwrite
+# add wave -noupdate /tb_top_de2_115/dut/board/done
+# add wave -divider "DE2-115 LEDs & 7-Segment Displays"
+# add wave -noupdate -radix binary /tb_top_de2_115/LEDR
+# add wave -noupdate -radix binary /tb_top_de2_115/LEDG
+# add wave -noupdate -radix binary /tb_top_de2_115/HEX7
+# add wave -noupdate -radix binary /tb_top_de2_115/HEX3
+# add wave -noupdate -radix binary /tb_top_de2_115/HEX0
+# TreeUpdate [SetDefaultTree]
+# configure wave -namecolwidth 260
+# configure wave -valuecolwidth 110
+# configure wave -justifyvalue left
+# configure wave -signalnamewidth 1
+# configure wave -snapdistance 10
+# configure wave -datasetprefix 0
+# configure wave -rowmargin 4
+# configure wave -childrowmargin 2
+# configure wave -gridoffset 0
+# configure wave -gridperiod 1
+# configure wave -griddelta 40
+# configure wave -timeline 0
+# configure wave -timelineunits ns
+# update
+# run -all
+# === Test 1: DE2-115 Single-Step Mode (26 presses) ===
+# step | PCF(HEX) InstrD(HEX) | StallD FlushE FlushD FwdAE FwdBE FwdD | MW done
+#    0 | 00000000 00000000    |   0      0      0     00    00    0   |  0   0
+#    1 | 00000004 20020005    |   0      0      0     00    00    0   |  0   0
+#    2 | 00000008 2003000c    |   0      0      0     00    00    0   |  0   0
+#    3 | 0000000c 2067fff7    |   0      0      0     00    00    0   |  0   0
+#    4 | 00000010 00e22025    |   0      0      0     10    00    0   |  0   0
+#    5 | 00000014 00642824    |   0      0      0     10    00    0   |  0   0
+#    6 | 00000018 00a42820    |   0      0      0     00    10    1   |  0   0
+#    7 | 0000001c 10a7000a    |   1      1      0     10    01    1   |  0   0
+#    8 | 0000001c 10a7000a    |   0      0      0     00    00    1   |  0   0
+#    9 | 00000020 0064202a    |   0      0      0     01    00    0   |  0   0
+#   10 | 00000024 10800001    |   1      1      0     00    00    0   |  0   0
+#   11 | 00000024 10800001    |   0      0      1     00    00    1   |  0   0
+#   12 | 00000028 00000000    |   0      0      0     01    00    0   |  0   0
+#   13 | 0000002c 00e2202a    |   0      0      0     00    00    0   |  0   0
+#   14 | 00000030 00853820    |   0      0      0     00    00    0   |  0   0
+#   15 | 00000034 00e23822    |   0      0      0     10    00    0   |  0   0
+#   16 | 00000038 ac670044    |   0      0      0     10    00    1   |  0   0
+#   17 | 0000003c 8c020050    |   0      0      0     00    10    0   |  0   0
+#   18 | 00000040 08000011    |   0      0      1     00    00    0   |  1   0
+#   19 | 00000044 00000000    |   0      0      0     00    00    0   |  0   0
+#   20 | 00000048 ac020054    |   0      0      0     00    00    0   |  0   0
+#   21 | 0000004c 08000012    |   0      0      1     00    00    0   |  0   0
+#   22 | 00000048 00000000    |   0      0      0     00    00    0   |  1   0
+#   23 | 0000004c 08000012    |   0      0      1     00    00    0   |  0   1
+#   24 | 00000048 00000000    |   0      0      0     00    00    0   |  0   1
+#   25 | 0000004c 08000012    |   0      0      1     00    00    0   |  0   1
+# R[2] = 00000007 (expected 00000007)
+# R[3] = 0000000c (expected 0000000c)
+# R[4] = 00000001 (expected 00000001)
+# R[5] = 0000000b (expected 0000000b)
+# R[6] = 00000000 (expected 00000000)
+# R[7] = 00000007 (expected 00000007)
+# Mem[84] = 00000007 (expected 00000007)
+# cycles = 26, done(LEDG[8]) = 1
+# === Test 2: DE2-115 Auto-Run Mode (SW[17] = 1) ===
+# Auto-run completed in 721 board clk edges: done=1 Mem[84]=00000007
+# PASS tb_top_de2_115
+# ** Note: $finish    : c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/de2_115/tb_top_de2_115.v(160)
+#    Time: 27852 ns  Iteration: 0  Instance: /tb_top_de2_115
+# 1
+# Break in Module tb_top_de2_115 at c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/de2_115/tb_top_de2_115.v line 160
+# wave zoom full
+# 0 ps
+# 29244600 ps
+quit -sim
+do results/modelsim/waveforms/lab11_branch_jump/sim_lab11_hazard.do
+# End time: 23:03:15 on Dec 27,2026, Elapsed time: 1:04:36
+# Errors: 0, Warnings: 1
+# set ROOT "c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code
+# set WORK_DIR "$ROOT/results/modelsim/work/lab11_branch_jump_tb_hazard"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab11_branch_jump_tb_hazard
+# if {![file exists $WORK_DIR]} { vlib $WORK_DIR }
+# vmap work $WORK_DIR
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab11_branch_jump_tb_hazard 
+# Modifying modelsim.ini
+# vlog -work work  "$ROOT/src/hazard.v" "$ROOT/tb/tb_hazard.v"
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 23:03:15 on Dec 27,2026
+# vlog -reportprogress 300 -work work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/hazard.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_hazard.v 
+# -- Compiling module hazard
+# -- Compiling module tb_hazard
+# 
+# Top level modules:
+# 	tb_hazard
+# End time: 23:03:16 on Dec 27,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_hazard
+# vsim -voptargs=""+acc"" work.tb_hazard 
+# Start time: 23:03:16 on Dec 27,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_hazard(fast)
+# Loading work.hazard(fast)
+# onerror {resume}
+# quietly WaveActivateNextPane {} 0
+# add wave -divider "Inputs"
+# add wave -noupdate -radix unsigned /tb_hazard/rsD
+# add wave -noupdate -radix unsigned /tb_hazard/rtD
+# add wave -noupdate -radix unsigned /tb_hazard/rsE
+# add wave -noupdate -radix unsigned /tb_hazard/rtE
+# add wave -noupdate -radix unsigned /tb_hazard/WriteRegE
+# add wave -noupdate -radix unsigned /tb_hazard/WriteRegM
+# add wave -noupdate -radix unsigned /tb_hazard/WriteRegW
+# add wave -noupdate /tb_hazard/BranchD
+# add wave -noupdate /tb_hazard/PCSrcD
+# add wave -noupdate /tb_hazard/JumpD
+# add wave -divider "Outputs"
+# add wave -noupdate -radix binary /tb_hazard/FAE
+# add wave -noupdate -radix binary /tb_hazard/FBE
+# add wave -noupdate /tb_hazard/FAD
+# add wave -noupdate /tb_hazard/FBD
+# add wave -noupdate /tb_hazard/StallF
+# add wave -noupdate /tb_hazard/StallD
+# add wave -noupdate /tb_hazard/FlushE
+# add wave -noupdate /tb_hazard/FlushD
+# add wave -noupdate -radix unsigned /tb_hazard/errors
+# TreeUpdate [SetDefaultTree]
+# configure wave -namecolwidth 260
+# configure wave -valuecolwidth 110
+# configure wave -justifyvalue left
+# configure wave -signalnamewidth 1
+# configure wave -snapdistance 10
+# configure wave -datasetprefix 0
+# configure wave -rowmargin 4
+# configure wave -childrowmargin 2
+# configure wave -gridoffset 0
+# configure wave -gridperiod 1
+# configure wave -griddelta 40
+# configure wave -timeline 0
+# configure wave -timelineunits ns
+# update
+# run -all
+# ok   no hazard                      FAE=00 FBE=00 FAD=0 FBD=0 StallF=0 StallD=0 FlushE=0 FlushD=0
+# ok   rsE = WriteRegM: FAE = 10      FAE=10 FBE=00 FAD=0 FBD=0 StallF=0 StallD=0 FlushE=0 FlushD=0
+# ok   rtE = WriteRegW: FBE = 01      FAE=00 FBE=01 FAD=0 FBD=0 StallF=0 StallD=0 FlushE=0 FlushD=0
+# ok   M and W match: M has priority  FAE=10 FBE=10 FAD=0 FBD=0 StallF=0 StallD=0 FlushE=0 FlushD=0
+# ok   RegWriteM = 0: no forward      FAE=00 FBE=00 FAD=0 FBD=0 StallF=0 StallD=0 FlushE=0 FlushD=0
+# ok   $0 never forwarded             FAE=00 FBE=00 FAD=0 FBD=0 StallF=0 StallD=0 FlushE=0 FlushD=0
+# ok   lw in E, rsD = rtE: lwstall    FAE=00 FBE=00 FAD=0 FBD=0 StallF=1 StallD=1 FlushE=1 FlushD=0
+# ok   lw in E, rtD = rtE: lwstall    FAE=00 FBE=00 FAD=0 FBD=0 StallF=1 StallD=1 FlushE=1 FlushD=0
+# ok   R-type in E: no stall          FAE=00 FBE=00 FAD=0 FBD=0 StallF=0 StallD=0 FlushE=0 FlushD=0
+# ok   beq, rsD = WriteRegM: FAD      FAE=00 FBE=00 FAD=1 FBD=0 StallF=0 StallD=0 FlushE=0 FlushD=0
+# ok   beq, rtD = WriteRegM: FBD      FAE=00 FBE=00 FAD=0 FBD=1 StallF=0 StallD=0 FlushE=0 FlushD=0
+# ok   beq, ALU result in E: stall    FAE=00 FBE=00 FAD=0 FBD=0 StallF=1 StallD=1 FlushE=1 FlushD=0
+# ok   beq, lw result in M: stall     FAE=00 FBE=00 FAD=0 FBD=1 StallF=1 StallD=1 FlushE=1 FlushD=0
+# ok   no branch: no branch stall     FAE=00 FBE=00 FAD=0 FBD=0 StallF=0 StallD=0 FlushE=0 FlushD=0
+# ok   branch taken: FlushD           FAE=00 FBE=00 FAD=0 FBD=0 StallF=0 StallD=0 FlushE=0 FlushD=1
+# ok   jump: FlushD                   FAE=00 FBE=00 FAD=0 FBD=0 StallF=0 StallD=0 FlushE=0 FlushD=1
+# PASS tb_hazard
+# ** Note: $finish    : c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_hazard.v(43)
+#    Time: 16 ns  Iteration: 0  Instance: /tb_hazard
+# 1
+# Break in Module tb_hazard at c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_hazard.v line 43
+# wave zoom full
+# 0 ps
+# 16800 ps
+quit -sim
+do results/modelsim/waveforms/lab03_alu_regfile/sim_lab03_alu.do
+# End time: 23:04:11 on Dec 27,2026, Elapsed time: 0:00:55
+# Errors: 0, Warnings: 1
+# set ROOT "c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code
+# set WORK_DIR "$ROOT/results/modelsim/work/lab03_alu_regfile_tb_alu"
+# c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab03_alu_regfile_tb_alu
+# if {![file exists $WORK_DIR]} { vlib $WORK_DIR }
+# vmap work $WORK_DIR
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab03_alu_regfile_tb_alu 
+# Modifying modelsim.ini
+# vlog -work work  "$ROOT/src/alu.v" "$ROOT/tb/tb_alu.v"
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 23:04:11 on Dec 27,2026
+# vlog -reportprogress 300 -work work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/alu.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_alu.v 
+# -- Compiling module alu
+# -- Compiling module tb_alu
+# 
+# Top level modules:
+# 	tb_alu
+# End time: 23:04:11 on Dec 27,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" work.tb_alu
+# vsim -voptargs=""+acc"" work.tb_alu 
+# Start time: 23:04:12 on Dec 27,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_alu(fast)
+# Loading work.alu(fast)
+# onerror {resume}
+# quietly WaveActivateNextPane {} 0
+# add wave -divider "ALU Ports"
+# add wave -noupdate -label "ALUControl f[2:0]" -radix binary /tb_alu/f
+# add wave -noupdate -radix hex /tb_alu/a
+# add wave -noupdate -radix hex /tb_alu/b
+# add wave -noupdate -radix hex /tb_alu/y
+# add wave -noupdate /tb_alu/zero
+# add wave -divider "ALU Internals (src/alu.v)"
+# add wave -noupdate -radix hex /tb_alu/dut/bb
+# add wave -noupdate -radix hex /tb_alu/dut/sum
+# add wave -noupdate -label "overflow v" -radix binary /tb_alu/dut/v
+# add wave -divider "Reference Check"
+# add wave -noupdate -label "expected" -radix hex /tb_alu/e
+# add wave -noupdate -label "vec_count" -radix unsigned /tb_alu/n
+# add wave -noupdate -radix unsigned /tb_alu/errors
+# TreeUpdate [SetDefaultTree]
+# configure wave -namecolwidth 260
+# configure wave -valuecolwidth 110
+# configure wave -justifyvalue left
+# configure wave -signalnamewidth 1
+# configure wave -snapdistance 10
+# configure wave -datasetprefix 0
+# configure wave -rowmargin 4
+# configure wave -childrowmargin 2
+# configure wave -gridoffset 0
+# configure wave -gridperiod 1
+# configure wave -griddelta 40
+# configure wave -timeline 0
+# configure wave -timelineunits ns
+# update
+# run 20 ns
+# add 2 + 3           = 5
+# sub 5 - 5           = 0  zero = 1
+# slt -10 < 2         = 1
+# slt 0x7FFFFFFF < 0x80000000 = 0  (overflow case)
+# slt 0x80000000 < 0x7FFFFFFF = 1  (overflow case)
+# and                 = 00f000f0
+# or                  = fff0fff0
+# wave zoom full
+# 0 ps
+# 21 ns

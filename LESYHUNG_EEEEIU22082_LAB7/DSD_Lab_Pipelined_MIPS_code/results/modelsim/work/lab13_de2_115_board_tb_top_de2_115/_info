@@ -1,0 +1,665 @@
+m255
+K4
+z2
+!s12c _opt1
+Z0 !s99 nomlopt
+!s12c _opt
+R0
+!s11f vlog 2024.3 2024.09, Sep 10 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/Users/ADMIN/Documents/DSD_backup
+T_opt
+!s110 1798381933
+V178=`9>GFZNlRZXFO9oO_0
+Z2 04 14 4 work tb_top_de2_115 fast 0
+=1-d8bbc1b3c671-6b31216c-358-6ea4
+R0
+Z3 !s12f OEM100
+Z4 !s12b OEM100
+Z5 !s124 OEM10U45 
+Z6 !s135 nogc
+o-quiet -auto_acc_if_foreign -work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab13_de2_115_board_tb_top_de2_115 +acc
+Z7 tCvgOpt 0
+n@_opt
+Z8 OL;O;2024.3;79
+R1
+T_opt1
+!s110 1798383520
+VQ:396eV`l7X0am2_8_KEM1
+R2
+=1-d8bbc1b3c671-6b31279f-37e-775c
+R0
+R3
+R4
+R5
+R6
+o-quiet -auto_acc_if_foreign -work work +acc
+R7
+n@_opt1
+R8
+vadder
+Z9 2c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux2.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux3.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/adder.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/sl2.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/signext.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/eqcmp.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/regfile.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/alu.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/maindec.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/aludec.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/imem.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/dmem.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/controller.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/hazard.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/cpu_board.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/mips_dbg.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/datapath_dbg.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/regfile_dbg.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/dmem_dbg.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/debounce.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/hex7seg.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/de2_115/top_de2_115.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/de2_115/tb_top_de2_115.v
+Z10 !s110 1798383519
+!i10b 1
+!s100 clnZ=Bk56Wf3HGC5M:PEH0
+IT_2<ccLKGd^<AooK`PAb21
+Z11 dC:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code
+Z12 w1797820904
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/adder.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/adder.v
+!i122 1
+Z13 L0 2 4
+Z14 VDg1SIo80bB@j0V0VzS_@n1
+Z15 OL;L;2024.3;79
+r1
+!s85 0
+31
+Z16 !s108 1798383519.000000
+Z17 !s107 c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/de2_115/tb_top_de2_115.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/de2_115/top_de2_115.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/hex7seg.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/debounce.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/dmem_dbg.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/regfile_dbg.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/datapath_dbg.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/mips_dbg.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/cpu_board.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/hazard.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/controller.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/dmem.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/imem.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/aludec.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/maindec.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/alu.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/regfile.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/eqcmp.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/signext.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/sl2.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/adder.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux3.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux2.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v|
+Z18 !s90 -reportprogress|300|-work|work|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux2.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux3.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/adder.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/sl2.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/signext.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/eqcmp.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/regfile.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/alu.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/maindec.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/aludec.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/imem.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/dmem.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/controller.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/hazard.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/cpu_board.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/mips_dbg.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/datapath_dbg.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/regfile_dbg.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/dmem_dbg.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/debounce.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/hex7seg.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/de2_115/top_de2_115.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/de2_115/tb_top_de2_115.v|
+!i113 0
+Z19 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R7
+valu
+R9
+R10
+!i10b 1
+!s100 @AOG^ilQO8^g=AUXO2BU83
+IHK]]BV41T062zIIGQBJl73
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/alu.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/alu.v
+!i122 1
+L0 10 16
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+valudec
+R9
+R10
+!i10b 1
+!s100 Ok_?gL6k<8zWllZ4oGLlH3
+I?aBdOQ6UnOiPeeoG0YbTl3
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/aludec.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/aludec.v
+!i122 1
+L0 2 17
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vcontroller
+R9
+R10
+!i10b 1
+!s100 TonM@?^@H@XF0a>25>T`<3
+I3k`mieLhz7[cH?OOIAOmA1
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/controller.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/controller.v
+!i122 1
+L0 6 32
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vcpu_board
+R9
+R10
+!i10b 1
+!s100 H28[jn?]BBP[4>nN:h_>81
+I5YQN@KXdbEDWom[=><=C@3
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/cpu_board.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/cpu_board.v
+!i122 1
+L0 9 41
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vdatapath_dbg
+R9
+R10
+!i10b 1
+!s100 k[AKjKB57mm4Oel8V0lLg3
+I3cehkYddAjB7LWdIJYPX<1
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/datapath_dbg.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/datapath_dbg.v
+!i122 1
+L0 3 81
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vdebounce
+R9
+R10
+!i10b 1
+!s100 5LWVZZ_`;PYQ>ghjRBj4Y0
+Ie<L9iYKTONok8id8A9fU_2
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/debounce.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/debounce.v
+!i122 1
+Z20 L0 3 14
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vdmem
+R9
+R10
+!i10b 1
+!s100 HA0Hed4`lNNkY31lg:Geg2
+IX]H_zi@`mXJ__=U?OE<SK3
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/dmem.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/dmem.v
+!i122 1
+Z21 L0 2 8
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vdmem_dbg
+R9
+R10
+!i10b 1
+!s100 ?>1:Bd3MFiNTWn_37CMk?2
+IgKnM0TCa>lZ;Hz];=]cBL0
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/dmem_dbg.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/dmem_dbg.v
+!i122 1
+L0 2 13
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+veqcmp
+R9
+R10
+!i10b 1
+!s100 71_07=YQbb4n833PFWa3L0
+IEaAzNag7fI7][E[laVBPZ3
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/eqcmp.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/eqcmp.v
+!i122 1
+R13
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vflopenr
+R9
+R10
+!i10b 1
+!s100 PEY0bk3C;ghOo84IQnGB41
+IS2mDGbGfBPF00NSzMYSAA3
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v
+!i122 1
+R21
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vflopenrc
+R9
+R10
+!i10b 1
+!s100 96^TmVn]Z6G4N4b<XZkNk3
+I^:fnk`U@Y=`YlG@k[YGOF0
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v
+!i122 1
+L0 5 10
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vflopr
+R9
+R10
+!i10b 1
+!s100 `4fH:nWfj4EWjg`[jN4ZB3
+I]_R6eeS=WkAn]eSI]caF?2
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v
+!i122 1
+R21
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vfloprc
+R9
+R10
+!i10b 1
+!s100 BdHIzoTCUdR;42=BIQ0K63
+I`7lRiad`Z:fZjYdkGXMJ30
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v
+!i122 1
+L0 3 9
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vhazard
+R9
+R10
+!i10b 1
+!s100 >O<aj^F<@Mg50PZOO8h;A2
+IRRHCSOUH^L6<M]o4CJ^V=3
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/hazard.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/hazard.v
+!i122 1
+L0 6 35
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vhex7seg
+R9
+R10
+!i10b 1
+!s100 lAo2n8Fj:[;]79Fce:9Zk3
+I3;79UQkF5aR`cFh8iI`=F0
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/hex7seg.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/hex7seg.v
+!i122 1
+R20
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vimem
+R9
+R10
+!i10b 1
+!s100 1?f28hQ;53B`IDFj5kTBK3
+IoRVc:QX[9mE?ESWfkTd2`2
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/imem.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/imem.v
+!i122 1
+L0 2 11
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vmaindec
+R9
+R10
+!i10b 1
+!s100 N5nQIHKaU[WEAfTf0HC2@0
+IhO0TQ3?`c;H3R26eGD>dX1
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/maindec.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/maindec.v
+!i122 1
+L0 10 20
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vmips_dbg
+R9
+R10
+!i10b 1
+!s100 JodSHX]BYPOU8A^MAYb=^1
+I8h]dL3Cm5k:IfRm]eYP9M3
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/mips_dbg.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/mips_dbg.v
+!i122 1
+L0 2 34
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vmux2
+R9
+R10
+!i10b 1
+!s100 l=fD^o=V66L74_QYlK3dZ3
+Ime0XeQiTgjSEgT:K>b5Kg0
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux2.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux2.v
+!i122 1
+L0 2 6
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vmux3
+R9
+R10
+!i10b 1
+!s100 5oLm>_2aIXd[TV5]BZ]ig3
+IkGIA`QKcbWmKR077X7?nh2
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux3.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/mux3.v
+!i122 1
+L0 3 6
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vregfile
+R9
+R10
+!i10b 1
+!s100 ma5LS@Fm]HC^EngU[;Ce10
+IPkTOMmG[BUO857hSJGo>]1
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/regfile.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/regfile.v
+!i122 1
+L0 6 11
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vregfile_dbg
+R9
+R10
+!i10b 1
+!s100 bSW_`jH_]eh:3?9z0:Oeh2
+I[4ob[hL[G31@Vf_213lzC3
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/regfile_dbg.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/regfile_dbg.v
+!i122 1
+L0 2 16
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vsignext
+R9
+R10
+!i10b 1
+!s100 ]X40>bki;m>SSiMW`4iHG3
+I:3=e47ER<:CE6nM6P>X4=3
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/signext.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/signext.v
+!i122 1
+R13
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vsl2
+R9
+R10
+!i10b 1
+!s100 niG1akn89=]R8o6MeMRWV2
+IEnTANAkXW<^WNXnRhkZVV0
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/sl2.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/sl2.v
+!i122 1
+R13
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vtb_top_de2_115
+R9
+R10
+!i10b 1
+!s100 Mi7Jo5PLkeYTOjHORkBm22
+IV]HR[35`A2a7mKKP3aE:n0
+R11
+Z22 w1797822694
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/de2_115/tb_top_de2_115.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/de2_115/tb_top_de2_115.v
+!i122 1
+L0 6 157
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7
+vtop_de2_115
+R9
+R10
+!i10b 1
+!s100 CPaijGEo2n_f1z3BfQBK11
+IUcdBME2c^3ROA_j_VLC172
+R11
+R22
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/de2_115/top_de2_115.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/de2_115/top_de2_115.v
+!i122 1
+L0 35 45
+R14
+R15
+r1
+!s85 0
+31
+R16
+R17
+R18
+!i113 0
+R19
+R7

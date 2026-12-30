@@ -1,0 +1,10 @@
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+Start time: 10:32:12 on Dec 21,2026
+vlog -work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\results\modelsim\work\lab11_branch_jump_tb_hazard c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/hazard.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\tb/tb_hazard.v 
+-- Compiling module hazard
+-- Compiling module tb_hazard
+
+Top level modules:
+	tb_hazard
+End time: 10:32:12 on Dec 21,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

@@ -1,0 +1,36 @@
+# vsim -c -l results/modelsim/transcripts/tb_de2_115_transcript.log -do "onfinish stop; run -all; quit -f" modelsim/work.tb_de2_115 
+# Start time: 00:21:32 on Dec 28,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 win64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.tb_de2_115(fast)
+# onfinish stop
+#  run -all
+# ok   reset PCF      = 00000000 (verified on HEX7..0 and HEX3..0+SW8)
+# ok   done LED asserted on LEDR[9] and LEDG[0] after 26 presses
+# ok   reg x2         = 00000019 (verified on HEX7..0 and HEX3..0+SW8)
+# ok   reg x9         = 00000012 (verified on HEX7..0 and HEX3..0+SW8)
+# ok   Mem[96]        = 00000007 (verified on HEX7..0 and HEX3..0+SW8)
+# ok   Mem[100]       = 00000019 (verified on HEX7..0 and HEX3..0+SW8)
+# ok   cycles (26)    = 0000001a (verified on HEX7..0 and HEX3..0+SW8)
+# ok   auto-run mode PCF = 00000054 (inside final loop 0x50..0x58)
+# PASS tb_de2_115
+# ** Note: $finish    : tb/tb_de2_115.v(138)
+#    Time: 16972 ns  Iteration: 0  Instance: /tb_de2_115
+# Break at tb/tb_de2_115.v line 138
+# Stopped at tb/tb_de2_115.v line 138
+#  quit -f
+# End time: 00:21:34 on Dec 28,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0

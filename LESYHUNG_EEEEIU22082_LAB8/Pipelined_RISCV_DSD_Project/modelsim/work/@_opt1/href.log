@@ -1,0 +1,3 @@
+BEGIN 1:regfile:fast:work
+    regs :  1:tb_step3:fast:work
+END 

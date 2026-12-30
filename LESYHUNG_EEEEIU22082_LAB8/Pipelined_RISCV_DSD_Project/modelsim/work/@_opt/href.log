@@ -1,0 +1,24 @@
+BEGIN 1:imem:fast:work
+    RAM :  1:tb_top:fast:work
+END 
+BEGIN 1:riscv:fast:work
+    FlushE :  1:tb_top:fast:work
+    ForwardBE :  1:tb_top:fast:work
+    RegWriteW :  1:tb_top:fast:work
+    StallD :  1:tb_top:fast:work
+    FlushD :  1:tb_top:fast:work
+    ForwardAE :  1:tb_top:fast:work
+    StallF :  1:tb_top:fast:work
+    RdW :  1:tb_top:fast:work
+END 
+BEGIN 1:datapath:fast:work
+    PCF :  1:tb_top:fast:work
+    PCD :  1:tb_top:fast:work
+    PCPlus4E :  1:tb_top:fast:work
+    ResultW :  1:tb_top:fast:work
+    PCPlus4M :  1:tb_top:fast:work
+    PCPlus4D :  1:tb_top:fast:work
+    InstrD :  1:tb_top:fast:work
+    PCE :  1:tb_top:fast:work
+    PCPlus4W :  1:tb_top:fast:work
+END 

@@ -1,0 +1,13 @@
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+Start time: 10:32:09 on Dec 21,2026
+vlog -work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\results\modelsim\work\lab01_pipeline_regs_tb_flops c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/flopr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/flopenr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/floprc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/flopenrc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\tb/tb_flops.v 
+-- Compiling module flopr
+-- Compiling module flopenr
+-- Compiling module floprc
+-- Compiling module flopenrc
+-- Compiling module tb_flops
+
+Top level modules:
+	tb_flops
+End time: 10:32:09 on Dec 21,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

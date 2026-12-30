@@ -1,0 +1,1 @@
+Info (10281): Verilog HDL Declaration information at cpu_board.v(9): object "DIV" differs only in case from object "div" in the same scope File: C:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/fpga/cpu_board.v Line: 9

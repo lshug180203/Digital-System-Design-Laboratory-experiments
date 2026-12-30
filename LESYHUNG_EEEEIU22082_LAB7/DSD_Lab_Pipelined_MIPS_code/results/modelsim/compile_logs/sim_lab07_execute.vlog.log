@@ -1,0 +1,31 @@
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+Start time: 10:32:10 on Dec 21,2026
+vlog -work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\results\modelsim\work\lab07_execute_tb_lab07_execute c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/flopr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/flopenr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/floprc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/flopenrc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/mux2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/mux3.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/adder.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/sl2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/signext.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/eqcmp.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/regfile.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/alu.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/maindec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/aludec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/imem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/dmem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\steps/lab07_execute/execute.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\tb/tb_lab07_execute.v 
+-- Compiling module flopr
+-- Compiling module flopenr
+-- Compiling module floprc
+-- Compiling module flopenrc
+-- Compiling module mux2
+-- Compiling module mux3
+-- Compiling module adder
+-- Compiling module sl2
+-- Compiling module signext
+-- Compiling module eqcmp
+-- Compiling module regfile
+-- Compiling module alu
+-- Compiling module maindec
+-- Compiling module aludec
+-- Compiling module imem
+-- Compiling module dmem
+-- Compiling module execute
+-- Compiling module tb_lab07_execute
+
+Top level modules:
+	flopenr
+	mux3
+	sl2
+	eqcmp
+	dmem
+	tb_lab07_execute
+End time: 10:32:10 on Dec 21,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

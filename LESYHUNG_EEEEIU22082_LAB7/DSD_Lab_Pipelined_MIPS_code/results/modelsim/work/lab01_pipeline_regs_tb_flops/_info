@@ -1,0 +1,160 @@
+m255
+K4
+z2
+!s12c _opt1
+Z0 !s99 nomlopt
+!s12c _opt
+R0
+!s11f vlog 2024.3 2024.09, Sep 10 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/Users/ADMIN/Documents/DSD_backup
+T_opt
+!s110 1798380089
+VEBEANbDimEH>3MkL:FDYf0
+Z2 04 8 4 work tb_flops fast 0
+=1-d8bbc1b3c671-6b311a38-152-8778
+R0
+Z3 !s12f OEM100
+Z4 !s12b OEM100
+Z5 !s124 OEM10U5 
+Z6 !s135 nogc
+o-quiet -auto_acc_if_foreign -work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/results/modelsim/work/lab01_pipeline_regs_tb_flops +acc
+Z7 tCvgOpt 0
+n@_opt
+Z8 OL;O;2024.3;79
+R1
+T_opt1
+!s110 1798382460
+VVR0Oei[TK_dBmXnY^nSPd3
+R2
+=1-d8bbc1b3c671-6b31237c-9d-7710
+R0
+R3
+R4
+R5
+R6
+o-quiet -auto_acc_if_foreign -work work +acc
+R7
+n@_opt1
+R8
+R1
+vflopenr
+Z9 2c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_flops.v
+Z10 !s110 1798382568
+!i10b 1
+!s100 PEY0bk3C;ghOo84IQnGB41
+IS2mDGbGfBPF00NSzMYSAA3
+Z11 dC:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code
+Z12 w1797820904
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v
+!i122 2
+Z13 L0 2 8
+Z14 VDg1SIo80bB@j0V0VzS_@n1
+Z15 OL;L;2024.3;79
+r1
+!s85 0
+31
+Z16 !s108 1798382568.000000
+!s107 c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_flops.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v|
+Z17 !s90 -reportprogress|300|-work|work|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_flops.v|
+!i113 0
+Z18 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R7
+vflopenrc
+R9
+R10
+!i10b 1
+!s100 96^TmVn]Z6G4N4b<XZkNk3
+I^:fnk`U@Y=`YlG@k[YGOF0
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v
+!i122 2
+L0 5 10
+R14
+R15
+r1
+!s85 0
+31
+R16
+Z19 !s107 c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_flops.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopenr.v|c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v|
+R17
+!i113 0
+R18
+R7
+vflopr
+R9
+R10
+!i10b 1
+!s100 `4fH:nWfj4EWjg`[jN4ZB3
+I]_R6eeS=WkAn]eSI]caF?2
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/flopr.v
+!i122 2
+R13
+R14
+R15
+r1
+!s85 0
+31
+R16
+R19
+R17
+!i113 0
+R18
+R7
+vfloprc
+R9
+R10
+!i10b 1
+!s100 BdHIzoTCUdR;42=BIQ0K63
+I`7lRiad`Z:fZjYdkGXMJ30
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/src/floprc.v
+!i122 2
+L0 3 9
+R14
+R15
+r1
+!s85 0
+31
+R16
+R19
+R17
+!i113 0
+R18
+R7
+vtb_flops
+R9
+R10
+!i10b 1
+!s100 LWl_AlJF^l<V_cmnO4c^A1
+I=59cTFF:ClK;2YIK6;BOI2
+R11
+R12
+8c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_flops.v
+Fc:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code/tb/tb_flops.v
+!i122 2
+L0 3 39
+R14
+R15
+r1
+!s85 0
+31
+R16
+R19
+R17
+!i113 0
+R18
+R7

@@ -1,0 +1,23 @@
+BEGIN 1:datapath:fast:work
+    ResultW :  1:tb_lab:fast:work
+    InstrD :  1:tb_lab:fast:work
+END 
+BEGIN 1:imem:fast:work
+    RAM :  1:tb_lab:fast:work
+END 
+BEGIN 1:hazard:fast:work
+    ForwardBE :  1:tb_lab:fast:work
+    ForwardAE :  1:tb_lab:fast:work
+    FlushE :  1:tb_lab:fast:work
+    StallD :  1:tb_lab:fast:work
+END 
+BEGIN 1:mips:fast:work
+    WriteRegW :  1:tb_lab:fast:work
+    RegWriteW :  1:tb_lab:fast:work
+END 
+BEGIN 1:regfile:fast:work
+    regs :  1:tb_lab:fast:work
+END 
+BEGIN 1:top:fast:work
+    PCF :  1:tb_lab:fast:work
+END 

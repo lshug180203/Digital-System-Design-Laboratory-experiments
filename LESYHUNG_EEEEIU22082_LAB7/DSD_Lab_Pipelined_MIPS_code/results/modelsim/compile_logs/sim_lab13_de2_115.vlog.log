@@ -1,0 +1,37 @@
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+Start time: 10:32:13 on Dec 21,2026
+vlog -work c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\results\modelsim\work\lab13_de2_115_board_tb_top_de2_115 c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/flopr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/flopenr.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/floprc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/flopenrc.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/mux2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/mux3.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/adder.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/sl2.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/signext.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/eqcmp.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/regfile.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/alu.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/maindec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/aludec.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/imem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/dmem.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/controller.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\src/hazard.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\fpga/cpu_board.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\fpga/mips_dbg.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\fpga/datapath_dbg.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\fpga/regfile_dbg.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\fpga/dmem_dbg.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\fpga/debounce.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\fpga/hex7seg.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\fpga/de2_115/top_de2_115.v c:/Users/ADMIN/Documents/DSD_backup/lab7/DSD_Lab_Pipelined_MIPS_code\fpga/de2_115/tb_top_de2_115.v 
+-- Compiling module flopr
+-- Compiling module flopenr
+-- Compiling module floprc
+-- Compiling module flopenrc
+-- Compiling module mux2
+-- Compiling module mux3
+-- Compiling module adder
+-- Compiling module sl2
+-- Compiling module signext
+-- Compiling module eqcmp
+-- Compiling module regfile
+-- Compiling module alu
+-- Compiling module maindec
+-- Compiling module aludec
+-- Compiling module imem
+-- Compiling module dmem
+-- Compiling module controller
+-- Compiling module hazard
+-- Compiling module cpu_board
+-- Compiling module mips_dbg
+-- Compiling module datapath_dbg
+-- Compiling module regfile_dbg
+-- Compiling module dmem_dbg
+-- Compiling module debounce
+-- Compiling module hex7seg
+-- Compiling module top_de2_115
+-- Compiling module tb_top_de2_115
+
+Top level modules:
+	regfile
+	dmem
+	tb_top_de2_115
+End time: 10:32:13 on Dec 21,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

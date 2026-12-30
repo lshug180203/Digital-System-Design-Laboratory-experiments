@@ -1,0 +1,713 @@
+Analysis & Synthesis report for de2_115
+Mon Dec 28 15:28:30 2026
+Quartus Prime Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Analysis & Synthesis Summary
+  3. Analysis & Synthesis Settings
+  4. Parallel Compilation
+  5. Analysis & Synthesis Source Files Read
+  6. Analysis & Synthesis Resource Usage Summary
+  7. Analysis & Synthesis Resource Utilization by Entity
+  8. Registers Removed During Synthesis
+  9. General Register Statistics
+ 10. Multiplexer Restructuring Statistics (Restructuring Performed)
+ 11. Parameter Settings for User Entity Instance: cpu_board:board
+ 12. Parameter Settings for User Entity Instance: cpu_board:board|debounce:dbr
+ 13. Parameter Settings for User Entity Instance: cpu_board:board|debounce:dbs
+ 14. Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|controller:c|floprc:controlregE
+ 15. Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|controller:c|flopr:controlregM
+ 16. Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|controller:c|flopr:controlregW
+ 17. Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux2:pcmux
+ 18. Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopenr:pcreg
+ 19. Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopenrc:regD
+ 20. Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE
+ 21. Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux3:faemux
+ 22. Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux3:fbemux
+ 23. Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux2:srcbmux
+ 24. Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopr:regM
+ 25. Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopr:regW
+ 26. Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux3:resultmux
+ 27. Parameter Settings for User Entity Instance: cpu_board:board|imem_rom:imem
+ 28. Port Connectivity Checks: "cpu_board:board|dmem_dbg:dmem"
+ 29. Port Connectivity Checks: "cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|adder:pcadd"
+ 30. Post-Synthesis Netlist Statistics for Top Partition
+ 31. Elapsed Time Per Partition
+ 32. Analysis & Synthesis Messages
+ 33. Analysis & Synthesis Suppressed Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2025  Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.  Please
+refer to the Altera Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+
++--------------------------------------------------------------------------------------+
+; Analysis & Synthesis Summary                                                         ;
++------------------------------------+-------------------------------------------------+
+; Analysis & Synthesis Status        ; Successful - Mon Dec 28 15:28:30 2026           ;
+; Quartus Prime Version              ; 24.1std.0 Build 1077 03/04/2025 SC Lite Edition ;
+; Revision Name                      ; de2_115                                         ;
+; Top-level Entity Name              ; top_de2_115                                     ;
+; Family                             ; Cyclone IV E                                    ;
+; Total logic elements               ; 8,029                                           ;
+;     Total combinational functions  ; 4,856                                           ;
+;     Dedicated logic registers      ; 3,687                                           ;
+; Total registers                    ; 3687                                            ;
+; Total pins                         ; 106                                             ;
+; Total virtual pins                 ; 0                                               ;
+; Total memory bits                  ; 0                                               ;
+; Embedded Multiplier 9-bit elements ; 0                                               ;
+; Total PLLs                         ; 0                                               ;
++------------------------------------+-------------------------------------------------+
+
+
++------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Settings                                                                              ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Option                                                           ; Setting            ; Default Value      ;
++------------------------------------------------------------------+--------------------+--------------------+
+; Device                                                           ; EP4CE115F29C7      ;                    ;
+; Top-level entity name                                            ; top_de2_115        ; de2_115            ;
+; Family name                                                      ; Cyclone IV E       ; Cyclone V          ;
+; Maximum processors allowed for parallel compilation              ; All                ;                    ;
+; Auto RAM Replacement                                             ; Off                ; On                 ;
+; Auto Shift Register Replacement                                  ; Off                ; Auto               ;
+; Use smart compilation                                            ; Off                ; Off                ;
+; Enable parallel Assembler and Timing Analyzer during compilation ; On                 ; On                 ;
+; Enable compact report table                                      ; Off                ; Off                ;
+; Restructure Multiplexers                                         ; Auto               ; Auto               ;
+; Create Debugging Nodes for IP Cores                              ; Off                ; Off                ;
+; Preserve fewer node names                                        ; On                 ; On                 ;
+; Intel FPGA IP Evaluation Mode                                    ; Enable             ; Enable             ;
+; Verilog Version                                                  ; Verilog_2001       ; Verilog_2001       ;
+; VHDL Version                                                     ; VHDL_1993          ; VHDL_1993          ;
+; State Machine Processing                                         ; Auto               ; Auto               ;
+; Safe State Machine                                               ; Off                ; Off                ;
+; Extract Verilog State Machines                                   ; On                 ; On                 ;
+; Extract VHDL State Machines                                      ; On                 ; On                 ;
+; Ignore Verilog initial constructs                                ; Off                ; Off                ;
+; Iteration limit for constant Verilog loops                       ; 5000               ; 5000               ;
+; Iteration limit for non-constant Verilog loops                   ; 250                ; 250                ;
+; Add Pass-Through Logic to Inferred RAMs                          ; On                 ; On                 ;
+; Infer RAMs from Raw Logic                                        ; On                 ; On                 ;
+; Parallel Synthesis                                               ; On                 ; On                 ;
+; DSP Block Balancing                                              ; Auto               ; Auto               ;
+; NOT Gate Push-Back                                               ; On                 ; On                 ;
+; Power-Up Don't Care                                              ; On                 ; On                 ;
+; Remove Redundant Logic Cells                                     ; Off                ; Off                ;
+; Remove Duplicate Registers                                       ; On                 ; On                 ;
+; Ignore CARRY Buffers                                             ; Off                ; Off                ;
+; Ignore CASCADE Buffers                                           ; Off                ; Off                ;
+; Ignore GLOBAL Buffers                                            ; Off                ; Off                ;
+; Ignore ROW GLOBAL Buffers                                        ; Off                ; Off                ;
+; Ignore LCELL Buffers                                             ; Off                ; Off                ;
+; Ignore SOFT Buffers                                              ; On                 ; On                 ;
+; Limit AHDL Integers to 32 Bits                                   ; Off                ; Off                ;
+; Optimization Technique                                           ; Balanced           ; Balanced           ;
+; Carry Chain Length                                               ; 70                 ; 70                 ;
+; Auto Carry Chains                                                ; On                 ; On                 ;
+; Auto Open-Drain Pins                                             ; On                 ; On                 ;
+; Perform WYSIWYG Primitive Resynthesis                            ; Off                ; Off                ;
+; Auto ROM Replacement                                             ; On                 ; On                 ;
+; Auto DSP Block Replacement                                       ; On                 ; On                 ;
+; Allow Shift Register Merging across Hierarchies                  ; Auto               ; Auto               ;
+; Auto Clock Enable Replacement                                    ; On                 ; On                 ;
+; Strict RAM Replacement                                           ; Off                ; Off                ;
+; Allow Synchronous Control Signals                                ; On                 ; On                 ;
+; Force Use of Synchronous Clear Signals                           ; Off                ; Off                ;
+; Auto RAM Block Balancing                                         ; On                 ; On                 ;
+; Auto RAM to Logic Cell Conversion                                ; Off                ; Off                ;
+; Auto Resource Sharing                                            ; Off                ; Off                ;
+; Allow Any RAM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any ROM Size For Recognition                               ; Off                ; Off                ;
+; Allow Any Shift Register Size For Recognition                    ; Off                ; Off                ;
+; Use LogicLock Constraints during Resource Balancing              ; On                 ; On                 ;
+; Ignore translate_off and synthesis_off directives                ; Off                ; Off                ;
+; Timing-Driven Synthesis                                          ; On                 ; On                 ;
+; Report Parameter Settings                                        ; On                 ; On                 ;
+; Report Source Assignments                                        ; On                 ; On                 ;
+; Report Connectivity Checks                                       ; On                 ; On                 ;
+; Ignore Maximum Fan-Out Assignments                               ; Off                ; Off                ;
+; Synchronization Register Chain Length                            ; 2                  ; 2                  ;
+; Power Optimization During Synthesis                              ; Normal compilation ; Normal compilation ;
+; HDL message level                                                ; Level2             ; Level2             ;
+; Suppress Register Optimization Related Messages                  ; Off                ; Off                ;
+; Number of Removed Registers Reported in Synthesis Report         ; 5000               ; 5000               ;
+; Number of Swept Nodes Reported in Synthesis Report               ; 5000               ; 5000               ;
+; Number of Inverted Registers Reported in Synthesis Report        ; 100                ; 100                ;
+; Clock MUX Protection                                             ; On                 ; On                 ;
+; Auto Gated Clock Conversion                                      ; Off                ; Off                ;
+; Block Design Naming                                              ; Auto               ; Auto               ;
+; SDC constraint protection                                        ; Off                ; Off                ;
+; Synthesis Effort                                                 ; Auto               ; Auto               ;
+; Shift Register Replacement - Allow Asynchronous Clear Signal     ; On                 ; On                 ;
+; Pre-Mapping Resynthesis Optimization                             ; Off                ; Off                ;
+; Analysis & Synthesis Message Level                               ; Medium             ; Medium             ;
+; Disable Register Merging Across Hierarchies                      ; Auto               ; Auto               ;
+; Resource Aware Inference For Block RAM                           ; On                 ; On                 ;
++------------------------------------------------------------------+--------------------+--------------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 16          ;
+; Maximum allowed            ; 16          ;
+;                            ;             ;
+; Average used               ; 1.01        ;
+; Maximum used               ; 16          ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     Processor 1            ; 100.0%      ;
+;     Processor 2            ;   0.1%      ;
+;     Processor 3            ;   0.1%      ;
+;     Processor 4            ;   0.1%      ;
+;     Processor 5            ;   0.1%      ;
+;     Processor 6            ;   0.1%      ;
+;     Processor 7            ;   0.1%      ;
+;     Processor 8            ;   0.1%      ;
+;     Processors 9-16        ;   0.1%      ;
++----------------------------+-------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Source Files Read                                                                                                                                                  ;
++----------------------------------+-----------------+------------------------+-------------------------------------------------------------------------------------------------+---------+
+; File Name with User-Entered Path ; Used in Netlist ; File Type              ; File Name with Absolute Path                                                                    ; Library ;
++----------------------------------+-----------------+------------------------+-------------------------------------------------------------------------------------------------+---------+
+; top_de2_115.v                    ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v ;         ;
+; ../cpu_board.v                   ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/cpu_board.v           ;         ;
+; ../debounce.v                    ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/debounce.v            ;         ;
+; ../hex7seg.v                     ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/hex7seg.v             ;         ;
+; ../imem_rom.v                    ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/imem_rom.v            ;         ;
+; ../regfile_dbg.v                 ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/regfile_dbg.v         ;         ;
+; ../dmem_dbg.v                    ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/dmem_dbg.v            ;         ;
+; ../datapath_dbg.v                ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/datapath_dbg.v        ;         ;
+; ../riscv_dbg.v                   ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/riscv_dbg.v           ;         ;
+; ../../src/flopr.v                ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/flopr.v                ;         ;
+; ../../src/flopenr.v              ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/flopenr.v              ;         ;
+; ../../src/floprc.v               ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/floprc.v               ;         ;
+; ../../src/flopenrc.v             ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/flopenrc.v             ;         ;
+; ../../src/mux2.v                 ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/mux2.v                 ;         ;
+; ../../src/mux3.v                 ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/mux3.v                 ;         ;
+; ../../src/adder.v                ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/adder.v                ;         ;
+; ../../src/extend.v               ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/extend.v               ;         ;
+; ../../src/alu.v                  ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/alu.v                  ;         ;
+; ../../src/maindec.v              ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/maindec.v              ;         ;
+; ../../src/aludec.v               ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/aludec.v               ;         ;
+; ../../src/hazard.v               ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/hazard.v               ;         ;
+; ../../src/controller.v           ; yes             ; User Verilog HDL File  ; C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/controller.v           ;         ;
++----------------------------------+-----------------+------------------------+-------------------------------------------------------------------------------------------------+---------+
+
+
++-----------------------------------------------------------------------+
+; Analysis & Synthesis Resource Usage Summary                           ;
++---------------------------------------------+-------------------------+
+; Resource                                    ; Usage                   ;
++---------------------------------------------+-------------------------+
+; Estimated Total logic elements              ; 8,029                   ;
+;                                             ;                         ;
+; Total combinational functions               ; 4856                    ;
+; Logic element usage by number of LUT inputs ;                         ;
+;     -- 4 input functions                    ; 4183                    ;
+;     -- 3 input functions                    ; 463                     ;
+;     -- <=2 input functions                  ; 210                     ;
+;                                             ;                         ;
+; Logic elements by mode                      ;                         ;
+;     -- normal mode                          ; 4676                    ;
+;     -- arithmetic mode                      ; 180                     ;
+;                                             ;                         ;
+; Total registers                             ; 3687                    ;
+;     -- Dedicated logic registers            ; 3687                    ;
+;     -- I/O registers                        ; 0                       ;
+;                                             ;                         ;
+; I/O pins                                    ; 106                     ;
+;                                             ;                         ;
+; Embedded Multiplier 9-bit elements          ; 0                       ;
+;                                             ;                         ;
+; Maximum fan-out node                        ; cpu_board:board|cpu_clk ;
+; Maximum fan-out                             ; 3621                    ;
+; Total fan-out                               ; 29906                   ;
+; Average fan-out                             ; 3.42                    ;
++---------------------------------------------+-------------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Analysis & Synthesis Resource Utilization by Entity                                                                                                                                                                                                                    ;
++----------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+----------------------------------------------------------------------------+--------------+--------------+
+; Compilation Hierarchy Node       ; Combinational ALUTs ; Dedicated Logic Registers ; Memory Bits ; DSP Elements ; DSP 9x9 ; DSP 18x18 ; Pins ; Virtual Pins ; Full Hierarchy Name                                                        ; Entity Name  ; Library Name ;
++----------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+----------------------------------------------------------------------------+--------------+--------------+
+; |top_de2_115                     ; 4856 (776)          ; 3687 (0)                  ; 0           ; 0            ; 0       ; 0         ; 106  ; 0            ; |top_de2_115                                                               ; top_de2_115  ; work         ;
+;    |cpu_board:board|             ; 4024 (815)          ; 3687 (57)                 ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board                                               ; cpu_board    ; work         ;
+;       |debounce:dbr|             ; 28 (28)             ; 22 (22)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|debounce:dbr                                  ; debounce     ; work         ;
+;       |debounce:dbs|             ; 28 (28)             ; 22 (22)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|debounce:dbs                                  ; debounce     ; work         ;
+;       |dmem_dbg:dmem|            ; 1416 (1416)         ; 2048 (2048)               ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|dmem_dbg:dmem                                 ; dmem_dbg     ; work         ;
+;       |imem_rom:imem|            ; 46 (46)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|imem_rom:imem                                 ; imem_rom     ; work         ;
+;       |riscv_dbg:cpu|            ; 1691 (0)            ; 1538 (0)                  ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu                                 ; riscv_dbg    ; work         ;
+;          |controller:c|          ; 36 (13)             ; 17 (0)                    ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|controller:c                    ; controller   ; work         ;
+;             |aludec:ad|          ; 5 (5)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|controller:c|aludec:ad          ; aludec       ; work         ;
+;             |flopr:controlregM|  ; 0 (0)               ; 4 (4)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|controller:c|flopr:controlregM  ; flopr        ; work         ;
+;             |flopr:controlregW|  ; 0 (0)               ; 3 (3)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|controller:c|flopr:controlregW  ; flopr        ; work         ;
+;             |floprc:controlregE| ; 2 (2)               ; 10 (10)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|controller:c|floprc:controlregE ; floprc       ; work         ;
+;             |maindec:md|         ; 16 (16)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|controller:c|maindec:md         ; maindec      ; work         ;
+;          |datapath_dbg:dp|       ; 1627 (0)            ; 1521 (0)                  ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp                 ; datapath_dbg ; work         ;
+;             |adder:branchadd|    ; 32 (32)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|adder:branchadd ; adder        ; work         ;
+;             |adder:pcadd|        ; 30 (30)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|adder:pcadd     ; adder        ; work         ;
+;             |alu:alu|            ; 140 (140)           ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|alu:alu         ; alu          ; work         ;
+;             |extend:ext|         ; 4 (4)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|extend:ext      ; extend       ; work         ;
+;             |flopenr:pcreg|      ; 2 (2)               ; 32 (32)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopenr:pcreg   ; flopenr      ; work         ;
+;             |flopenrc:regD|      ; 88 (88)             ; 92 (92)                   ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopenrc:regD   ; flopenrc     ; work         ;
+;             |flopr:regM|         ; 0 (0)               ; 101 (101)                 ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopr:regM      ; flopr        ; work         ;
+;             |flopr:regW|         ; 0 (0)               ; 101 (101)                 ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopr:regW      ; flopr        ; work         ;
+;             |floprc:regE|        ; 1036 (1036)         ; 171 (171)                 ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE     ; floprc       ; work         ;
+;             |mux2:pcmux|         ; 30 (30)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux2:pcmux      ; mux2         ; work         ;
+;             |mux2:srcbmux|       ; 32 (32)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux2:srcbmux    ; mux2         ; work         ;
+;             |mux3:faemux|        ; 64 (64)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux3:faemux     ; mux3         ; work         ;
+;             |mux3:fbemux|        ; 65 (65)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux3:fbemux     ; mux3         ; work         ;
+;             |mux3:resultmux|     ; 64 (64)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux3:resultmux  ; mux3         ; work         ;
+;             |regfile_dbg:rf|     ; 40 (40)             ; 1024 (1024)               ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf  ; regfile_dbg  ; work         ;
+;          |hazard:hu|             ; 28 (28)             ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|hazard:hu                       ; hazard       ; work         ;
+;    |hex7seg:h0|                  ; 7 (7)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|hex7seg:h0                                                    ; hex7seg      ; work         ;
+;    |hex7seg:h1|                  ; 7 (7)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|hex7seg:h1                                                    ; hex7seg      ; work         ;
+;    |hex7seg:h2|                  ; 7 (7)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|hex7seg:h2                                                    ; hex7seg      ; work         ;
+;    |hex7seg:h3|                  ; 7 (7)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|hex7seg:h3                                                    ; hex7seg      ; work         ;
+;    |hex7seg:h4|                  ; 7 (7)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|hex7seg:h4                                                    ; hex7seg      ; work         ;
+;    |hex7seg:h5|                  ; 7 (7)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|hex7seg:h5                                                    ; hex7seg      ; work         ;
+;    |hex7seg:h6|                  ; 7 (7)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|hex7seg:h6                                                    ; hex7seg      ; work         ;
+;    |hex7seg:h7|                  ; 7 (7)               ; 0 (0)                     ; 0           ; 0            ; 0       ; 0         ; 0    ; 0            ; |top_de2_115|hex7seg:h7                                                    ; hex7seg      ; work         ;
++----------------------------------+---------------------+---------------------------+-------------+--------------+---------+-----------+------+--------------+----------------------------------------------------------------------------+--------------+--------------+
+Note: For table entries with two numbers listed, the numbers in parentheses indicate the number of resources of the given type used by the specific entity alone. The numbers listed outside of parentheses indicate the total resources of the given type used by the specific entity and all of its sub-entities in the hierarchy.
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Registers Removed During Synthesis                                                                                                                   ;
++----------------------------------------------------------------------+-------------------------------------------------------------------------------+
+; Register name                                                        ; Reason for Removal                                                            ;
++----------------------------------------------------------------------+-------------------------------------------------------------------------------+
+; cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopenrc:regD|q[1]     ; Merged with cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopenrc:regD|q[33] ;
+; cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopenrc:regD|q[0]     ; Merged with cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopenrc:regD|q[32] ;
+; cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE|q[80]      ; Merged with cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE|q[1]    ;
+; cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE|q[79]      ; Merged with cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE|q[0]    ;
+; cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopenrc:regD|q[82,83] ; Stuck at GND due to stuck port data_in                                        ;
+; cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE|q[77,78]   ; Stuck at GND due to stuck port data_in                                        ;
+; Total Number of Removed Registers = 8                                ;                                                                               ;
++----------------------------------------------------------------------+-------------------------------------------------------------------------------+
+
+
++------------------------------------------------------+
+; General Register Statistics                          ;
++----------------------------------------------+-------+
+; Statistic                                    ; Value ;
++----------------------------------------------+-------+
+; Total registers                              ; 3687  ;
+; Number of registers using Synchronous Clear  ; 78    ;
+; Number of registers using Synchronous Load   ; 0     ;
+; Number of registers using Asynchronous Clear ; 547   ;
+; Number of registers using Asynchronous Load  ; 0     ;
+; Number of registers using Clock Enable       ; 3196  ;
+; Number of registers using Preset             ; 0     ;
++----------------------------------------------+-------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Multiplexer Restructuring Statistics (Restructuring Performed)                                                                                                                                ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------------------------------------------+
+; Multiplexer Inputs ; Bus Width ; Baseline Area ; Area if Restructured ; Saving if Restructured ; Registered ; Example Multiplexer Output                                                      ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------------------------------------------+
+; 3:1                ; 4 bits    ; 8 LEs         ; 8 LEs                ; 0 LEs                  ; Yes        ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE|q[35]    ;
+; 3:1                ; 6 bits    ; 12 LEs        ; 12 LEs               ; 0 LEs                  ; Yes        ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE|q[48]    ;
+; 3:1                ; 2 bits    ; 4 LEs         ; 2 LEs                ; 2 LEs                  ; Yes        ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopenrc:regD|q[64]  ;
+; 3:1                ; 90 bits   ; 180 LEs       ; 90 LEs               ; 90 LEs                 ; Yes        ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopenrc:regD|q[36]  ;
+; 10:1               ; 32 bits   ; 192 LEs       ; 192 LEs              ; 0 LEs                  ; Yes        ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE|q[161]   ;
+; 64:1               ; 32 bits   ; 1344 LEs      ; 1344 LEs             ; 0 LEs                  ; Yes        ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopr:regW|q[64]     ;
+; 34:1               ; 32 bits   ; 704 LEs       ; 704 LEs              ; 0 LEs                  ; Yes        ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE|q[129]   ;
+; 3:1                ; 32 bits   ; 64 LEs        ; 64 LEs               ; 0 LEs                  ; No         ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux3:resultmux|y[31] ;
+; 3:1                ; 32 bits   ; 64 LEs        ; 64 LEs               ; 0 LEs                  ; No         ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux3:faemux|y[29]    ;
+; 3:1                ; 32 bits   ; 64 LEs        ; 64 LEs               ; 0 LEs                  ; No         ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux3:fbemux|y[15]    ;
+; 5:1                ; 31 bits   ; 93 LEs        ; 62 LEs               ; 31 LEs                 ; No         ; |top_de2_115|cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|alu:alu|Mux29        ;
+; 71:1               ; 2 bits    ; 94 LEs        ; 92 LEs               ; 2 LEs                  ; No         ; |top_de2_115|cpu_board:board|Mux12                                              ;
+; 71:1               ; 14 bits   ; 658 LEs       ; 644 LEs              ; 14 LEs                 ; No         ; |top_de2_115|cpu_board:board|Mux7                                               ;
+; 72:1               ; 16 bits   ; 768 LEs       ; 752 LEs              ; 16 LEs                 ; No         ; |top_de2_115|d0[0]                                                              ;
++--------------------+-----------+---------------+----------------------+------------------------+------------+---------------------------------------------------------------------------------+
+
+
++--------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: cpu_board:board ;
++----------------+-----------------+---------------------------+
+; Parameter Name ; Value           ; Type                      ;
++----------------+-----------------+---------------------------+
+; DIV            ; 23              ; Signed Integer            ;
+; DB             ; 19              ; Signed Integer            ;
+; MEMFILE        ; riscvtest64.txt ; String                    ;
++----------------+-----------------+---------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: cpu_board:board|debounce:dbr ;
++----------------+-------+--------------------------------------------------+
+; Parameter Name ; Value ; Type                                             ;
++----------------+-------+--------------------------------------------------+
+; N              ; 19    ; Signed Integer                                   ;
++----------------+-------+--------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: cpu_board:board|debounce:dbs ;
++----------------+-------+--------------------------------------------------+
+; Parameter Name ; Value ; Type                                             ;
++----------------+-------+--------------------------------------------------+
+; N              ; 19    ; Signed Integer                                   ;
++----------------+-------+--------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++------------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|controller:c|floprc:controlregE ;
++----------------+-------+-----------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                              ;
++----------------+-------+-----------------------------------------------------------------------------------+
+; WIDTH          ; 10    ; Signed Integer                                                                    ;
++----------------+-------+-----------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|controller:c|flopr:controlregM ;
++----------------+-------+----------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                             ;
++----------------+-------+----------------------------------------------------------------------------------+
+; WIDTH          ; 4     ; Signed Integer                                                                   ;
++----------------+-------+----------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|controller:c|flopr:controlregW ;
++----------------+-------+----------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                             ;
++----------------+-------+----------------------------------------------------------------------------------+
+; WIDTH          ; 3     ; Signed Integer                                                                   ;
++----------------+-------+----------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux2:pcmux ;
++----------------+-------+------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                         ;
++----------------+-------+------------------------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                                               ;
++----------------+-------+------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopenr:pcreg ;
++----------------+-------+---------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                            ;
++----------------+-------+---------------------------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                                                  ;
++----------------+-------+---------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopenrc:regD ;
++----------------+-------+---------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                            ;
++----------------+-------+---------------------------------------------------------------------------------+
+; WIDTH          ; 96    ; Signed Integer                                                                  ;
++----------------+-------+---------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++--------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE ;
++----------------+-------+-------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                          ;
++----------------+-------+-------------------------------------------------------------------------------+
+; WIDTH          ; 175   ; Signed Integer                                                                ;
++----------------+-------+-------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++--------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux3:faemux ;
++----------------+-------+-------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                          ;
++----------------+-------+-------------------------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                                                ;
++----------------+-------+-------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++--------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux3:fbemux ;
++----------------+-------+-------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                          ;
++----------------+-------+-------------------------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                                                ;
++----------------+-------+-------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++---------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux2:srcbmux ;
++----------------+-------+--------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                           ;
++----------------+-------+--------------------------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                                                 ;
++----------------+-------+--------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopr:regM ;
++----------------+-------+------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                         ;
++----------------+-------+------------------------------------------------------------------------------+
+; WIDTH          ; 101   ; Signed Integer                                                               ;
++----------------+-------+------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopr:regW ;
++----------------+-------+------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                         ;
++----------------+-------+------------------------------------------------------------------------------+
+; WIDTH          ; 101   ; Signed Integer                                                               ;
++----------------+-------+------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux3:resultmux ;
++----------------+-------+----------------------------------------------------------------------------------+
+; Parameter Name ; Value ; Type                                                                             ;
++----------------+-------+----------------------------------------------------------------------------------+
+; WIDTH          ; 32    ; Signed Integer                                                                   ;
++----------------+-------+----------------------------------------------------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++----------------------------------------------------------------------------+
+; Parameter Settings for User Entity Instance: cpu_board:board|imem_rom:imem ;
++----------------+-----------------+-----------------------------------------+
+; Parameter Name ; Value           ; Type                                    ;
++----------------+-----------------+-----------------------------------------+
+; MEMFILE        ; riscvtest64.txt ; String                                  ;
++----------------+-----------------+-----------------------------------------+
+Note: In order to hide this table in the UI and the text report file, please set the "Show Parameter Settings in Synthesis Report" option in "Analysis and Synthesis Settings -> More Settings" to "Off".
+
+
++-----------------------------------------------------------+
+; Port Connectivity Checks: "cpu_board:board|dmem_dbg:dmem" ;
++-------+-------+----------+--------------------------------+
+; Port  ; Type  ; Severity ; Details                        ;
++-------+-------+----------+--------------------------------+
+; a2[5] ; Input ; Info     ; Stuck at GND                   ;
++-------+-------+----------+--------------------------------+
+
+
++---------------------------------------------------------------------------------------+
+; Port Connectivity Checks: "cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|adder:pcadd" ;
++----------+-------+----------+---------------------------------------------------------+
+; Port     ; Type  ; Severity ; Details                                                 ;
++----------+-------+----------+---------------------------------------------------------+
+; b[31..3] ; Input ; Info     ; Stuck at GND                                            ;
+; b[1..0]  ; Input ; Info     ; Stuck at GND                                            ;
+; b[2]     ; Input ; Info     ; Stuck at VCC                                            ;
++----------+-------+----------+---------------------------------------------------------+
+
+
++-----------------------------------------------------+
+; Post-Synthesis Netlist Statistics for Top Partition ;
++-----------------------+-----------------------------+
+; Type                  ; Count                       ;
++-----------------------+-----------------------------+
+; boundary_port         ; 106                         ;
+; cycloneiii_ff         ; 3687                        ;
+;     CLR               ; 404                         ;
+;     CLR SCLR          ; 19                          ;
+;     ENA               ; 3072                        ;
+;     ENA CLR           ; 103                         ;
+;     ENA CLR SCLR      ; 21                          ;
+;     SCLR              ; 38                          ;
+;     plain             ; 30                          ;
+; cycloneiii_lcell_comb ; 4865                        ;
+;     arith             ; 180                         ;
+;         2 data inputs ; 116                         ;
+;         3 data inputs ; 64                          ;
+;     normal            ; 4685                        ;
+;         0 data inputs ; 1                           ;
+;         1 data inputs ; 19                          ;
+;         2 data inputs ; 83                          ;
+;         3 data inputs ; 399                         ;
+;         4 data inputs ; 4183                        ;
+;                       ;                             ;
+; Max LUT depth         ; 15.10                       ;
+; Average LUT depth     ; 7.42                        ;
++-----------------------+-----------------------------+
+
+
++-------------------------------+
+; Elapsed Time Per Partition    ;
++----------------+--------------+
+; Partition Name ; Elapsed Time ;
++----------------+--------------+
+; Top            ; 00:00:06     ;
++----------------+--------------+
+
+
++-------------------------------+
+; Analysis & Synthesis Messages ;
++-------------------------------+
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+    Info: Processing started: Mon Dec 28 15:28:16 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off de2_115 -c de2_115
+Info (20030): Parallel compilation is enabled and will use 16 of the 16 processors detected
+Info (12021): Found 1 design units, including 1 entities, in source file top_de2_115.v
+    Info (12023): Found entity 1: top_de2_115 File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 51
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/fpga/cpu_board.v
+    Info (12023): Found entity 1: cpu_board File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/cpu_board.v Line: 10
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/fpga/debounce.v
+    Info (12023): Found entity 1: debounce File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/debounce.v Line: 5
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/fpga/hex7seg.v
+    Info (12023): Found entity 1: hex7seg File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/hex7seg.v Line: 3
+Info (12021): Found 5 design units, including 5 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/fpga/lab_demos.v
+    Info (12023): Found entity 1: lab0_demo File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/lab_demos.v Line: 8
+    Info (12023): Found entity 2: lab1_demo File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/lab_demos.v Line: 16
+    Info (12023): Found entity 3: lab2_demo File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/lab_demos.v Line: 27
+    Info (12023): Found entity 4: lab3_demo File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/lab_demos.v Line: 45
+    Info (12023): Found entity 5: lab5_demo File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/lab_demos.v Line: 60
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/fpga/imem_rom.v
+    Info (12023): Found entity 1: imem_rom File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/imem_rom.v Line: 6
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/fpga/regfile_dbg.v
+    Info (12023): Found entity 1: regfile_dbg File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/regfile_dbg.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/fpga/dmem_dbg.v
+    Info (12023): Found entity 1: dmem_dbg File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/dmem_dbg.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/fpga/datapath_dbg.v
+    Info (12023): Found entity 1: datapath_dbg File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/datapath_dbg.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/fpga/riscv_dbg.v
+    Info (12023): Found entity 1: riscv_dbg File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/riscv_dbg.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/src/flopr.v
+    Info (12023): Found entity 1: flopr File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/flopr.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/src/flopenr.v
+    Info (12023): Found entity 1: flopenr File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/flopenr.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/src/floprc.v
+    Info (12023): Found entity 1: floprc File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/floprc.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/src/flopenrc.v
+    Info (12023): Found entity 1: flopenrc File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/flopenrc.v Line: 5
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/src/mux2.v
+    Info (12023): Found entity 1: mux2 File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/mux2.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/src/mux3.v
+    Info (12023): Found entity 1: mux3 File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/mux3.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/src/adder.v
+    Info (12023): Found entity 1: adder File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/adder.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/src/extend.v
+    Info (12023): Found entity 1: extend File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/extend.v Line: 4
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/src/alu.v
+    Info (12023): Found entity 1: alu File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/alu.v Line: 9
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/src/maindec.v
+    Info (12023): Found entity 1: maindec File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/maindec.v Line: 10
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/src/aludec.v
+    Info (12023): Found entity 1: aludec File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/aludec.v Line: 3
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/src/hazard.v
+    Info (12023): Found entity 1: hazard File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/hazard.v Line: 6
+Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_backup/lab8/pipelined_riscv_dsd_project/src/controller.v
+    Info (12023): Found entity 1: controller File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/controller.v Line: 6
+Info (12127): Elaborating entity "top_de2_115" for the top level hierarchy
+Info (12128): Elaborating entity "cpu_board" for hierarchy "cpu_board:board" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 81
+Info (12128): Elaborating entity "debounce" for hierarchy "cpu_board:board|debounce:dbr" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/cpu_board.v Line: 27
+Info (12128): Elaborating entity "riscv_dbg" for hierarchy "cpu_board:board|riscv_dbg:cpu" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/cpu_board.v Line: 33
+Info (12128): Elaborating entity "controller" for hierarchy "cpu_board:board|riscv_dbg:cpu|controller:c" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/riscv_dbg.v Line: 28
+Info (12128): Elaborating entity "maindec" for hierarchy "cpu_board:board|riscv_dbg:cpu|controller:c|maindec:md" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/controller.v Line: 36
+Info (12128): Elaborating entity "aludec" for hierarchy "cpu_board:board|riscv_dbg:cpu|controller:c|aludec:ad" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/controller.v Line: 37
+Info (12128): Elaborating entity "floprc" for hierarchy "cpu_board:board|riscv_dbg:cpu|controller:c|floprc:controlregE" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/controller.v Line: 42
+Info (12128): Elaborating entity "flopr" for hierarchy "cpu_board:board|riscv_dbg:cpu|controller:c|flopr:controlregM" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/controller.v Line: 49
+Info (12128): Elaborating entity "flopr" for hierarchy "cpu_board:board|riscv_dbg:cpu|controller:c|flopr:controlregW" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/src/controller.v Line: 54
+Info (12128): Elaborating entity "datapath_dbg" for hierarchy "cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/riscv_dbg.v Line: 36
+Info (12128): Elaborating entity "mux2" for hierarchy "cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux2:pcmux" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/datapath_dbg.v Line: 50
+Info (12128): Elaborating entity "flopenr" for hierarchy "cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopenr:pcreg" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/datapath_dbg.v Line: 51
+Info (12128): Elaborating entity "adder" for hierarchy "cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|adder:pcadd" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/datapath_dbg.v Line: 52
+Info (12128): Elaborating entity "flopenrc" for hierarchy "cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopenrc:regD" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/datapath_dbg.v Line: 57
+Info (12128): Elaborating entity "regfile_dbg" for hierarchy "cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/datapath_dbg.v Line: 65
+Info (12128): Elaborating entity "extend" for hierarchy "cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|extend:ext" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/datapath_dbg.v Line: 67
+Info (12128): Elaborating entity "floprc" for hierarchy "cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/datapath_dbg.v Line: 72
+Info (12128): Elaborating entity "mux3" for hierarchy "cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|mux3:faemux" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/datapath_dbg.v Line: 74
+Info (12128): Elaborating entity "alu" for hierarchy "cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|alu:alu" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/datapath_dbg.v Line: 77
+Info (12128): Elaborating entity "flopr" for hierarchy "cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|flopr:regM" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/datapath_dbg.v Line: 83
+Info (12128): Elaborating entity "hazard" for hierarchy "cpu_board:board|riscv_dbg:cpu|hazard:hu" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/riscv_dbg.v Line: 40
+Info (12128): Elaborating entity "imem_rom" for hierarchy "cpu_board:board|imem_rom:imem" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/cpu_board.v Line: 34
+Info (12128): Elaborating entity "dmem_dbg" for hierarchy "cpu_board:board|dmem_dbg:dmem" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/cpu_board.v Line: 35
+Info (12128): Elaborating entity "hex7seg" for hierarchy "hex7seg:h0" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 123
+Warning (19016): Clock multiplexers are found and protected
+    Warning (19017): Found clock multiplexer cpu_board:board|cpu_clk File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/cpu_board.v Line: 19
+Warning (13024): Output pins are stuck at VCC or GND
+    Warning (13410): Pin "LEDR[10]" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 55
+    Warning (13410): Pin "LEDR[11]" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 55
+    Warning (13410): Pin "LEDR[12]" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 55
+    Warning (13410): Pin "LEDR[13]" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 55
+    Warning (13410): Pin "LEDR[14]" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 55
+    Warning (13410): Pin "LEDR[15]" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 55
+    Warning (13410): Pin "LEDR[16]" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 55
+    Warning (13410): Pin "LEDR[17]" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 55
+Info (286030): Timing-Driven Synthesis is running
+Info (144001): Generated suppressed messages file C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/output_files/de2_115.map.smsg
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Warning (21074): Design contains 9 input pin(s) that do not drive logic
+    Warning (15610): No output dependent on input pin "KEY[2]" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 53
+    Warning (15610): No output dependent on input pin "KEY[3]" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 53
+    Warning (15610): No output dependent on input pin "SW[11]" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 54
+    Warning (15610): No output dependent on input pin "SW[12]" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 54
+    Warning (15610): No output dependent on input pin "SW[13]" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 54
+    Warning (15610): No output dependent on input pin "SW[14]" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 54
+    Warning (15610): No output dependent on input pin "SW[15]" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 54
+    Warning (15610): No output dependent on input pin "SW[16]" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 54
+    Warning (15610): No output dependent on input pin "SW[17]" File: C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/top_de2_115.v Line: 54
+Info (21057): Implemented 8234 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 23 input pins
+    Info (21059): Implemented 83 output pins
+    Info (21061): Implemented 8128 logic cells
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 21 warnings
+    Info: Peak virtual memory: 4928 megabytes
+    Info: Processing ended: Mon Dec 28 15:28:30 2026
+    Info: Elapsed time: 00:00:14
+    Info: Total CPU time (on all processors): 00:00:25
+
+
++------------------------------------------+
+; Analysis & Synthesis Suppressed Messages ;
++------------------------------------------+
+The suppressed messages can be found in C:/Users/ADMIN/Documents/DSD_backup/lab8/Pipelined_RISCV_DSD_Project/fpga/de2_115/output_files/de2_115.map.smsg.
+
+

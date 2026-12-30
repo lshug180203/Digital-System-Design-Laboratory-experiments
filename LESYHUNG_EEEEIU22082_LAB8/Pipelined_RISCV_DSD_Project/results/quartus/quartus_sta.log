@@ -1,0 +1,278 @@
+quartus_sta.exe : TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function 
+_msize
+At line:30 char:1
++ & "C:\altera_lite\24.1std\quartus\bin64\quartus_sta.exe" -t "$env:TEM ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (TBBmalloc: skip...function _msize:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Info: *******************************************************************
+Info: Running Quartus Prime Timing Analyzer
+    Info: Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+    Info: Copyright (C) 2025  Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,
+    Info: the Altera IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Altera and sold by Altera or its authorized distributors.  Please
+    Info: refer to the Altera Software License Subscription Agreements 
+    Info: on the Quartus Prime software download page.
+    Info: Processing started: Mon Dec 28 00:44:23 2026
+Info: Command: quartus_sta -t C:\Users\ADMIN\AppData\Local\Temp\sta_audit.tcl
+Info (20030): Parallel compilation is enabled and will use 16 of the 16 processors detected
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Info (332104): Reading SDC File: 'de2_115.sdc'
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+=== SLOW 85C ===
+Info (21077): Core supply voltage is 1.2V
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332155): Fmax Summary
+    Info (332156):                Restricted
+    Info (332156):         Fmax         Fmax      Clock Note
+    Info (332156): ============ ============ ========== =====================
+    Info (332156):    46.76 MHz    46.76 MHz    cpu_clk   
+    Info (332156):   210.17 MHz   210.17 MHz   CLOCK_50   
+Info (332115): Report Timing: Found 3 setup paths (0 violated).  Worst case slack is 10.857
+    Info (332115): -from_clock [get_clocks {cpu_clk}]
+    Info (332115): -to_clock [get_clocks {cpu_clk}]
+    Info (332115): -setup
+    Info (332115): -npaths 3
+    Info (332115): -detail full_path
+    Info (332115): -stdout
+Info (332115): Path #1: Setup slack is 10.857 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : cpu_board:board|riscv_dbg:cpu|controller:c|flopr:controlregW|q[0]
+    Info (332115): To Node      : cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[7][18]
+    Info (332115): Launch Clock : cpu_clk
+    Info (332115): Latch Clock  : cpu_clk (INVERTED)
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      0.000      0.000           source latency
+    Info (332115):      0.000      0.000           board|cpu_clk|combout
+    Info (332115):      0.921      0.921 RR    IC  board|cpu_clk~clkctrl|inclk[0]
+    Info (332115):      0.921      0.000 RR  CELL  board|cpu_clk~clkctrl|outclk
+    Info (332115):      2.485      1.564 RR    IC  board|cpu|c|controlregW|q[0]|clk
+    Info (332115):      3.083      0.598 RR  CELL  cpu_board:board|riscv_dbg:cpu|controller:c|flopr:controlregW|q[0]
+    Info (332115):      3.315      0.232     uTco  cpu_board:board|riscv_dbg:cpu|controller:c|flopr:controlregW|q[0]
+    Info (332115):      3.315      0.000 FF  CELL  board|cpu|c|controlregW|q[0]|q
+    Info (332115):      6.274      2.959 FF    IC  board|cpu|dp|resultmux|y[18]~56|datab
+    Info (332115):      6.666      0.392 FR  CELL  board|cpu|dp|resultmux|y[18]~56|combout
+    Info (332115):      6.869      0.203 RR    IC  board|cpu|dp|resultmux|y[18]~57|datad
+    Info (332115):      7.024      0.155 RR  CELL  board|cpu|dp|resultmux|y[18]~57|combout
+    Info (332115):     11.682      4.658 RR    IC  board|cpu|dp|rf|regs[7][18]|asdata
+    Info (332115):     12.088      0.406 RR  CELL  cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[7][18]
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           latch edge time
+    Info (332115):     20.000      0.000           source latency
+    Info (332115):     20.000      0.000           board|cpu_clk|combout
+    Info (332115):     20.868      0.868 FF    IC  board|cpu_clk~clkctrl|inclk[0]
+    Info (332115):     20.868      0.000 FF  CELL  board|cpu_clk~clkctrl|outclk
+    Info (332115):     22.355      1.487 FF    IC  board|cpu|dp|rf|regs[7][18]|clk
+    Info (332115):     22.909      0.554 FR  CELL  cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[7][18]
+    Info (332115):     22.947      0.038           clock pessimism removed
+    Info (332115):     22.927     -0.020           clock uncertainty
+    Info (332115):     22.945      0.018     uTsu  cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[7][18]
+    Info (332115): Data Arrival Time  :    12.088
+    Info (332115): Data Required Time :    22.945
+    Info (332115): Slack              :    10.857 
+    Info (332115): ===================================================================
+Info (332115): Path #2: Setup slack is 10.858 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : cpu_board:board|riscv_dbg:cpu|controller:c|flopr:controlregW|q[0]
+    Info (332115): To Node      : cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[5][18]
+    Info (332115): Launch Clock : cpu_clk
+    Info (332115): Latch Clock  : cpu_clk (INVERTED)
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      0.000      0.000           source latency
+    Info (332115):      0.000      0.000           board|cpu_clk|combout
+    Info (332115):      0.921      0.921 RR    IC  board|cpu_clk~clkctrl|inclk[0]
+    Info (332115):      0.921      0.000 RR  CELL  board|cpu_clk~clkctrl|outclk
+    Info (332115):      2.485      1.564 RR    IC  board|cpu|c|controlregW|q[0]|clk
+    Info (332115):      3.083      0.598 RR  CELL  cpu_board:board|riscv_dbg:cpu|controller:c|flopr:controlregW|q[0]
+    Info (332115):      3.315      0.232     uTco  cpu_board:board|riscv_dbg:cpu|controller:c|flopr:controlregW|q[0]
+    Info (332115):      3.315      0.000 FF  CELL  board|cpu|c|controlregW|q[0]|q
+    Info (332115):      6.274      2.959 FF    IC  board|cpu|dp|resultmux|y[18]~56|datab
+    Info (332115):      6.666      0.392 FR  CELL  board|cpu|dp|resultmux|y[18]~56|combout
+    Info (332115):      6.869      0.203 RR    IC  board|cpu|dp|resultmux|y[18]~57|datad
+    Info (332115):      7.024      0.155 RR  CELL  board|cpu|dp|resultmux|y[18]~57|combout
+    Info (332115):     11.681      4.657 RR    IC  board|cpu|dp|rf|regs[5][18]|asdata
+    Info (332115):     12.087      0.406 RR  CELL  cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[5][18]
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           latch edge time
+    Info (332115):     20.000      0.000           source latency
+    Info (332115):     20.000      0.000           board|cpu_clk|combout
+    Info (332115):     20.868      0.868 FF    IC  board|cpu_clk~clkctrl|inclk[0]
+    Info (332115):     20.868      0.000 FF  CELL  board|cpu_clk~clkctrl|outclk
+    Info (332115):     22.355      1.487 FF    IC  board|cpu|dp|rf|regs[5][18]|clk
+    Info (332115):     22.909      0.554 FR  CELL  cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[5][18]
+    Info (332115):     22.947      0.038           clock pessimism removed
+    Info (332115):     22.927     -0.020           clock uncertainty
+    Info (332115):     22.945      0.018     uTsu  cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[5][18]
+    Info (332115): Data Arrival Time  :    12.087
+    Info (332115): Data Required Time :    22.945
+    Info (332115): Slack              :    10.858 
+    Info (332115): ===================================================================
+Info (332115): Path #3: Setup slack is 10.888 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[2][15]
+    Info (332115): To Node      : cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE|q[126]
+    Info (332115): Launch Clock : cpu_clk (INVERTED)
+    Info (332115): Latch Clock  : cpu_clk
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           launch edge time
+    Info (332115):     20.000      0.000           source latency
+    Info (332115):     20.000      0.000           board|cpu_clk|combout
+    Info (332115):     20.904      0.904 FF    IC  board|cpu_clk~clkctrl|inclk[0]
+    Info (332115):     20.904      0.000 FF  CELL  board|cpu_clk~clkctrl|outclk
+    Info (332115):     22.486      1.582 FF    IC  board|cpu|dp|rf|regs[2][15]|clk
+    Info (332115):     23.083      0.597 FR  CELL  cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[2][15]
+    Info (332115):     23.315      0.232     uTco  cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[2][15]
+    Info (332115):     23.315      0.000 FF  CELL  board|cpu|dp|rf|regs[2][15]|q
+    Info (332115):     25.294      1.979 FF    IC  board|cpu|dp|regE|q~961|datab
+    Info (332115):     25.625      0.331 FF  CELL  board|cpu|dp|regE|q~961|combout
+    Info (332115):     26.351      0.726 FF    IC  board|cpu|dp|regE|q~962|datad
+    Info (332115):     26.501      0.150 FR  CELL  board|cpu|dp|regE|q~962|combout
+    Info (332115):     27.800      1.299 RR    IC  board|cpu|dp|regE|q~963|datad
+    Info (332115):     27.955      0.155 RR  CELL  board|cpu|dp|regE|q~963|combout
+    Info (332115):     28.635      0.680 RR    IC  board|cpu|dp|regE|q~966|dataa
+    Info (332115):     29.052      0.417 RR  CELL  board|cpu|dp|regE|q~966|combout
+    Info (332115):     29.837      0.785 RR    IC  board|cpu|dp|regE|q~967|datab
+    Info (332115):     30.255      0.418 RR  CELL  board|cpu|dp|regE|q~967|combout
+    Info (332115):     31.596      1.341 RR    IC  board|cpu|dp|regE|q~968|datab
+    Info (332115):     31.998      0.402 RR  CELL  board|cpu|dp|regE|q~968|combout
+    Info (332115):     31.998      0.000 RR    IC  board|cpu|dp|regE|q[126]|d
+    Info (332115):     32.085      0.087 RR  CELL  cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE|q[126]
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     40.000     40.000           latch edge time
+    Info (332115):     40.000      0.000           source latency
+    Info (332115):     40.000      0.000           board|cpu_clk|combout
+    Info (332115):     40.884      0.884 RR    IC  board|cpu_clk~clkctrl|inclk[0]
+    Info (332115):     40.884      0.000 RR  CELL  board|cpu_clk~clkctrl|outclk
+    Info (332115):     42.382      1.498 RR    IC  board|cpu|dp|regE|q[126]|clk
+    Info (332115):     42.937      0.555 RR  CELL  cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE|q[126]
+    Info (332115):     42.975      0.038           clock pessimism removed
+    Info (332115):     42.955     -0.020           clock uncertainty
+    Info (332115):     42.973      0.018     uTsu  cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE|q[126]
+    Info (332115): Data Arrival Time  :    32.085
+    Info (332115): Data Required Time :    42.973
+    Info (332115): Slack              :    10.888 
+    Info (332115): ===================================================================
+=== SLOW 0C ===
+Info (21077): Core supply voltage is 1.2V
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332155): Fmax Summary
+    Info (332156):                Restricted
+    Info (332156):         Fmax         Fmax      Clock Note
+    Info (332156): ============ ============ ========== =====================
+    Info (332156):    50.79 MHz    50.79 MHz    cpu_clk   
+    Info (332156):    229.2 MHz    229.2 MHz   CLOCK_50   
+=== FAST 0C ===
+Info (21077): Core supply voltage is 1.2V
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.
+Info (332115): Report Timing: Found 1 setup paths (0 violated).  Worst case slack is 15.168
+    Info (332115): -from_clock [get_clocks {cpu_clk}]
+    Info (332115): -to_clock [get_clocks {cpu_clk}]
+    Info (332115): -setup
+    Info (332115): -npaths 1
+    Info (332115): -stdout
+Info (332115): Path #1: Setup slack is 15.168 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[2][15]
+    Info (332115): To Node      : cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE|q[126]
+    Info (332115): Launch Clock : cpu_clk (INVERTED)
+    Info (332115): Latch Clock  : cpu_clk
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     20.000     20.000           launch edge time
+    Info (332115):     21.689      1.689  F        clock network delay
+    Info (332115):     21.794      0.105     uTco  cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[2][15]
+    Info (332115):     21.794      0.000 FF  CELL  board|cpu|dp|rf|regs[2][15]|q
+    Info (332115):     22.897      1.103 FF    IC  board|cpu|dp|regE|q~961|datab
+    Info (332115):     23.055      0.158 FF  CELL  board|cpu|dp|regE|q~961|combout
+    Info (332115):     23.439      0.384 FF    IC  board|cpu|dp|regE|q~962|datad
+    Info (332115):     23.502      0.063 FF  CELL  board|cpu|dp|regE|q~962|combout
+    Info (332115):     24.214      0.712 FF    IC  board|cpu|dp|regE|q~963|datad
+    Info (332115):     24.277      0.063 FF  CELL  board|cpu|dp|regE|q~963|combout
+    Info (332115):     24.627      0.350 FF    IC  board|cpu|dp|regE|q~966|dataa
+    Info (332115):     24.820      0.193 FF  CELL  board|cpu|dp|regE|q~966|combout
+    Info (332115):     25.235      0.415 FF    IC  board|cpu|dp|regE|q~967|datab
+    Info (332115):     25.427      0.192 FF  CELL  board|cpu|dp|regE|q~967|combout
+    Info (332115):     26.148      0.721 FF    IC  board|cpu|dp|regE|q~968|datab
+    Info (332115):     26.325      0.177 FF  CELL  board|cpu|dp|regE|q~968|combout
+    Info (332115):     26.325      0.000 FF    IC  board|cpu|dp|regE|q[126]|d
+    Info (332115):     26.375      0.050 FF  CELL  cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE|q[126]
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):     40.000     40.000           latch edge time
+    Info (332115):     41.538      1.538  R        clock network delay
+    Info (332115):     41.556      0.018           clock pessimism removed
+    Info (332115):     41.536     -0.020           clock uncertainty
+    Info (332115):     41.543      0.007     uTsu  cpu_board:board|riscv_dbg:cpu|datapath_dbg:dp|floprc:regE|q[126]
+    Info (332115): Data Arrival Time  :    26.375
+    Info (332115): Data Required Time :    41.543
+    Info (332115): Slack              :    15.168 
+    Info (332115): ===================================================================
+Info (332115): Report Timing: Found 1 hold paths (0 violated).  Worst case slack is 0.182
+    Info (332115): -from_clock [get_clocks {cpu_clk}]
+    Info (332115): -to_clock [get_clocks {cpu_clk}]
+    Info (332115): -hold
+    Info (332115): -npaths 1
+    Info (332115): -stdout
+Info (332115): Path #1: Hold slack is 0.182 
+    Info (332115): ===================================================================
+    Info (332115): From Node    : cpu_board:board|done
+    Info (332115): To Node      : cpu_board:board|done
+    Info (332115): Launch Clock : cpu_clk
+    Info (332115): Latch Clock  : cpu_clk
+    Info (332115): Data Arrival Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           launch edge time
+    Info (332115):      1.535      1.535  R        clock network delay
+    Info (332115):      1.640      0.105     uTco  cpu_board:board|done
+    Info (332115):      1.640      0.000 RR  CELL  board|done|q
+    Info (332115):      1.640      0.000 RR    IC  board|done~0|datac
+    Info (332115):      1.811      0.171 RR  CELL  board|done~0|combout
+    Info (332115):      1.811      0.000 RR    IC  board|done|d
+    Info (332115):      1.842      0.031 RR  CELL  cpu_board:board|done
+    Info (332115): Data Required Path:
+    Info (332115): Total (ns)  Incr (ns)     Type  Element
+    Info (332115): ==========  ========= ==  ====  ===================================
+    Info (332115):      0.000      0.000           latch edge time
+    Info (332115):      1.609      1.609  R        clock network delay
+    Info (332115):      1.576     -0.033           clock pessimism removed
+    Info (332115):      1.576      0.000           clock uncertainty
+    Info (332115):      1.660      0.084      uTh  cpu_board:board|done
+    Info (332115): Data Arrival Time  :     1.842
+    Info (332115): Data Required Time :     1.660
+    Info (332115): Slack              :     0.182 
+    Info (332115): ===================================================================
+Info (23030): Evaluation of Tcl script C:\Users\ADMIN\AppData\Local\Temp\sta_audit.tcl was successful
+Info: Quartus Prime Timing Analyzer was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4899 megabytes
+    Info: Processing ended: Mon Dec 28 00:44:24 2026
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:02
