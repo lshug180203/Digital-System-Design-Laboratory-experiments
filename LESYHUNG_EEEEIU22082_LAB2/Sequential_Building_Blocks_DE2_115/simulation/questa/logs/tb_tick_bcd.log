@@ -1,0 +1,14 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/waveforms/tb_tick_bcd.wlf work.tb_tick_bcd 
+# Start time: 06:41:52 on Dec 31,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_tick_bcd(fast)
+# Loading work.tick_gen(fast)
+# Loading work.bcd_counter(fast)
+# Loading work.bcd_counter(fast__1)
+# tick_bcd: 60-second wrap + 1-clock carry pulse verified, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_tick_bcd.v(54)
+#    Time: 2996 ns  Iteration: 0  Instance: /tb_tick_bcd
+# Break in Module tb_tick_bcd at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_tick_bcd.v line 54
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_tick_bcd.v line 54

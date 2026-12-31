@@ -1,0 +1,19 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/waveforms/tb_lab3_ex3.wlf work.tb_lab3_ex3 
+# Start time: 06:42:42 on Dec 31,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-143) Recognized 1 FSM in module "tl_fsm(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_lab3_ex3(fast)
+# Loading work.lab3_ex3(fast)
+# Loading work.tick_gen(fast)
+# Loading work.tick_gen(fast__1)
+# Loading work.key_pulse(fast)
+# Loading work.tl_timer(fast)
+# Loading work.tl_fsm(fast)
+# Loading work.hex7seg(fast)
+# tb_lab3_ex3: 6 phases, lamp safety, and pedestrian shortening verified, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex3.v(81)
+#    Time: 5430 ns  Iteration: 0  Instance: /tb_lab3_ex3
+# Break in Module tb_lab3_ex3 at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex3.v line 81
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex3.v line 81

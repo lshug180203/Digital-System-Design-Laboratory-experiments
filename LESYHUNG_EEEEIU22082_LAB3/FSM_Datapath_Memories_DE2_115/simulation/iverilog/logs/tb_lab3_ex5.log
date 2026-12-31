@@ -1,0 +1,7 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+VCD info: dumpfile lab3_ex5.vcd opened for output.
+tb_lab3_ex5: record, loop playback, append, full=16, and empty-play guard verified, 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\tb\tb_lab3_ex5.v:81: $finish called at 5510000 (1ps)
+

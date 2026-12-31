@@ -1,0 +1,15 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/waveforms/tb_seq1011.wlf work.tb_seq1011 
+# Start time: 06:42:24 on Dec 31,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-143) Recognized 1 FSM in module "seq1011_moore(fast)".
+# ** Note: (vopt-143) Recognized 1 FSM in module "seq1011_mealy(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_seq1011(fast)
+# Loading work.seq1011_moore(fast)
+# Loading work.seq1011_mealy(fast)
+# seq1011: 11-bit manual + 256-bit random Moore/Mealy equivalence verified, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_seq1011.v(67)
+#    Time: 5356 ns  Iteration: 0  Instance: /tb_seq1011
+# Break in Module tb_seq1011 at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_seq1011.v line 67
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_seq1011.v line 67

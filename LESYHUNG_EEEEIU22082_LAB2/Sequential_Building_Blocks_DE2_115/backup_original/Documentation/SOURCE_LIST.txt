@@ -1,0 +1,10 @@
+src/common/bcd_counter.v
+src/common/hex7seg.v
+src/common/tick_gen.v
+src/experiment1/lab2_ex1.v
+src/experiment2/lab2_ex2.v
+src/experiment3/lab2_ex3.v
+src/experiment4/lab2_ex4.v
+src/experiment5/lab2_ex5.v
+src/experiment6/bcd_counter_vhd.vhd
+src/experiment6/lab2_ex6.v

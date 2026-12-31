@@ -1,0 +1,7 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+VCD info: dumpfile lab3_ex3.vcd opened for output.
+tb_lab3_ex3: 6 phases, lamp safety, and pedestrian shortening verified, 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\tb\tb_lab3_ex3.v:81: $finish called at 5430000 (1ps)
+

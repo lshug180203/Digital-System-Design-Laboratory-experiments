@@ -1,0 +1,14 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/waveforms/tb_shift_lfsr.wlf work.tb_shift_lfsr 
+# Start time: 06:41:54 on Dec 31,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_shift_lfsr(fast)
+# Loading work.lfsr8(fast)
+# Loading work.knight_rider(fast)
+# Loading work.knight_rider(fast__1)
+# shift_lfsr: 255-state LFSR & one-hot Knight Rider verified, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_shift_lfsr.v(82)
+#    Time: 2696 ns  Iteration: 0  Instance: /tb_shift_lfsr
+# Break in Module tb_shift_lfsr at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_shift_lfsr.v line 82
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_shift_lfsr.v line 82

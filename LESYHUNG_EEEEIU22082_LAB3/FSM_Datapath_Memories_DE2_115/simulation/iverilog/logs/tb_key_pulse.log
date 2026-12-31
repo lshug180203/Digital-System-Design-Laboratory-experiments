@@ -1,0 +1,7 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+VCD info: dumpfile key_pulse.vcd opened for output.
+key_pulse: 2-FF sync & 1-clock falling-edge pulse verified, 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\tb\tb_key_pulse.v:56: $finish called at 511000 (1ps)
+

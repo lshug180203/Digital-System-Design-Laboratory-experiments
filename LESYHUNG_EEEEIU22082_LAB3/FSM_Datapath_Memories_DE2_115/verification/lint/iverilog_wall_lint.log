@@ -1,0 +1,2 @@
+$ iverilog -g2005 -Wall -t null (rc=0)
+

@@ -1,0 +1,842 @@
+$date
+	Thu Dec 31 06:42:00 2026
+$end
+$version
+	Questa Intel Starter FPGA Edition Version 2024.3
+$end
+$timescale
+	1ps
+$end
+
+$scope module tb_lab2_ex1 $end
+$var reg 18 ! SW [17:0] $end
+$var wire 1 " LEDR [17] $end
+$var wire 1 # LEDR [16] $end
+$var wire 1 $ LEDR [15] $end
+$var wire 1 % LEDR [14] $end
+$var wire 1 & LEDR [13] $end
+$var wire 1 ' LEDR [12] $end
+$var wire 1 ( LEDR [11] $end
+$var wire 1 ) LEDR [10] $end
+$var wire 1 * LEDR [9] $end
+$var wire 1 + LEDR [8] $end
+$var wire 1 , LEDR [7] $end
+$var wire 1 - LEDR [6] $end
+$var wire 1 . LEDR [5] $end
+$var wire 1 / LEDR [4] $end
+$var wire 1 0 LEDR [3] $end
+$var wire 1 1 LEDR [2] $end
+$var wire 1 2 LEDR [1] $end
+$var wire 1 3 LEDR [0] $end
+$var wire 1 4 LEDG [8] $end
+$var wire 1 5 LEDG [7] $end
+$var wire 1 6 LEDG [6] $end
+$var wire 1 7 LEDG [5] $end
+$var wire 1 8 LEDG [4] $end
+$var wire 1 9 LEDG [3] $end
+$var wire 1 : LEDG [2] $end
+$var wire 1 ; LEDG [1] $end
+$var wire 1 < LEDG [0] $end
+$var wire 1 = HEX0 [6] $end
+$var wire 1 > HEX0 [5] $end
+$var wire 1 ? HEX0 [4] $end
+$var wire 1 @ HEX0 [3] $end
+$var wire 1 A HEX0 [2] $end
+$var wire 1 B HEX0 [1] $end
+$var wire 1 C HEX0 [0] $end
+$var wire 1 D HEX1 [6] $end
+$var wire 1 E HEX1 [5] $end
+$var wire 1 F HEX1 [4] $end
+$var wire 1 G HEX1 [3] $end
+$var wire 1 H HEX1 [2] $end
+$var wire 1 I HEX1 [1] $end
+$var wire 1 J HEX1 [0] $end
+$var wire 1 K HEX2 [6] $end
+$var wire 1 L HEX2 [5] $end
+$var wire 1 M HEX2 [4] $end
+$var wire 1 N HEX2 [3] $end
+$var wire 1 O HEX2 [2] $end
+$var wire 1 P HEX2 [1] $end
+$var wire 1 Q HEX2 [0] $end
+$var wire 1 R HEX3 [6] $end
+$var wire 1 S HEX3 [5] $end
+$var wire 1 T HEX3 [4] $end
+$var wire 1 U HEX3 [3] $end
+$var wire 1 V HEX3 [2] $end
+$var wire 1 W HEX3 [1] $end
+$var wire 1 X HEX3 [0] $end
+$var wire 1 Y HEX4 [6] $end
+$var wire 1 Z HEX4 [5] $end
+$var wire 1 [ HEX4 [4] $end
+$var wire 1 \ HEX4 [3] $end
+$var wire 1 ] HEX4 [2] $end
+$var wire 1 ^ HEX4 [1] $end
+$var wire 1 _ HEX4 [0] $end
+$var wire 1 ` HEX5 [6] $end
+$var wire 1 a HEX5 [5] $end
+$var wire 1 b HEX5 [4] $end
+$var wire 1 c HEX5 [3] $end
+$var wire 1 d HEX5 [2] $end
+$var wire 1 e HEX5 [1] $end
+$var wire 1 f HEX5 [0] $end
+$var wire 1 g HEX6 [6] $end
+$var wire 1 h HEX6 [5] $end
+$var wire 1 i HEX6 [4] $end
+$var wire 1 j HEX6 [3] $end
+$var wire 1 k HEX6 [2] $end
+$var wire 1 l HEX6 [1] $end
+$var wire 1 m HEX6 [0] $end
+$var wire 1 n HEX7 [6] $end
+$var wire 1 o HEX7 [5] $end
+$var wire 1 p HEX7 [4] $end
+$var wire 1 q HEX7 [3] $end
+$var wire 1 r HEX7 [2] $end
+$var wire 1 s HEX7 [1] $end
+$var wire 1 t HEX7 [0] $end
+$var integer 32 u errors $end
+
+$scope function seg_of $end
+$var reg 7 v seg_of [6:0] $end
+$var reg 4 w x [3:0] $end
+$upscope $end
+
+$scope task check_hex4 $end
+$var reg 16 x exp_sw_hex [15:0] $end
+$var reg 1 y blank $end
+$upscope $end
+
+$scope module dut $end
+$var parameter 16 z STUDENT_ID $end
+$var wire 1 { CLOCK_50 $end
+$var wire 1 | KEY [3] $end
+$var wire 1 } KEY [2] $end
+$var wire 1 ~ KEY [1] $end
+$var wire 1 !! KEY [0] $end
+$var wire 1 "! SW [17] $end
+$var wire 1 #! SW [16] $end
+$var wire 1 $! SW [15] $end
+$var wire 1 %! SW [14] $end
+$var wire 1 &! SW [13] $end
+$var wire 1 '! SW [12] $end
+$var wire 1 (! SW [11] $end
+$var wire 1 )! SW [10] $end
+$var wire 1 *! SW [9] $end
+$var wire 1 +! SW [8] $end
+$var wire 1 ,! SW [7] $end
+$var wire 1 -! SW [6] $end
+$var wire 1 .! SW [5] $end
+$var wire 1 /! SW [4] $end
+$var wire 1 0! SW [3] $end
+$var wire 1 1! SW [2] $end
+$var wire 1 2! SW [1] $end
+$var wire 1 3! SW [0] $end
+$var wire 1 " LEDR [17] $end
+$var wire 1 # LEDR [16] $end
+$var wire 1 $ LEDR [15] $end
+$var wire 1 % LEDR [14] $end
+$var wire 1 & LEDR [13] $end
+$var wire 1 ' LEDR [12] $end
+$var wire 1 ( LEDR [11] $end
+$var wire 1 ) LEDR [10] $end
+$var wire 1 * LEDR [9] $end
+$var wire 1 + LEDR [8] $end
+$var wire 1 , LEDR [7] $end
+$var wire 1 - LEDR [6] $end
+$var wire 1 . LEDR [5] $end
+$var wire 1 / LEDR [4] $end
+$var wire 1 0 LEDR [3] $end
+$var wire 1 1 LEDR [2] $end
+$var wire 1 2 LEDR [1] $end
+$var wire 1 3 LEDR [0] $end
+$var wire 1 4 LEDG [8] $end
+$var wire 1 5 LEDG [7] $end
+$var wire 1 6 LEDG [6] $end
+$var wire 1 7 LEDG [5] $end
+$var wire 1 8 LEDG [4] $end
+$var wire 1 9 LEDG [3] $end
+$var wire 1 : LEDG [2] $end
+$var wire 1 ; LEDG [1] $end
+$var wire 1 < LEDG [0] $end
+$var wire 1 = HEX0 [6] $end
+$var wire 1 > HEX0 [5] $end
+$var wire 1 ? HEX0 [4] $end
+$var wire 1 @ HEX0 [3] $end
+$var wire 1 A HEX0 [2] $end
+$var wire 1 B HEX0 [1] $end
+$var wire 1 C HEX0 [0] $end
+$var wire 1 D HEX1 [6] $end
+$var wire 1 E HEX1 [5] $end
+$var wire 1 F HEX1 [4] $end
+$var wire 1 G HEX1 [3] $end
+$var wire 1 H HEX1 [2] $end
+$var wire 1 I HEX1 [1] $end
+$var wire 1 J HEX1 [0] $end
+$var wire 1 K HEX2 [6] $end
+$var wire 1 L HEX2 [5] $end
+$var wire 1 M HEX2 [4] $end
+$var wire 1 N HEX2 [3] $end
+$var wire 1 O HEX2 [2] $end
+$var wire 1 P HEX2 [1] $end
+$var wire 1 Q HEX2 [0] $end
+$var wire 1 R HEX3 [6] $end
+$var wire 1 S HEX3 [5] $end
+$var wire 1 T HEX3 [4] $end
+$var wire 1 U HEX3 [3] $end
+$var wire 1 V HEX3 [2] $end
+$var wire 1 W HEX3 [1] $end
+$var wire 1 X HEX3 [0] $end
+$var wire 1 Y HEX4 [6] $end
+$var wire 1 Z HEX4 [5] $end
+$var wire 1 [ HEX4 [4] $end
+$var wire 1 \ HEX4 [3] $end
+$var wire 1 ] HEX4 [2] $end
+$var wire 1 ^ HEX4 [1] $end
+$var wire 1 _ HEX4 [0] $end
+$var wire 1 ` HEX5 [6] $end
+$var wire 1 a HEX5 [5] $end
+$var wire 1 b HEX5 [4] $end
+$var wire 1 c HEX5 [3] $end
+$var wire 1 d HEX5 [2] $end
+$var wire 1 e HEX5 [1] $end
+$var wire 1 f HEX5 [0] $end
+$var wire 1 g HEX6 [6] $end
+$var wire 1 h HEX6 [5] $end
+$var wire 1 i HEX6 [4] $end
+$var wire 1 j HEX6 [3] $end
+$var wire 1 k HEX6 [2] $end
+$var wire 1 l HEX6 [1] $end
+$var wire 1 m HEX6 [0] $end
+$var wire 1 n HEX7 [6] $end
+$var wire 1 o HEX7 [5] $end
+$var wire 1 p HEX7 [4] $end
+$var wire 1 q HEX7 [3] $end
+$var wire 1 r HEX7 [2] $end
+$var wire 1 s HEX7 [1] $end
+$var wire 1 t HEX7 [0] $end
+$var wire 1 4! s0 [6] $end
+$var wire 1 5! s0 [5] $end
+$var wire 1 6! s0 [4] $end
+$var wire 1 7! s0 [3] $end
+$var wire 1 8! s0 [2] $end
+$var wire 1 9! s0 [1] $end
+$var wire 1 :! s0 [0] $end
+$var wire 1 ;! s1 [6] $end
+$var wire 1 <! s1 [5] $end
+$var wire 1 =! s1 [4] $end
+$var wire 1 >! s1 [3] $end
+$var wire 1 ?! s1 [2] $end
+$var wire 1 @! s1 [1] $end
+$var wire 1 A! s1 [0] $end
+$var wire 1 B! s2 [6] $end
+$var wire 1 C! s2 [5] $end
+$var wire 1 D! s2 [4] $end
+$var wire 1 E! s2 [3] $end
+$var wire 1 F! s2 [2] $end
+$var wire 1 G! s2 [1] $end
+$var wire 1 H! s2 [0] $end
+$var wire 1 I! s3 [6] $end
+$var wire 1 J! s3 [5] $end
+$var wire 1 K! s3 [4] $end
+$var wire 1 L! s3 [3] $end
+$var wire 1 M! s3 [2] $end
+$var wire 1 N! s3 [1] $end
+$var wire 1 O! s3 [0] $end
+
+$scope module h0 $end
+$var wire 1 0! hex [3] $end
+$var wire 1 1! hex [2] $end
+$var wire 1 2! hex [1] $end
+$var wire 1 3! hex [0] $end
+$var reg 7 P! seg [6:0] $end
+$upscope $end
+
+$scope module h1 $end
+$var wire 1 ,! hex [3] $end
+$var wire 1 -! hex [2] $end
+$var wire 1 .! hex [1] $end
+$var wire 1 /! hex [0] $end
+$var reg 7 Q! seg [6:0] $end
+$upscope $end
+
+$scope module h2 $end
+$var wire 1 (! hex [3] $end
+$var wire 1 )! hex [2] $end
+$var wire 1 *! hex [1] $end
+$var wire 1 +! hex [0] $end
+$var reg 7 R! seg [6:0] $end
+$upscope $end
+
+$scope module h3 $end
+$var wire 1 $! hex [3] $end
+$var wire 1 %! hex [2] $end
+$var wire 1 &! hex [1] $end
+$var wire 1 '! hex [0] $end
+$var reg 7 S! seg [6:0] $end
+$upscope $end
+
+$scope module h4 $end
+$var wire 1 T! hex [3] $end
+$var wire 1 U! hex [2] $end
+$var wire 1 V! hex [1] $end
+$var wire 1 W! hex [0] $end
+$var reg 7 X! seg [6:0] $end
+$upscope $end
+
+$scope module h5 $end
+$var wire 1 Y! hex [3] $end
+$var wire 1 Z! hex [2] $end
+$var wire 1 [! hex [1] $end
+$var wire 1 \! hex [0] $end
+$var reg 7 ]! seg [6:0] $end
+$upscope $end
+
+$scope module h6 $end
+$var wire 1 ^! hex [3] $end
+$var wire 1 _! hex [2] $end
+$var wire 1 `! hex [1] $end
+$var wire 1 a! hex [0] $end
+$var reg 7 b! seg [6:0] $end
+$upscope $end
+
+$scope module h7 $end
+$var wire 1 c! hex [3] $end
+$var wire 1 d! hex [2] $end
+$var wire 1 e! hex [1] $end
+$var wire 1 f! hex [0] $end
+$var reg 7 g! seg [6:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b0 !
+b1000000 P!
+b1000000 Q!
+b1000000 R!
+b1000000 S!
+b100100 X!
+b0 ]!
+b1000000 b!
+b100100 g!
+bx v
+bx w
+bx x
+xy
+b10000010000010 z
+b0 u
+03
+02
+01
+00
+0/
+0.
+0-
+0,
+0+
+0*
+0)
+0(
+0'
+0&
+0%
+0$
+0#
+0"
+0<
+0;
+0:
+09
+08
+07
+06
+05
+04
+0C
+0B
+0A
+0@
+0?
+0>
+1=
+0J
+0I
+0H
+0G
+0F
+0E
+1D
+0Q
+0P
+0O
+0N
+0M
+0L
+1K
+0X
+0W
+0V
+0U
+0T
+0S
+1R
+0_
+0^
+1]
+0\
+0[
+1Z
+0Y
+0f
+0e
+0d
+0c
+0b
+0a
+0`
+0m
+0l
+0k
+0j
+0i
+0h
+1g
+0t
+0s
+1r
+0q
+0p
+1o
+0n
+0:!
+09!
+08!
+07!
+06!
+05!
+14!
+0A!
+0@!
+0?!
+0>!
+0=!
+0<!
+1;!
+0H!
+0G!
+0F!
+0E!
+0D!
+0C!
+1B!
+0O!
+0N!
+0M!
+0L!
+0K!
+0J!
+1I!
+03!
+02!
+01!
+00!
+0/!
+0.!
+0-!
+0,!
+0+!
+0*!
+0)!
+0(!
+0'!
+0&!
+0%!
+0$!
+0#!
+0"!
+1!!
+1~
+1}
+1|
+0{
+0f!
+1e!
+0d!
+0c!
+0a!
+0`!
+0_!
+0^!
+0\!
+0[!
+0Z!
+1Y!
+0W!
+1V!
+0U!
+0T!
+$end
+#10000
+b0 x
+0y
+b10 w
+b100100 v
+b0 w
+b1000000 v
+b1000 w
+b0 v
+b10 w
+b100100 v
+b0 w
+b1000000 v
+b1001000110100 !
+11!
+1/!
+1.!
+1*!
+1'!
+11
+1/
+1.
+1*
+1'
+b1111001 S!
+b100100 R!
+b110000 Q!
+b11001 P!
+1:!
+17!
+16!
+04!
+1=!
+1<!
+0;!
+1F!
+1C!
+0B!
+1O!
+1L!
+1K!
+1J!
+1X
+1U
+1T
+1S
+1O
+1L
+0K
+1F
+1E
+0D
+1C
+1@
+1?
+0=
+#20000
+b1001000110100 x
+b10 w
+b100100 v
+b0 w
+b1000000 v
+b1000 w
+b0 v
+b10 w
+b100100 v
+b1 w
+b1111001 v
+b10 w
+b100100 v
+b11 w
+b110000 v
+b100 w
+b11001 v
+b1010101111001101 !
+13!
+10!
+0/!
+0.!
+1-!
+1,!
+1+!
+1(!
+0'!
+1&!
+1$!
+13
+10
+0/
+0.
+1-
+1,
+1+
+1(
+0'
+1&
+1$
+b1000 S!
+b11 R!
+b1000110 Q!
+b100001 P!
+07!
+06!
+15!
+1@!
+1?!
+0=!
+0<!
+1;!
+1H!
+1G!
+0F!
+0C!
+0O!
+0K!
+0J!
+0I!
+0X
+0T
+0S
+0R
+1Q
+1P
+0O
+0L
+1I
+1H
+0F
+0E
+1D
+0@
+0?
+1>
+#30000
+b1010101111001101 x
+b10 w
+b100100 v
+b0 w
+b1000000 v
+b1000 w
+b0 v
+b10 w
+b100100 v
+b1010 w
+b1000 v
+b1011 w
+b11 v
+b1100 w
+b1000110 v
+b1101 w
+b100001 v
+b111110010110 !
+03!
+12!
+00!
+1/!
+0-!
+1)!
+0&!
+0$!
+03
+12
+00
+1/
+0-
+1)
+0&
+0$
+b1000000 S!
+b1110 R!
+b10000 Q!
+b10 P!
+0:!
+19!
+05!
+0@!
+0?!
+1=!
+0;!
+0H!
+1F!
+1E!
+0L!
+1I!
+0U
+1R
+0Q
+1O
+1N
+0I
+0H
+1F
+0D
+0C
+1B
+0>
+#40000
+b111110010110 x
+b10 w
+b100100 v
+b0 w
+b1000000 v
+b1000 w
+b0 v
+b10 w
+b100100 v
+b0 w
+b1000000 v
+b1111 w
+b1110 v
+b1001 w
+b10000 v
+b110 w
+b10 v
+b101010101111001101 !
+13!
+02!
+10!
+0/!
+1-!
+0)!
+1&!
+1$!
+1"!
+1C
+1A
+1@
+1?
+1>
+1=
+1J
+1I
+1H
+1G
+1E
+1D
+1Q
+1M
+1L
+1K
+1X
+1W
+1V
+1U
+1T
+1S
+13
+02
+10
+0/
+1-
+0)
+1&
+1$
+1"
+b1000 S!
+b11 R!
+b1000110 Q!
+b100001 P!
+1:!
+09!
+15!
+1@!
+1?!
+0=!
+1;!
+1H!
+0F!
+0E!
+1L!
+0I!
+#50000
+b1010101111001101 x
+1y
+b10 w
+b100100 v
+b0 w
+b1000000 v
+b1000 w
+b0 v
+b10 w
+b100100 v
+b10000010000010 !
+03!
+12!
+01!
+00!
+0-!
+0+!
+0*!
+0(!
+0$!
+0"!
+0B
+0A
+0@
+0?
+0=
+0J
+0G
+0F
+0E
+0O
+0N
+0M
+0L
+0K
+0X
+0W
+0V
+0T
+0S
+0R
+03
+12
+01
+00
+0-
+0+
+0*
+0(
+0$
+0"
+b100100 S!
+b1000000 R!
+b0 Q!
+b100100 P!
+0:!
+18!
+0@!
+0?!
+0;!
+0H!
+0G!
+1B!
+1M!
+0L!
+1J!
+1V
+0U
+1S
+0Q
+0P
+1K
+0I
+0H
+0D
+0C
+1A
+#60000
+b10000010000010 x
+0y
+b0 w
+b1000000 v
+b1000 w
+b0 v
+b10 w
+b100100 v
+b0 w
+b1000000 v
+b1000 w
+b0 v
+b10 w
+b100100 v

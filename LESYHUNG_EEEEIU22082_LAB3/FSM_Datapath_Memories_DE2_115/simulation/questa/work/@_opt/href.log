@@ -1,0 +1,4 @@
+BEGIN 1:lab3_bonus_lock:fast:work
+    tries :  1:tb_lab3_bonus:fast:work
+    idx :  1:tb_lab3_bonus:fast:work
+END 

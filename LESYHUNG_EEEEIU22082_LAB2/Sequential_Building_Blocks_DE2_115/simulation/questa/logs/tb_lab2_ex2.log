@@ -1,0 +1,14 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/waveforms/tb_lab2_ex2.wlf work.tb_lab2_ex2 
+# Start time: 06:42:01 on Dec 31,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_lab2_ex2(fast)
+# Loading work.lab2_ex2(fast)
+# Loading work.alu4(fast)
+# Loading work.hex7seg(fast)
+# tb_lab2_ex2: all 12 DE2-115 board ALU rows verified, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex2.v(63)
+#    Time: 60 ns  Iteration: 0  Instance: /tb_lab2_ex2
+# Break in Module tb_lab2_ex2 at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex2.v line 63
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex2.v line 63

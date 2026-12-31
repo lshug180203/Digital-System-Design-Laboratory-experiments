@@ -1,0 +1,13 @@
+PASS Verilog module/endmodule balance across Quartus sources and EDA design/testbench files
+PASS all 6 experiment top-level modules present
+PASS QSF source paths exist and QSF targets EP4CE115F29C7
+PASS shared Verilog module names are unique in Quartus source tree
+PASS EDA Playground design/testbench pairs exist for Experiments 1–5; mixed/VHDL files present
+PASS Python reference check: all 16 seven-segment patterns are unique
+PASS Python reference check: 12 ALU test-table vectors match expected Y/NVCZ
+PASS Python reference check: LFSR sequence from seed 01 matches manual
+PASS Python reference check: Knight Rider one-hot bounce reverses at both endpoints
+
+HDL simulation: NOT RUN (Icarus/Questa/GHDL not installed in build environment).
+Quartus compilation: NOT RUN (Quartus not installed in build environment).
+DE2-115 programming / physical testing: NOT RUN.

@@ -1,0 +1,19 @@
+STATIC CHECKS: PASS (structural checks only; not a Quartus or HDL simulation result)
+
+PASS Experiment1_Synchronizer/Quartus: QPF=True, SDC=True, top=lab3_ex1, missing=0
+PASS Experiment2_Sequence_Detector/Quartus: QPF=True, SDC=True, top=lab3_ex2, missing=0
+PASS Experiment2_Sequence_Detector/Quartus_VHDL_Moore: QPF=True, SDC=True, top=lab3_ex2_vhd_top, missing=0
+PASS Experiment3_Traffic_Light/Quartus: QPF=True, SDC=True, top=lab3_ex3, missing=0
+PASS Experiment4_ROM_Scroller/Quartus: QPF=True, SDC=True, top=lab3_ex4, missing=0
+PASS Experiment5_RAM_Recorder/Quartus: QPF=True, SDC=True, top=lab3_ex5, missing=0
+PASS 30 Verilog files: module/endmodule counts balanced
+PASS 5 Verilog EDA Playground design/testbench pairs present
+PASS Experiment 2 VHDL Moore design/testbench present
+PASS reference model: 1011 overlap sequence gives 3 detections and history 10111011
+PASS reference model: message + 8 ID digits + 3 blanks = 28 ROM addresses
+PASS reference model: traffic-light cycle duration = 22 seconds
+PASS reference model: RAM capacity = 128 bits
+PASS Experiment 3: pending pedestrian request can shorten the next green phase at its start
+PASS Experiment 2 VHDL testbench uses a VHDL-93-compatible local integer array type
+
+NOT RUN: Icarus/Questa/GHDL simulations, Quartus compilation, SOF generation, and physical DE2-115 test.

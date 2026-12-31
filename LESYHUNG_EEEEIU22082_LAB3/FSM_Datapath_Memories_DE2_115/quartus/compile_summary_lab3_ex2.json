@@ -1,0 +1,697 @@
+{
+  "top": "lab3_ex2",
+  "compile": {
+    "status": "success",
+    "stage": "compile",
+    "project": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\lab3_de2_115.qpf",
+    "revision": "lab3_de2_115",
+    "quartus": {
+      "edition": "Lite",
+      "version": "24.1std.0",
+      "build": "1077"
+    },
+    "command": [
+      "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_sh.exe",
+      "--flow",
+      "compile",
+      "lab3_de2_115",
+      "-c",
+      "lab3_de2_115"
+    ],
+    "return_code": 0,
+    "duration_s": 24.37,
+    "process_error": null,
+    "quartus_reported": {
+      "summary_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.flow.rpt",
+      "status_text": "Successful - Thu Dec 31 00:59:14 2026",
+      "result_line": {
+        "outcome": "successful",
+        "errors": 0,
+        "warnings": 75
+      }
+    },
+    "error_count": 0,
+    "warning_count": 75,
+    "critical_warning_count": 0,
+    "errors": [],
+    "critical_warnings": [],
+    "warnings": [
+      {
+        "severity": "Warning",
+        "id": 18236,
+        "message": "Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.",
+        "file": null,
+        "line": null,
+        "count": 4
+      },
+      {
+        "severity": "Warning",
+        "id": 13024,
+        "message": "Output pins are stuck at VCC or GND",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[8]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[9]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[10]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[11]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[12]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[13]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[14]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[15]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[16]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[17]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[2]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 11",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 11,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[3]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 11",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 11,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[4]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 11",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 11,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[5]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 11",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 11,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[6]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 11",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 11,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[7]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 11",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 11,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[8]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 11",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 11,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX0[1]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX1[0]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX1[1]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX1[2]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX1[3]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX1[4]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX1[5]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX1[6]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX2[1]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX3[0]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX3[1]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v",
+        "line": 12,
+        "count": 1
+      }
+    ],
+    "messages_truncated": true,
+    "output_files": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.asm.rpt",
+        "bytes": 5448
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.fit.rpt",
+        "bytes": 336958
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.fit.smsg",
+        "bytes": 703
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.fit.summary",
+        "bytes": 629
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.flow.rpt",
+        "bytes": 7367
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.jditmp",
+        "bytes": 232
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.map.rpt",
+        "bytes": 49439
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.map.summary",
+        "bytes": 475
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.pin",
+        "bytes": 92378
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.sof",
+        "bytes": 3541751
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.sta.rpt",
+        "bytes": 346716
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.sta.summary",
+        "bytes": 969
+      }
+    ],
+    "report_locations": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.asm.rpt",
+        "bytes": 5448
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.fit.rpt",
+        "bytes": 336958
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.fit.smsg",
+        "bytes": 703
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.fit.summary",
+        "bytes": 629
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.flow.rpt",
+        "bytes": 7367
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.jdi",
+        "bytes": 232
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.map.rpt",
+        "bytes": 49439
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.map.summary",
+        "bytes": 475
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.pin",
+        "bytes": 92378
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.sof",
+        "bytes": 3541751
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.sta.rpt",
+        "bytes": 346716
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.sta.summary",
+        "bytes": 969
+      }
+    ],
+    "output_directory": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files",
+    "full_log_file": "C:\\Users\\ADMIN\\AppData\\Local\\quartus-fpga-assistant\\logs\\20261231-005917-quartus_compile-4608.log",
+    "stdout_tail": "port\r\nInfo (332146): Worst-case minimum pulse width slack is 9.689\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     9.689               0.000 CLOCK_50 \r\nInfo (332114): Report Metastability: Found 1 synchronizer chains.\r\n    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.\r\n    Info (332114): Number of Synchronizer Chains Found: 1\r\n    Info (332114): Shortest Synchronizer Chain: 2 Registers\r\n    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000\r\n    Info (332114): Worst Case Available Settling Time: 34.007 ns\r\nInfo: Analyzing Fast 1200mV 0C Model\r\nInfo (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.\r\nInfo (332146): Worst-case setup slack is 15.189\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):    15.189               0.000 CLOCK_50 \r\nInfo (332146): Worst-case hold slack is 0.182\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     0.182               0.000 CLOCK_50 \r\nInfo (332140): No Recovery paths to report\r\nInfo (332140): No Removal paths to report\r\nInfo (332146): Worst-case minimum pulse width slack is 9.265\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     9.265               0.000 CLOCK_50 \r\nInfo (332114): Report Metastability: Found 1 synchronizer chains.\r\n    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.\r\n    Info (332114): Number of Synchronizer Chains Found: 1\r\n    Info (332114): Shortest Synchronizer Chain: 2 Registers\r\n    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000\r\n    Info (332114): Worst Case Available Settling Time: 36.503 ns\r\nInfo (332102): Design is not fully constrained for setup requirements\r\nInfo (332102): Design is not fully constrained for hold requirements\r\nInfo: Quartus Prime Timing Analyzer was successful. 0 errors, 1 warning\r\n    Info: Peak virtual memory: 4992 megabytes\r\n    Info: Processing ended: Thu Dec 31 00:59:17 2026\r\n    Info: Elapsed time: 00:00:02\r\n    Info: Total CPU time (on all processors): 00:00:02\r\nInfo (293000): Quartus Prime Full Compilation was successful. 0 errors, 75 warnings\r\nInfo (23030): Evaluation of Tcl script c:/altera_lite/24.1std/quartus/common/tcl/internal/qsh_flow.tcl was successful\r\nInfo: Quartus Prime Shell was successful. 0 errors, 75 warnings\r\n    Info: Peak virtual memory: 4733 megabytes\r\n    Info: Processing ended: Thu Dec 31 00:59:17 2026\r\n    Info: Elapsed time: 00:00:24\r\n    Info: Total CPU time (on all processors): 00:00:01\r\n",
+    "stderr": "",
+    "resource_usage_after_fit": {
+      "Total logic elements": "53 / 114,480 ( < 1 % )",
+      "Total combinational functions": "45 / 114,480 ( < 1 % )",
+      "Dedicated logic registers": "28 / 114,480 ( < 1 % )",
+      "Total registers": "28",
+      "Total pins": "106 / 529 ( 20 % )",
+      "Total virtual pins": "0",
+      "Total memory bits": "0 / 3,981,312 ( 0 % )",
+      "Embedded Multiplier 9-bit elements": "0 / 532 ( 0 % )",
+      "Total PLLs": "0 / 4 ( 0 % )"
+    },
+    "timing_summary_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.sta.summary",
+    "next_steps": [
+      "quartus_timing for the timing report",
+      "quartus_read_reports for details",
+      "quartus_error_analyzer if status is 'failed'"
+    ]
+  },
+  "timing": {
+    "status": "success",
+    "stage": "sta",
+    "project": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\lab3_de2_115.qpf",
+    "revision": "lab3_de2_115",
+    "quartus": {
+      "edition": "Lite",
+      "version": "24.1std.0",
+      "build": "1077"
+    },
+    "command": [
+      "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_sta.exe",
+      "lab3_de2_115",
+      "--rev=lab3_de2_115"
+    ],
+    "return_code": 0,
+    "duration_s": 1.92,
+    "process_error": null,
+    "quartus_reported": {
+      "summary_file": null,
+      "status_text": null,
+      "result_line": {
+        "outcome": "successful",
+        "errors": 0,
+        "warnings": 1
+      }
+    },
+    "error_count": 0,
+    "warning_count": 1,
+    "critical_warning_count": 0,
+    "errors": [],
+    "critical_warnings": [],
+    "warnings": [
+      {
+        "severity": "Warning",
+        "id": 18236,
+        "message": "Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.",
+        "file": null,
+        "line": null,
+        "count": 1
+      }
+    ],
+    "messages_truncated": false,
+    "output_files": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.flow.rpt",
+        "bytes": 7626
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.sta.rpt",
+        "bytes": 347564
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.sta.summary",
+        "bytes": 969
+      }
+    ],
+    "report_locations": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.asm.rpt",
+        "bytes": 5448
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.fit.rpt",
+        "bytes": 336958
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.fit.smsg",
+        "bytes": 703
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.fit.summary",
+        "bytes": 629
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.flow.rpt",
+        "bytes": 7626
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.jdi",
+        "bytes": 232
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.map.rpt",
+        "bytes": 49439
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.map.summary",
+        "bytes": 475
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.pin",
+        "bytes": 92378
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.sof",
+        "bytes": 3541751
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.sta.rpt",
+        "bytes": 347564
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.sta.summary",
+        "bytes": 969
+      }
+    ],
+    "output_directory": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files",
+    "full_log_file": "C:\\Users\\ADMIN\\AppData\\Local\\quartus-fpga-assistant\\logs\\20261231-005919-quartus_sta-4608.log",
+    "stdout_tail": "NS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):    11.718               0.000 CLOCK_50 \r\nInfo (332146): Worst-case hold slack is 0.355\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     0.355               0.000 CLOCK_50 \r\nInfo (332140): No Recovery paths to report\r\nInfo (332140): No Removal paths to report\r\nInfo (332146): Worst-case minimum pulse width slack is 9.689\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     9.689               0.000 CLOCK_50 \r\nInfo (332114): Report Metastability: Found 1 synchronizer chains.\r\n    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.\r\n    Info (332114): Number of Synchronizer Chains Found: 1\r\n    Info (332114): Shortest Synchronizer Chain: 2 Registers\r\n    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000\r\n    Info (332114): Worst Case Available Settling Time: 34.007 ns\r\nInfo: Analyzing Fast 1200mV 0C Model\r\nInfo (332123): Deriving Clock Uncertainty. Please refer to report_sdc in the Timing Analyzer to see clock uncertainties.\r\nInfo (332146): Worst-case setup slack is 15.189\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):    15.189               0.000 CLOCK_50 \r\nInfo (332146): Worst-case hold slack is 0.182\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     0.182               0.000 CLOCK_50 \r\nInfo (332140): No Recovery paths to report\r\nInfo (332140): No Removal paths to report\r\nInfo (332146): Worst-case minimum pulse width slack is 9.265\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):     9.265               0.000 CLOCK_50 \r\nInfo (332114): Report Metastability: Found 1 synchronizer chains.\r\n    Info (332114): The design MTBF is not calculated because there are no specified synchronizers in the design.\r\n    Info (332114): Number of Synchronizer Chains Found: 1\r\n    Info (332114): Shortest Synchronizer Chain: 2 Registers\r\n    Info (332114): Fraction of Chains for which MTBFs Could Not be Calculated: 1.000\r\n    Info (332114): Worst Case Available Settling Time: 36.503 ns\r\nInfo (332102): Design is not fully constrained for setup requirements\r\nInfo (332102): Design is not fully constrained for hold requirements\r\nInfo: Quartus Prime Timing Analyzer was successful. 0 errors, 1 warning\r\n    Info: Peak virtual memory: 4872 megabytes\r\n    Info: Processing ended: Thu Dec 31 00:59:19 2026\r\n    Info: Elapsed time: 00:00:01\r\n    Info: Total CPU time (on all processors): 00:00:02\r\n",
+    "stderr": "",
+    "timing": {
+      "report_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.sta.rpt",
+      "summary_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\output_files\\lab3_de2_115.sta.summary",
+      "clocks": [
+        {
+          "Clock Name": "CLOCK_50",
+          "Type": "Base",
+          "Period": "20.000",
+          "Frequency": "50.0 MHz",
+          "Rise": "0.000",
+          "Fall": "10.000",
+          "Duty Cycle": "",
+          "Divide by": "",
+          "Multiply by": "",
+          "Phase": "",
+          "Offset": "",
+          "Edge List": "",
+          "Edge Shift": "",
+          "Inverted": "",
+          "Master": "",
+          "Source": "",
+          "Targets": "{ CLOCK_50 }"
+        }
+      ],
+      "fmax": [
+        {
+          "model": "Slow 1200mV 85C",
+          "fmax_mhz": 112.68,
+          "restricted_fmax_mhz": 112.68,
+          "clock": "CLOCK_50",
+          "note": ""
+        },
+        {
+          "model": "Slow 1200mV 0C",
+          "fmax_mhz": 120.74,
+          "restricted_fmax_mhz": 120.74,
+          "clock": "CLOCK_50",
+          "note": ""
+        }
+      ],
+      "slack_summary": [
+        {
+          "type": "Slow 1200mV 85C Model Setup 'CLOCK_50'",
+          "slack_ns": 11.125,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 85C",
+          "analysis": "Setup",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 85C Model Hold 'CLOCK_50'",
+          "slack_ns": 0.402,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 85C",
+          "analysis": "Hold",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 85C Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 9.681,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 85C",
+          "analysis": "Minimum Pulse Width",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 0C Model Setup 'CLOCK_50'",
+          "slack_ns": 11.718,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 0C",
+          "analysis": "Setup",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 0C Model Hold 'CLOCK_50'",
+          "slack_ns": 0.355,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 0C",
+          "analysis": "Hold",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 9.689,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 0C",
+          "analysis": "Minimum Pulse Width",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Fast 1200mV 0C Model Setup 'CLOCK_50'",
+          "slack_ns": 15.189,
+          "tns_ns": 0.0,
+          "model": "Fast 1200mV 0C",
+          "analysis": "Setup",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Fast 1200mV 0C Model Hold 'CLOCK_50'",
+          "slack_ns": 0.182,
+          "tns_ns": 0.0,
+          "model": "Fast 1200mV 0C",
+          "analysis": "Hold",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Fast 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 9.265,
+          "tns_ns": 0.0,
+          "model": "Fast 1200mV 0C",
+          "analysis": "Minimum Pulse Width",
+          "clock": "CLOCK_50"
+        }
+      ],
+      "worst_setup_slack_ns": 11.125,
+      "worst_hold_slack_ns": 0.182,
+      "timing_met": true,
+      "unconstrained_paths": [
+        [
+          "Illegal Clocks",
+          "0",
+          "0"
+        ],
+        [
+          "Unconstrained Clocks",
+          "0",
+          "0"
+        ],
+        [
+          "Unconstrained Input Ports",
+          "3",
+          "3"
+        ],
+        [
+          "Unconstrained Input Port Paths",
+          "48",
+          "48"
+        ],
+        [
+          "Unconstrained Output Ports",
+          "36",
+          "36"
+        ],
+        [
+          "Unconstrained Output Port Paths",
+          "101",
+          "101"
+        ]
+      ],
+      "worst_paths": [],
+      "explanations": [
+        "Unconstrained Input Ports: 3 (setup) / 3 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "Unconstrained Input Port Paths: 48 (setup) / 48 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "Unconstrained Output Ports: 36 (setup) / 36 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "Unconstrained Output Port Paths: 101 (setup) / 101 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "No negative slack reported in the Quartus summaries for the analysed models."
+      ]
+    }
+  },
+  "map_highlights": {
+    "latch_messages": [],
+    "fsm_tables": [
+      "; State Machine - |lab3_ex2|seq1011_mealy:u_mealy|st ;\n+-------+-------+-------+-------+--------------------+\n; Name  ; st.S3 ; st.S2 ; st.S1 ; st.S0              ;\n+-------+-------+-------+-------+--------------------+\n; st.S0 ; 0     ; 0     ; 0     ; 0                  ;\n; st.S1 ; 0     ; 0     ; 1     ; 1                  ;\n; st.S2 ; 0     ; 1     ; 0     ; 1                  ;\n; st.S3 ; 1     ; 0     ; 0     ; 1                  ;\n+-------+-------+-------+-------+--------------------+\n\n\nEncoding Type:  One-Hot\n+----------------------------------------------------+\n; State Machine - |lab3_ex2|seq1011_moore:u_moore|st ;\n+-------+-------+-------+-------+-------+------------+\n; Name  ; st.S3 ; st.S2 ; st.S1 ; st.S0 ; st.S4      ;\n+-------+-------+-------+-------+-------+------------+\n; st.S0 ; 0     ; 0     ; 0     ; 0     ; 0          ;\n; st.S1 ; 0     ; 0     ; 1     ; 1     ; 0          ;\n; st.S2 ; 0     ; 1     ; 0     ; 1     ; 0          ;\n; st.S3 ; 1     ; 0     ; 0     ; 1     ; 0          ;\n; st.S4 ; 0     ; 0     ; 0     ; 1     ; 1          ;\n+-------+-------+-------+-------+-------+------------+\n\n\n+------------------------------------------------------------+"
+    ],
+    "ram_tables": []
+  },
+  "sof_file": "c:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB3\\FSM_Datapath_Memories_DE2_115\\quartus\\bitstreams\\lab3_ex2.sof"
+}

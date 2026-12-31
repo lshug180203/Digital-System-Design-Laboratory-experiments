@@ -1,0 +1,18 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/waveforms/tb_lab3_ex4.wlf work.tb_lab3_ex4 
+# Start time: 06:42:44 on Dec 31,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_lab3_ex4(fast)
+# Loading work.lab3_ex4(fast)
+# Loading work.tick_gen(fast)
+# Loading work.tick_gen(fast__1)
+# Loading work.tick_gen(fast__2)
+# Loading work.tick_gen(fast__3)
+# Loading work.scroller(fast)
+# Loading work.msg_rom(fast)
+# tb_lab3_ex4: HELLO + Student ID 00022082 + pause/resume + wrap verified, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex4.v(59)
+#    Time: 5090 ns  Iteration: 0  Instance: /tb_lab3_ex4
+# Break in Module tb_lab3_ex4 at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex4.v line 59
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex4.v line 59

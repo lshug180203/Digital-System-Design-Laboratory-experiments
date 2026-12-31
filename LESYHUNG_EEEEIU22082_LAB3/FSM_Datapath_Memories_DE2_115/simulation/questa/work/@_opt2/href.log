@@ -1,0 +1,6 @@
+BEGIN 1:lab3_ex5:fast:work
+    addr :  1:tb_lab3_ex5:fast:work
+    q :  1:tb_lab3_ex5:fast:work
+    len :  1:tb_lab3_ex5:fast:work
+    st :  1:tb_lab3_ex5:fast:work
+END 

@@ -1,0 +1,23 @@
+Knight Rider shift register and 8-bit LFSR
+
+QUARTUS PROJECT: lab2_ex5.qpf
+TOP-LEVEL ENTITY: lab2_ex5
+DEVICE: EP4CE115F29C7 (Cyclone IV E)
+
+HOW TO RUN
+1. Open lab2_ex5.qpf in Quartus II 13.1.
+2. The top-level entity is already set to lab2_ex5. Do not change it.
+3. Choose Processing -> Start Compilation.
+4. If compilation succeeds, the output SOF will be in output_files/lab2_ex5.sof.
+5. Open Tools -> Programmer, select USB-Blaster, choose the SOF, tick Program/Configure, then Start.
+
+SOURCE FILES INCLUDED IN THIS FOLDER
+  - lab2_ex5.v (VERILOG_FILE)
+  - hex7seg.v (VERILOG_FILE)
+  - tick_gen.v (VERILOG_FILE)
+
+IMPORTANT
+- All source files required by this experiment are copied into this folder. The QSF uses local filenames; it does not depend on the shared src folder.
+- The project targets DE2-115, Cyclone IV E EP4CE115F29C7.
+- KEY/SW/HEX I/O standards may depend on board jumper/bank voltage settings. Verify JP6/JP7 and the board configuration before final hardware programming.
+- Compilation and physical board programming have not been performed in this packaging environment.

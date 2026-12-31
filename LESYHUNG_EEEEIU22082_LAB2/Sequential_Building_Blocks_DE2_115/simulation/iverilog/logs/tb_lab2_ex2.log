@@ -1,0 +1,7 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+VCD info: dumpfile lab2_ex2.vcd opened for output.
+tb_lab2_ex2: all 12 DE2-115 board ALU rows verified, 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\tb\tb_lab2_ex2.v:63: $finish called at 60000 (1ps)
+

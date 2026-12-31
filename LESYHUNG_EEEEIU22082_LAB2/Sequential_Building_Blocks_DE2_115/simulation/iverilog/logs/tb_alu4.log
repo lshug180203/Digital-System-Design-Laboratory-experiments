@@ -1,0 +1,7 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+VCD info: dumpfile alu4.vcd opened for output.
+alu4: 2060 tests (12 manual + 2048 exhaustive), 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\tb\tb_alu4.v:88: $finish called at 2108000 (1ps)
+

@@ -1,0 +1,13 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/waveforms/tb_bcd_counter_vhd.wlf work.tb_bcd_counter_vhd 
+# Start time: 06:41:56 on Dec 31,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.tb_bcd_counter_vhd(sim)#1
+# Loading work.bcd_counter_vhd(rtl)#1
+# ** Note: bcd_counter_vhd: 0 errors -> PASS
+#    Time: 146 ns  Iteration: 0  Instance: /tb_bcd_counter_vhd

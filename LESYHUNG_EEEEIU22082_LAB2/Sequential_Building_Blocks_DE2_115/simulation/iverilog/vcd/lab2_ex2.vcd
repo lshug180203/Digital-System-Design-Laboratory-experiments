@@ -1,0 +1,509 @@
+$date
+	Thu Dec 31 06:41:41 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_lab2_ex2 $end
+$var wire 7 ! HEX1 [6:0] $end
+$var wire 7 " HEX3 [6:0] $end
+$var wire 7 # HEX5 [6:0] $end
+$var wire 7 $ HEX7 [6:0] $end
+$var wire 18 % LEDR [17:0] $end
+$var wire 9 & LEDG [8:0] $end
+$var wire 7 ' HEX6 [6:0] $end
+$var wire 7 ( HEX4 [6:0] $end
+$var wire 7 ) HEX2 [6:0] $end
+$var wire 7 * HEX0 [6:0] $end
+$var reg 18 + SW [17:0] $end
+$var integer 32 , errors [31:0] $end
+$scope function seg_of $end
+$var reg 4 - x [3:0] $end
+$upscope $end
+$scope module dut $end
+$var wire 1 . CLOCK_50 $end
+$var wire 7 / HEX1 [6:0] $end
+$var wire 7 0 HEX3 [6:0] $end
+$var wire 7 1 HEX5 [6:0] $end
+$var wire 7 2 HEX7 [6:0] $end
+$var wire 4 3 KEY [3:0] $end
+$var wire 18 4 SW [17:0] $end
+$var wire 1 5 z $end
+$var wire 4 6 y [3:0] $end
+$var wire 1 7 v $end
+$var wire 3 8 op [2:0] $end
+$var wire 1 9 n $end
+$var wire 1 : c $end
+$var wire 4 ; b [3:0] $end
+$var wire 4 < a [3:0] $end
+$var wire 18 = LEDR [17:0] $end
+$var wire 9 > LEDG [8:0] $end
+$var wire 7 ? HEX6 [6:0] $end
+$var wire 7 @ HEX4 [6:0] $end
+$var wire 7 A HEX2 [6:0] $end
+$var wire 7 B HEX0 [6:0] $end
+$scope module h0 $end
+$var wire 4 C hex [3:0] $end
+$var reg 7 D seg [6:0] $end
+$upscope $end
+$scope module h2 $end
+$var wire 4 E hex [3:0] $end
+$var reg 7 F seg [6:0] $end
+$upscope $end
+$scope module h4 $end
+$var wire 4 G hex [3:0] $end
+$var reg 7 H seg [6:0] $end
+$upscope $end
+$scope module h6 $end
+$var wire 4 I hex [3:0] $end
+$var reg 7 J seg [6:0] $end
+$upscope $end
+$scope module u_alu $end
+$var wire 4 K a [3:0] $end
+$var wire 4 L b [3:0] $end
+$var wire 3 M op [2:0] $end
+$var wire 1 5 z $end
+$var wire 1 9 n $end
+$var reg 1 : c $end
+$var reg 5 N t [4:0] $end
+$var reg 1 7 v $end
+$var reg 4 O y [3:0] $end
+$upscope $end
+$upscope $end
+$scope task check_board $end
+$var reg 4 P aa [3:0] $end
+$var reg 4 Q bb [3:0] $end
+$var reg 4 R enf [3:0] $end
+$var reg 4 S ey [3:0] $end
+$var reg 3 T oo [2:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 T
+b111 S
+b0 R
+b100 Q
+b11 P
+b111 O
+b111 N
+b0 M
+b100 L
+b11 K
+b110000 J
+b11 I
+b11001 H
+b100 G
+b1000000 F
+b0 E
+b1111000 D
+b111 C
+b1111000 B
+b1000000 A
+b11001 @
+b110000 ?
+b0 >
+b1000011 =
+b11 <
+b100 ;
+0:
+09
+b0 8
+07
+b111 6
+05
+b1000011 4
+b1111 3
+b1111111 2
+b1111111 1
+b1111111 0
+b1111111 /
+0.
+bx -
+b0 ,
+b1000011 +
+b1111000 *
+b1000000 )
+b11001 (
+b110000 '
+b0 &
+b1000011 %
+b1111111 $
+b1111111 #
+b1111111 "
+b1111111 !
+$end
+#5000
+19
+b0 *
+b0 B
+b0 D
+b1111000 '
+b1111000 ?
+b1111000 J
+b1111001 (
+b1111001 @
+b1111001 H
+17
+b1100 &
+b1100 >
+05
+b1000 6
+b1000 C
+b1000 O
+b1000 N
+b111 <
+b111 I
+b111 K
+b1 ;
+b1 G
+b1 L
+b10111 %
+b10111 =
+b10111 +
+b10111 4
+b1100 R
+b1000 S
+b1 Q
+b111 P
+b111 -
+#10000
+09
+b1111001 *
+b1111001 B
+b1111001 D
+b10000 '
+b10000 ?
+b10000 J
+b0 (
+b0 @
+b0 H
+1:
+17
+b110 &
+b110 >
+05
+b1 6
+b1 C
+b1 O
+b10001 N
+b1001 <
+b1001 I
+b1001 K
+b1000 ;
+b1000 G
+b1000 L
+b10001001 %
+b10001001 =
+b10001001 +
+b10001001 4
+b110 R
+b1 S
+b1000 Q
+b1001 P
+b1000 -
+#15000
+b1000000 *
+b1000000 B
+b1000000 D
+b10 '
+b10 ?
+b10 J
+b10 (
+b10 @
+b10 H
+b1111001 )
+b1111001 A
+b1111001 F
+07
+1:
+b11 &
+b11 >
+15
+b0 6
+b0 C
+b0 O
+b10000 N
+b110 <
+b110 I
+b110 K
+b110 ;
+b110 G
+b110 L
+b1 E
+b1 8
+b1 M
+b101100110 %
+b101100110 =
+b101100110 +
+b101100110 4
+b11 R
+b0 S
+b1 T
+b110 Q
+b110 P
+b1 -
+#20000
+19
+b110 *
+b110 B
+b110 D
+b110000 '
+b110000 ?
+b110000 J
+b10010 (
+b10010 @
+b10010 H
+05
+b1110 6
+b1110 C
+b1110 O
+b1000 &
+b1000 >
+0:
+b1110 N
+b11 <
+b11 I
+b11 K
+b101 ;
+b101 G
+b101 L
+b101010011 %
+b101010011 =
+b101010011 +
+b101010011 4
+b1000 R
+b1110 S
+b101 Q
+b11 P
+b0 -
+#25000
+09
+b1111000 *
+b1111000 B
+b1111000 D
+b0 '
+b0 ?
+b0 J
+b1111001 (
+b1111001 @
+b1111001 H
+17
+1:
+b110 &
+b110 >
+05
+b111 6
+b111 C
+b111 O
+b10111 N
+b1000 <
+b1000 I
+b1000 K
+b1 ;
+b1 G
+b1 L
+b100011000 %
+b100011000 =
+b100011000 +
+b100011000 4
+b110 R
+b111 S
+b1 Q
+b1000 P
+b1110 -
+#30000
+19
+b0 *
+b0 B
+b0 D
+b1000110 '
+b1000110 ?
+b1000110 J
+b1000 (
+b1000 @
+b1000 H
+b100100 )
+b100100 A
+b100100 F
+07
+0:
+b1000 &
+b1000 >
+05
+b1000 6
+b1000 C
+b1000 O
+b0 N
+b1100 <
+b1100 I
+b1100 K
+b1010 ;
+b1010 G
+b1010 L
+b10 E
+b10 8
+b10 M
+b1010101100 %
+b1010101100 =
+b1010101100 +
+b1010101100 4
+b1000 R
+b1000 S
+b10 T
+b1010 Q
+b1100 P
+b111 -
+#35000
+b110 *
+b110 B
+b110 D
+b110000 )
+b110000 A
+b110000 F
+b1000 &
+b1000 >
+05
+b1110 6
+b1110 C
+b1110 O
+b11 E
+b11 8
+b11 M
+b1110101100 %
+b1110101100 =
+b1110101100 +
+b1110101100 4
+b1110 S
+b11 T
+b1000 -
+#40000
+09
+b10 *
+b10 B
+b10 D
+b11001 )
+b11001 A
+b11001 F
+b0 &
+b0 >
+05
+b110 6
+b110 C
+b110 O
+b100 E
+b100 8
+b100 M
+b10010101100 %
+b10010101100 =
+b10010101100 +
+b10010101100 4
+b0 R
+b110 S
+b100 T
+b1110 -
+#45000
+19
+b1000 *
+b1000 B
+b1000 D
+b10010 '
+b10010 ?
+b10010 J
+b1000000 (
+b1000000 @
+b1000000 H
+b10010 )
+b10010 A
+b10010 F
+b1000 &
+b1000 >
+05
+b1010 6
+b1010 C
+b1010 O
+b101 <
+b101 I
+b101 K
+b0 ;
+b0 G
+b0 L
+b101 E
+b101 8
+b101 M
+b10100000101 %
+b10100000101 =
+b10100000101 +
+b10100000101 4
+b1000 R
+b1010 S
+b101 T
+b0 Q
+b101 P
+b110 -
+#50000
+09
+b100100 *
+b100100 B
+b100100 D
+b10000 '
+b10000 ?
+b10000 J
+b10 )
+b10 A
+b10 F
+1:
+b10 &
+b10 >
+05
+b10 6
+b10 C
+b10 O
+b1001 <
+b1001 I
+b1001 K
+b110 E
+b110 8
+b110 M
+b11000001001 %
+b11000001001 =
+b11000001001 +
+b11000001001 4
+b10 R
+b10 S
+b110 T
+b1001 P
+b1010 -
+#55000
+b11001 *
+b11001 B
+b11001 D
+b1111000 )
+b1111000 A
+b1111000 F
+1:
+b10 &
+b10 >
+05
+b100 6
+b100 C
+b100 O
+b111 E
+b111 8
+b111 M
+b11100001001 %
+b11100001001 =
+b11100001001 +
+b11100001001 4
+b100 S
+b111 T
+b10 -
+#60000
+b100 -

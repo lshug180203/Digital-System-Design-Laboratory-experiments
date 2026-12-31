@@ -1,0 +1,12 @@
+QUARTUS PROJECTS - DSD LAB 2
+
+Each experiment is now a separate, self-contained Quartus project. Open the QPF inside the matching folder, then choose Processing -> Start Compilation. You do not need to change Top-Level Entity.
+
+1. Experiment1_7Segment/lab2_ex1.qpf
+2. Experiment2_ALU/lab2_ex2.qpf
+3. Experiment3_Storage/lab2_ex3.qpf
+4. Experiment4_Stopwatch/lab2_ex4.qpf
+5. Experiment5_Shift_LFSR/lab2_ex5.qpf
+6. Experiment6_Mixed_VHDL/lab2_ex6.qpf
+
+Every folder contains only the Verilog/VHDL source files needed by that experiment plus its QPF/QSF/SDC.

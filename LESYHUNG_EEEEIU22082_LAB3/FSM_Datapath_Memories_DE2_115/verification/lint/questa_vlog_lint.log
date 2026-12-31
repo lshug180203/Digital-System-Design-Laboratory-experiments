@@ -1,0 +1,49 @@
+$ vcom -2008 seq1011_moore_vhd.vhd (rc=0)
+Questa Intel Starter FPGA Edition-64 vcom 2024.3 Compiler 2024.09 Sep 10 2024
+Start time: 00:54:38 on Dec 31,2026
+vcom -work C:\Users\ADMIN\AppData\Local\Temp\tmp6jlh8hox\work -2008 c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\src/seq1011_moore_vhd.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity seq1011_moore_vhd
+-- Compiling architecture rtl of seq1011_moore_vhd
+End time: 00:54:38 on Dec 31,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+$ vlog -lint -pedanticerrors (rc=0)
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+Start time: 00:54:39 on Dec 31,2026
+vlog -work C:\Users\ADMIN\AppData\Local\Temp\tmp6jlh8hox\work -lint -pedanticerrors c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\src/hex7seg.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\src/tick_gen.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\src/key_pulse.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\src/seq1011_moore.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\src/seq1011_mealy.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\src/tl_timer.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\src/tl_fsm.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\src/msg_rom.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\src/scroller.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\src/ram16x8.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\src/recorder.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\src/sw_debounce.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\src/combo_lock.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\fpga/lab3_ex1.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\fpga/lab3_ex2.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\fpga/lab3_ex2_vhd_top.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\fpga/lab3_ex3.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\fpga/lab3_ex4.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\fpga/lab3_ex5.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\fpga/lab3_bonus_lock.v 
+-- Compiling module hex7seg
+-- Compiling module tick_gen
+-- Compiling module key_pulse
+-- Compiling module seq1011_moore
+-- Compiling module seq1011_mealy
+-- Compiling module tl_timer
+-- Compiling module tl_fsm
+-- Compiling module msg_rom
+-- Compiling module scroller
+-- Compiling module ram16x8
+-- Compiling module recorder
+-- Compiling module sw_debounce
+-- Compiling module combo_lock
+-- Compiling module lab3_ex1
+-- Compiling module lab3_ex2
+-- Compiling module lab3_ex2_vhd_top
+-- Compiling module lab3_ex3
+-- Compiling module lab3_ex4
+-- Compiling module lab3_ex5
+-- Compiling module lab3_bonus_lock
+
+Top level modules:
+	lab3_ex1
+	lab3_ex2
+	lab3_ex2_vhd_top
+	lab3_ex3
+	lab3_ex4
+	lab3_ex5
+	lab3_bonus_lock
+End time: 00:54:39 on Dec 31,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+

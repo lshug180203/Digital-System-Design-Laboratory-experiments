@@ -1,0 +1,7 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+VCD info: dumpfile lab3_ex2.vcd opened for output.
+tb_lab3_ex2: 11-bit manual sequence, 3 hits, history=10111011 verified, 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\tb\tb_lab3_ex2.v:60: $finish called at 2140000 (1ps)
+

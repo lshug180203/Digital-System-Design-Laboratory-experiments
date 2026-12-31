@@ -1,0 +1,7 @@
+=== bug5_kr_lost_bit (src/knight_rider.v) COMPILE rc=0 ===
+
+=== RUN rc=0 ===
+VCD info: dumpfile shift_lfsr.vcd opened for output.
+shift_lfsr: 255-state LFSR & one-hot Knight Rider verified, 251 errors -> FAIL
+c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\tb/tb_shift_lfsr.v:82: $finish called at 2696000 (1ps)
+

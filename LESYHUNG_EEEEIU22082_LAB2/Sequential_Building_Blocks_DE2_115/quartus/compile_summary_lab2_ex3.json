@@ -1,0 +1,655 @@
+{
+  "top": "lab2_ex3",
+  "compile": {
+    "status": "success",
+    "stage": "compile",
+    "project": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\lab2_de2_115.qpf",
+    "revision": "lab2_de2_115",
+    "quartus": {
+      "edition": "Lite",
+      "version": "24.1std.0",
+      "build": "1077"
+    },
+    "command": [
+      "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_sh.exe",
+      "--flow",
+      "compile",
+      "lab2_de2_115",
+      "-c",
+      "lab2_de2_115"
+    ],
+    "return_code": 0,
+    "duration_s": 24.92,
+    "process_error": null,
+    "quartus_reported": {
+      "summary_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.flow.rpt",
+      "status_text": "Successful - Thu Dec 31 00:56:33 2026",
+      "result_line": {
+        "outcome": "successful",
+        "errors": 0,
+        "warnings": 86
+      }
+    },
+    "error_count": 0,
+    "warning_count": 86,
+    "critical_warning_count": 0,
+    "errors": [],
+    "critical_warnings": [],
+    "warnings": [
+      {
+        "severity": "Warning",
+        "id": 18236,
+        "message": "Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.",
+        "file": null,
+        "line": null,
+        "count": 4
+      },
+      {
+        "severity": "Warning",
+        "id": 10240,
+        "message": "Verilog HDL Always Construct warning at d_latch.v(9): inferring latch(es) for variable \"q\", which holds its previous value in one or more paths through the always construct File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/d_latch.v Line: 9",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/d_latch.v",
+        "line": 9,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13024,
+        "message": "Output pins are stuck at VCC or GND",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[3]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[4]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[5]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[6]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[7]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[8]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDR[9]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 10",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 10,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[1]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 11",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 11,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[2]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 11",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 11,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[3]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 11",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 11,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[4]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 11",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 11,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[5]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 11",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 11,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[6]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 11",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 11,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"LEDG[7]\" is stuck at GND File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 11",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 11,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX2[0]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX2[1]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX2[2]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX2[3]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX2[4]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX2[5]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX2[6]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX3[0]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX3[1]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX3[2]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX3[3]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX3[4]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 12,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 13410,
+        "message": "Pin \"HEX3[5]\" is stuck at VCC File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 12",
+        "file": "C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v",
+        "line": 12,
+        "count": 1
+      }
+    ],
+    "messages_truncated": true,
+    "output_files": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.asm.rpt",
+        "bytes": 5528
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.fit.rpt",
+        "bytes": 335919
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.fit.smsg",
+        "bytes": 703
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.fit.summary",
+        "bytes": 629
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.flow.rpt",
+        "bytes": 7367
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.jditmp",
+        "bytes": 232
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.map.rpt",
+        "bytes": 46862
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.map.summary",
+        "bytes": 475
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.pin",
+        "bytes": 92378
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.sof",
+        "bytes": 3541751
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.sta.rpt",
+        "bytes": 250746
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.sta.summary",
+        "bytes": 496
+      }
+    ],
+    "report_locations": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.asm.rpt",
+        "bytes": 5528
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.fit.rpt",
+        "bytes": 335919
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.fit.smsg",
+        "bytes": 703
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.fit.summary",
+        "bytes": 629
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.flow.rpt",
+        "bytes": 7367
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.jdi",
+        "bytes": 232
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.map.rpt",
+        "bytes": 46862
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.map.summary",
+        "bytes": 475
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.pin",
+        "bytes": 92378
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.sof",
+        "bytes": 3541751
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.sta.rpt",
+        "bytes": 250746
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.sta.summary",
+        "bytes": 496
+      }
+    ],
+    "output_directory": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files",
+    "full_log_file": "C:\\Users\\ADMIN\\AppData\\Local\\quartus-fpga-assistant\\logs\\20261231-005637-quartus_compile-4608.log",
+    "stdout_tail": "====== =====================\r\n    Info (332119):    16.000               0.000 CLOCK_50 \r\nInfo: Analyzing Slow 1200mV 0C Model\r\nInfo (334003): Started post-fitting delay annotation\r\nInfo (334004): Delay annotation completed successfully\r\nWarning (332060): Node: KEY[0] was determined to be a clock but was found without an associated clock assignment.\r\n    Info (13166): Register dff_async:u_async|q is being clocked by KEY[0]\r\nWarning (332060): Node: SW[1] was determined to be a clock but was found without an associated clock assignment.\r\n    Info (13166): Latch d_latch:u_lat|q is being clocked by SW[1]\r\nInfo (332154): The derive_clock_uncertainty command did not apply clock uncertainty to any clock-to-clock transfers.\r\nInfo (332140): No fmax paths to report\r\nInfo (332140): No Setup paths to report\r\nInfo (332140): No Hold paths to report\r\nInfo (332140): No Recovery paths to report\r\nInfo (332140): No Removal paths to report\r\nInfo (332146): Worst-case minimum pulse width slack is 16.000\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):    16.000               0.000 CLOCK_50 \r\nInfo: Analyzing Fast 1200mV 0C Model\r\nWarning (332060): Node: KEY[0] was determined to be a clock but was found without an associated clock assignment.\r\n    Info (13166): Register dff_async:u_async|q is being clocked by KEY[0]\r\nWarning (332060): Node: SW[1] was determined to be a clock but was found without an associated clock assignment.\r\n    Info (13166): Latch d_latch:u_lat|q is being clocked by SW[1]\r\nInfo (332154): The derive_clock_uncertainty command did not apply clock uncertainty to any clock-to-clock transfers.\r\nInfo (332140): No Setup paths to report\r\nInfo (332140): No Hold paths to report\r\nInfo (332140): No Recovery paths to report\r\nInfo (332140): No Removal paths to report\r\nInfo (332146): Worst-case minimum pulse width slack is 16.000\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):    16.000               0.000 CLOCK_50 \r\nInfo (332102): Design is not fully constrained for setup requirements\r\nInfo (332102): Design is not fully constrained for hold requirements\r\nInfo: Quartus Prime Timing Analyzer was successful. 0 errors, 8 warnings\r\n    Info: Peak virtual memory: 4992 megabytes\r\n    Info: Processing ended: Thu Dec 31 00:56:36 2026\r\n    Info: Elapsed time: 00:00:02\r\n    Info: Total CPU time (on all processors): 00:00:02\r\nInfo (293000): Quartus Prime Full Compilation was successful. 0 errors, 86 warnings\r\nInfo (23030): Evaluation of Tcl script c:/altera_lite/24.1std/quartus/common/tcl/internal/qsh_flow.tcl was successful\r\nInfo: Quartus Prime Shell was successful. 0 errors, 86 warnings\r\n    Info: Peak virtual memory: 4733 megabytes\r\n    Info: Processing ended: Thu Dec 31 00:56:37 2026\r\n    Info: Elapsed time: 00:00:25\r\n    Info: Total CPU time (on all processors): 00:00:01\r\n",
+    "stderr": "",
+    "resource_usage_after_fit": {
+      "Total logic elements": "17 / 114,480 ( < 1 % )",
+      "Total combinational functions": "16 / 114,480 ( < 1 % )",
+      "Dedicated logic registers": "10 / 114,480 ( < 1 % )",
+      "Total registers": "10",
+      "Total pins": "106 / 529 ( 20 % )",
+      "Total virtual pins": "0",
+      "Total memory bits": "0 / 3,981,312 ( 0 % )",
+      "Embedded Multiplier 9-bit elements": "0 / 532 ( 0 % )",
+      "Total PLLs": "0 / 4 ( 0 % )"
+    },
+    "timing_summary_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.sta.summary",
+    "next_steps": [
+      "quartus_timing for the timing report",
+      "quartus_read_reports for details",
+      "quartus_error_analyzer if status is 'failed'"
+    ]
+  },
+  "timing": {
+    "status": "success",
+    "stage": "sta",
+    "project": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\lab2_de2_115.qpf",
+    "revision": "lab2_de2_115",
+    "quartus": {
+      "edition": "Lite",
+      "version": "24.1std.0",
+      "build": "1077"
+    },
+    "command": [
+      "C:\\altera_lite\\24.1std\\quartus\\bin64\\quartus_sta.exe",
+      "lab2_de2_115",
+      "--rev=lab2_de2_115"
+    ],
+    "return_code": 0,
+    "duration_s": 1.91,
+    "process_error": null,
+    "quartus_reported": {
+      "summary_file": null,
+      "status_text": null,
+      "result_line": {
+        "outcome": "successful",
+        "errors": 0,
+        "warnings": 7
+      }
+    },
+    "error_count": 0,
+    "warning_count": 7,
+    "critical_warning_count": 0,
+    "errors": [],
+    "critical_warnings": [],
+    "warnings": [
+      {
+        "severity": "Warning",
+        "id": 18236,
+        "message": "Number of processors has not been specified which may cause overloading on shared machines.  Set the global assignment NUM_PARALLEL_PROCESSORS in your QSF to an appropriate value for best performance.",
+        "file": null,
+        "line": null,
+        "count": 1
+      },
+      {
+        "severity": "Warning",
+        "id": 332060,
+        "message": "Node: KEY[0] was determined to be a clock but was found without an associated clock assignment.",
+        "file": null,
+        "line": null,
+        "count": 3
+      },
+      {
+        "severity": "Warning",
+        "id": 332060,
+        "message": "Node: SW[1] was determined to be a clock but was found without an associated clock assignment.",
+        "file": null,
+        "line": null,
+        "count": 3
+      }
+    ],
+    "messages_truncated": false,
+    "output_files": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.flow.rpt",
+        "bytes": 7626
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.sta.rpt",
+        "bytes": 251346
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.sta.summary",
+        "bytes": 496
+      }
+    ],
+    "report_locations": [
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.asm.rpt",
+        "bytes": 5528
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.done",
+        "bytes": 26
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.fit.rpt",
+        "bytes": 335919
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.fit.smsg",
+        "bytes": 703
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.fit.summary",
+        "bytes": 629
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.flow.rpt",
+        "bytes": 7626
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.jdi",
+        "bytes": 232
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.map.rpt",
+        "bytes": 46862
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.map.summary",
+        "bytes": 475
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.pin",
+        "bytes": 92378
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.sof",
+        "bytes": 3541751
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.sta.rpt",
+        "bytes": 251346
+      },
+      {
+        "file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.sta.summary",
+        "bytes": 496
+      }
+    ],
+    "output_directory": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files",
+    "full_log_file": "C:\\Users\\ADMIN\\AppData\\Local\\quartus-fpga-assistant\\logs\\20261231-005639-quartus_sta-4608.log",
+    "stdout_tail": "k_uncertainty command did not apply clock uncertainty to any clock-to-clock transfers.\r\nInfo: Found TIMING_ANALYZER_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON\r\nInfo: Analyzing Slow 1200mV 85C Model\r\nInfo (332140): No fmax paths to report\r\nInfo (332140): No Setup paths to report\r\nInfo (332140): No Hold paths to report\r\nInfo (332140): No Recovery paths to report\r\nInfo (332140): No Removal paths to report\r\nInfo (332146): Worst-case minimum pulse width slack is 16.000\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):    16.000               0.000 CLOCK_50 \r\nInfo: Analyzing Slow 1200mV 0C Model\r\nWarning (332060): Node: KEY[0] was determined to be a clock but was found without an associated clock assignment.\r\n    Info (13166): Register dff_async:u_async|q is being clocked by KEY[0]\r\nWarning (332060): Node: SW[1] was determined to be a clock but was found without an associated clock assignment.\r\n    Info (13166): Latch d_latch:u_lat|q is being clocked by SW[1]\r\nInfo (332154): The derive_clock_uncertainty command did not apply clock uncertainty to any clock-to-clock transfers.\r\nInfo (332140): No fmax paths to report\r\nInfo (332140): No Setup paths to report\r\nInfo (332140): No Hold paths to report\r\nInfo (332140): No Recovery paths to report\r\nInfo (332140): No Removal paths to report\r\nInfo (332146): Worst-case minimum pulse width slack is 16.000\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):    16.000               0.000 CLOCK_50 \r\nInfo: Analyzing Fast 1200mV 0C Model\r\nWarning (332060): Node: KEY[0] was determined to be a clock but was found without an associated clock assignment.\r\n    Info (13166): Register dff_async:u_async|q is being clocked by KEY[0]\r\nWarning (332060): Node: SW[1] was determined to be a clock but was found without an associated clock assignment.\r\n    Info (13166): Latch d_latch:u_lat|q is being clocked by SW[1]\r\nInfo (332154): The derive_clock_uncertainty command did not apply clock uncertainty to any clock-to-clock transfers.\r\nInfo (332140): No Setup paths to report\r\nInfo (332140): No Hold paths to report\r\nInfo (332140): No Recovery paths to report\r\nInfo (332140): No Removal paths to report\r\nInfo (332146): Worst-case minimum pulse width slack is 16.000\r\n    Info (332119):     Slack       End Point TNS Clock \r\n    Info (332119): ========= =================== =====================\r\n    Info (332119):    16.000               0.000 CLOCK_50 \r\nInfo (332102): Design is not fully constrained for setup requirements\r\nInfo (332102): Design is not fully constrained for hold requirements\r\nInfo: Quartus Prime Timing Analyzer was successful. 0 errors, 7 warnings\r\n    Info: Peak virtual memory: 4872 megabytes\r\n    Info: Processing ended: Thu Dec 31 00:56:38 2026\r\n    Info: Elapsed time: 00:00:01\r\n    Info: Total CPU time (on all processors): 00:00:02\r\n",
+    "stderr": "",
+    "timing": {
+      "report_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.sta.rpt",
+      "summary_file": "C:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\output_files\\lab2_de2_115.sta.summary",
+      "clocks": [
+        {
+          "Clock Name": "CLOCK_50",
+          "Type": "Base",
+          "Period": "20.000",
+          "Frequency": "50.0 MHz",
+          "Rise": "0.000",
+          "Fall": "10.000",
+          "Duty Cycle": "",
+          "Divide by": "",
+          "Multiply by": "",
+          "Phase": "",
+          "Offset": "",
+          "Edge List": "",
+          "Edge Shift": "",
+          "Inverted": "",
+          "Master": "",
+          "Source": "",
+          "Targets": "{ CLOCK_50 }"
+        }
+      ],
+      "fmax": [],
+      "slack_summary": [
+        {
+          "type": "Slow 1200mV 85C Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 16.0,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 85C",
+          "analysis": "Minimum Pulse Width",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Slow 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 16.0,
+          "tns_ns": 0.0,
+          "model": "Slow 1200mV 0C",
+          "analysis": "Minimum Pulse Width",
+          "clock": "CLOCK_50"
+        },
+        {
+          "type": "Fast 1200mV 0C Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 16.0,
+          "tns_ns": 0.0,
+          "model": "Fast 1200mV 0C",
+          "analysis": "Minimum Pulse Width",
+          "clock": "CLOCK_50"
+        }
+      ],
+      "worst_setup_slack_ns": null,
+      "worst_hold_slack_ns": null,
+      "timing_met": null,
+      "unconstrained_paths": [
+        [
+          "Illegal Clocks",
+          "0",
+          "0"
+        ],
+        [
+          "Unconstrained Clocks",
+          "2",
+          "2"
+        ],
+        [
+          "Unconstrained Input Ports",
+          "12",
+          "12"
+        ],
+        [
+          "Unconstrained Input Port Paths",
+          "31",
+          "31"
+        ],
+        [
+          "Unconstrained Output Ports",
+          "27",
+          "27"
+        ],
+        [
+          "Unconstrained Output Port Paths",
+          "69",
+          "69"
+        ]
+      ],
+      "worst_paths": [],
+      "explanations": [
+        "Unconstrained Clocks: 2 (setup) / 2 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "Unconstrained Input Ports: 12 (setup) / 12 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "Unconstrained Input Port Paths: 31 (setup) / 31 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "Unconstrained Output Ports: 27 (setup) / 27 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "Unconstrained Output Port Paths: 69 (setup) / 69 (hold). Unconstrained paths are not checked by timing analysis; add clocks, set_input_delay/set_output_delay or explicit false paths where justified.",
+        "No negative slack reported in the Quartus summaries for the analysed models."
+      ]
+    }
+  },
+  "map_highlights": {
+    "latch_messages": [
+      "Info (12021): Found 1 design units, including 1 entities, in source file /users/admin/documents/dsd_lab/lesyhung_eeeeiu22082_lab2/sequential_building_blocks_de2_115/src/d_latch.v",
+      "Info (12023): Found entity 1: d_latch File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/d_latch.v Line: 5",
+      "Info (12128): Elaborating entity \"d_latch\" for hierarchy \"d_latch:u_lat\" File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v Line: 19",
+      "Warning (10240): Verilog HDL Always Construct warning at d_latch.v(9): inferring latch(es) for variable \"q\", which holds its previous value in one or more paths through the always construct File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/d_latch.v Line: 9",
+      "Info (10041): Inferred latch for \"q\" at d_latch.v(9) File: C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/d_latch.v Line: 9"
+    ],
+    "fsm_tables": [],
+    "ram_tables": []
+  },
+  "sof_file": "c:\\Users\\ADMIN\\Documents\\DSD_lab\\LESYHUNG_EEEEIU22082_LAB2\\Sequential_Building_Blocks_DE2_115\\quartus\\bitstreams\\lab2_ex3.sof"
+}

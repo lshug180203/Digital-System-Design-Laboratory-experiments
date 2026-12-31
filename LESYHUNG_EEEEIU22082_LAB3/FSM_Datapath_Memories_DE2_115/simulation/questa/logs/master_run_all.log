@@ -1,0 +1,121 @@
+# do run_all.do
+# C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa
+# C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115
+# C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/sim
+# C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/logs
+# C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/waveforms
+# C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/work
+# C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa
+# C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115
+# C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/work
+# Questa Intel Starter FPGA Edition-64 vmap 2024.3 Lib Mapping Utility 2024.09 Sep 10 2024
+# vmap work C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/work 
+# Modifying modelsim.ini
+# Questa Intel Starter FPGA Edition-64 vcom 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 00:50:50 on Dec 31,2026
+# vcom -work C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/work -2008 C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/seq1011_moore_vhd.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity seq1011_moore_vhd
+# -- Compiling architecture rtl of seq1011_moore_vhd
+# End time: 00:50:50 on Dec 31,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 00:50:50 on Dec 31,2026
+# vlog -work C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/work -lint C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/hex7seg.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/tick_gen.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/key_pulse.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/seq1011_moore.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/seq1011_mealy.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/tl_timer.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/tl_fsm.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/msg_rom.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/scroller.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/ram16x8.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/recorder.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/sw_debounce.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/combo_lock.v 
+# -- Compiling module hex7seg
+# -- Compiling module tick_gen
+# -- Compiling module key_pulse
+# -- Compiling module seq1011_moore
+# -- Compiling module seq1011_mealy
+# -- Compiling module tl_timer
+# -- Compiling module tl_fsm
+# -- Compiling module msg_rom
+# -- Compiling module scroller
+# -- Compiling module ram16x8
+# -- Compiling module recorder
+# -- Compiling module sw_debounce
+# -- Compiling module combo_lock
+# 
+# Top level modules:
+# 	hex7seg
+# 	tick_gen
+# 	key_pulse
+# 	seq1011_moore
+# 	seq1011_mealy
+# 	tl_timer
+# 	tl_fsm
+# 	scroller
+# 	ram16x8
+# 	recorder
+# 	sw_debounce
+# 	combo_lock
+# End time: 00:50:50 on Dec 31,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 00:50:50 on Dec 31,2026
+# vlog -work C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/work -lint C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex1.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2_vhd_top.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex3.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex4.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex5.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_bonus_lock.v 
+# -- Compiling module lab3_ex1
+# -- Compiling module lab3_ex2
+# -- Compiling module lab3_ex2_vhd_top
+# -- Compiling module lab3_ex3
+# -- Compiling module lab3_ex4
+# -- Compiling module lab3_ex5
+# -- Compiling module lab3_bonus_lock
+# 
+# Top level modules:
+# 	lab3_ex1
+# 	lab3_ex2
+# 	lab3_ex2_vhd_top
+# 	lab3_ex3
+# 	lab3_ex4
+# 	lab3_ex5
+# 	lab3_bonus_lock
+# End time: 00:50:50 on Dec 31,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Questa Intel Starter FPGA Edition-64 vcom 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 00:50:51 on Dec 31,2026
+# vcom -work C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/work -2008 C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_seq1011_moore_vhd.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package NUMERIC_STD
+# -- Compiling entity tb_seq1011_moore_vhd
+# -- Compiling architecture sim of tb_seq1011_moore_vhd
+# -- Loading entity seq1011_moore_vhd
+# End time: 00:50:51 on Dec 31,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+# Start time: 00:50:51 on Dec 31,2026
+# vlog -work C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/work C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_key_pulse.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_seq1011.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_tl_unit.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_rom_scroller.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_ram_recorder.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex1.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex2.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex2_vhd.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex3.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex4.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex5.v C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_bonus.v 
+# -- Compiling module tb_key_pulse
+# -- Compiling module tb_seq1011
+# -- Compiling module tb_tl_unit
+# -- Compiling module tb_rom_scroller
+# -- Compiling module tb_ram_recorder
+# -- Compiling module tb_lab3_ex1
+# -- Compiling module tb_lab3_ex2
+# -- Compiling module tb_lab3_ex2_vhd
+# -- Compiling module tb_lab3_ex3
+# -- Compiling module tb_lab3_ex4
+# -- Compiling module tb_lab3_ex5
+# -- Compiling module tb_lab3_bonus
+# 
+# Top level modules:
+# 	tb_key_pulse
+# 	tb_seq1011
+# 	tb_tl_unit
+# 	tb_rom_scroller
+# 	tb_ram_recorder
+# 	tb_lab3_ex1
+# 	tb_lab3_ex2
+# 	tb_lab3_ex2_vhd
+# 	tb_lab3_ex3
+# 	tb_lab3_ex4
+# 	tb_lab3_ex5
+# 	tb_lab3_bonus
+# End time: 00:50:51 on Dec 31,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# reading C:/altera_lite/24.1std/questa_fse/win64/../modelsim.ini

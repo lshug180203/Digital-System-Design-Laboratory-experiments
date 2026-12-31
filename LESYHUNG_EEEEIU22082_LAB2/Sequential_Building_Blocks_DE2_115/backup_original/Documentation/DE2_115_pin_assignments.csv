@@ -1,0 +1,107 @@
+Signal Name,FPGA Pin No.,I/O Standard / Note
+CLOCK_50,PIN_Y2,3.3-V LVTTL
+KEY[0],PIN_M23,JP7-dependent
+KEY[1],PIN_M21,JP7-dependent
+KEY[2],PIN_N21,JP7-dependent
+KEY[3],PIN_R24,JP7-dependent
+SW[0],PIN_AB28,JP7-dependent
+SW[1],PIN_AC28,JP7-dependent
+SW[2],PIN_AC27,JP7-dependent
+SW[3],PIN_AD27,JP7-dependent
+SW[4],PIN_AB27,JP7-dependent
+SW[5],PIN_AC26,JP7-dependent
+SW[6],PIN_AD26,JP7-dependent
+SW[7],PIN_AB26,JP7-dependent
+SW[8],PIN_AC25,JP7-dependent
+SW[9],PIN_AB25,JP7-dependent
+SW[10],PIN_AC24,JP7-dependent
+SW[11],PIN_AB24,JP7-dependent
+SW[12],PIN_AB23,JP7-dependent
+SW[13],PIN_AA24,JP7-dependent
+SW[14],PIN_AA23,JP7-dependent
+SW[15],PIN_AA22,JP7-dependent
+SW[16],PIN_Y24,JP7-dependent
+SW[17],PIN_Y23,JP7-dependent
+LEDR[0],PIN_G19,2.5 V
+LEDR[1],PIN_F19,2.5 V
+LEDR[2],PIN_E19,2.5 V
+LEDR[3],PIN_F21,2.5 V
+LEDR[4],PIN_F18,2.5 V
+LEDR[5],PIN_E18,2.5 V
+LEDR[6],PIN_J19,2.5 V
+LEDR[7],PIN_H19,2.5 V
+LEDR[8],PIN_J17,2.5 V
+LEDR[9],PIN_G17,2.5 V
+LEDR[10],PIN_J15,2.5 V
+LEDR[11],PIN_H16,2.5 V
+LEDR[12],PIN_J16,2.5 V
+LEDR[13],PIN_H17,2.5 V
+LEDR[14],PIN_F15,2.5 V
+LEDR[15],PIN_G15,2.5 V
+LEDR[16],PIN_G16,2.5 V
+LEDR[17],PIN_H15,2.5 V
+LEDG[0],PIN_E21,2.5 V
+LEDG[1],PIN_E22,2.5 V
+LEDG[2],PIN_E25,2.5 V
+LEDG[3],PIN_E24,2.5 V
+LEDG[4],PIN_H21,2.5 V
+LEDG[5],PIN_G20,2.5 V
+LEDG[6],PIN_G22,2.5 V
+LEDG[7],PIN_G21,2.5 V
+LEDG[8],PIN_F17,2.5 V
+HEX0[0],PIN_G18,JP6/JP7-dependent; check board bank
+HEX0[1],PIN_F22,JP6/JP7-dependent; check board bank
+HEX0[2],PIN_E17,JP6/JP7-dependent; check board bank
+HEX0[3],PIN_L26,JP6/JP7-dependent; check board bank
+HEX0[4],PIN_L25,JP6/JP7-dependent; check board bank
+HEX0[5],PIN_J22,JP6/JP7-dependent; check board bank
+HEX0[6],PIN_H22,JP6/JP7-dependent; check board bank
+HEX1[0],PIN_M24,JP6/JP7-dependent; check board bank
+HEX1[1],PIN_Y22,JP6/JP7-dependent; check board bank
+HEX1[2],PIN_W21,JP6/JP7-dependent; check board bank
+HEX1[3],PIN_W22,JP6/JP7-dependent; check board bank
+HEX1[4],PIN_W25,JP6/JP7-dependent; check board bank
+HEX1[5],PIN_U23,JP6/JP7-dependent; check board bank
+HEX1[6],PIN_U24,JP6/JP7-dependent; check board bank
+HEX2[0],PIN_AA25,JP6/JP7-dependent; check board bank
+HEX2[1],PIN_AA26,JP6/JP7-dependent; check board bank
+HEX2[2],PIN_Y25,JP6/JP7-dependent; check board bank
+HEX2[3],PIN_W26,JP6/JP7-dependent; check board bank
+HEX2[4],PIN_Y26,JP6/JP7-dependent; check board bank
+HEX2[5],PIN_W27,JP6/JP7-dependent; check board bank
+HEX2[6],PIN_W28,JP6/JP7-dependent; check board bank
+HEX3[0],PIN_V21,JP6/JP7-dependent; check board bank
+HEX3[1],PIN_U21,JP6/JP7-dependent; check board bank
+HEX3[2],PIN_AB20,JP6/JP7-dependent; check board bank
+HEX3[3],PIN_AA21,JP6/JP7-dependent; check board bank
+HEX3[4],PIN_AD24,JP6/JP7-dependent; check board bank
+HEX3[5],PIN_AF23,JP6/JP7-dependent; check board bank
+HEX3[6],PIN_Y19,JP6/JP7-dependent; check board bank
+HEX4[0],PIN_AB19,JP6/JP7-dependent; check board bank
+HEX4[1],PIN_AA19,JP6/JP7-dependent; check board bank
+HEX4[2],PIN_AG21,JP6/JP7-dependent; check board bank
+HEX4[3],PIN_AH21,JP6/JP7-dependent; check board bank
+HEX4[4],PIN_AE19,JP6/JP7-dependent; check board bank
+HEX4[5],PIN_AF19,JP6/JP7-dependent; check board bank
+HEX4[6],PIN_AE18,JP6/JP7-dependent; check board bank
+HEX5[0],PIN_AD18,JP6/JP7-dependent; check board bank
+HEX5[1],PIN_AC18,JP6/JP7-dependent; check board bank
+HEX5[2],PIN_AB18,JP6/JP7-dependent; check board bank
+HEX5[3],PIN_AH19,JP6/JP7-dependent; check board bank
+HEX5[4],PIN_AG19,JP6/JP7-dependent; check board bank
+HEX5[5],PIN_AF18,JP6/JP7-dependent; check board bank
+HEX5[6],PIN_AH18,JP6/JP7-dependent; check board bank
+HEX6[0],PIN_AA17,JP6/JP7-dependent; check board bank
+HEX6[1],PIN_AB16,JP6/JP7-dependent; check board bank
+HEX6[2],PIN_AA16,JP6/JP7-dependent; check board bank
+HEX6[3],PIN_AB17,JP6/JP7-dependent; check board bank
+HEX6[4],PIN_AB15,JP6/JP7-dependent; check board bank
+HEX6[5],PIN_AA15,JP6/JP7-dependent; check board bank
+HEX6[6],PIN_AC17,JP6/JP7-dependent; check board bank
+HEX7[0],PIN_AD17,JP6/JP7-dependent; check board bank
+HEX7[1],PIN_AE17,JP6/JP7-dependent; check board bank
+HEX7[2],PIN_AG17,JP6/JP7-dependent; check board bank
+HEX7[3],PIN_AH17,JP6/JP7-dependent; check board bank
+HEX7[4],PIN_AF17,JP6/JP7-dependent; check board bank
+HEX7[5],PIN_AG18,JP6/JP7-dependent; check board bank
+HEX7[6],PIN_AA14,JP6/JP7-dependent; check board bank

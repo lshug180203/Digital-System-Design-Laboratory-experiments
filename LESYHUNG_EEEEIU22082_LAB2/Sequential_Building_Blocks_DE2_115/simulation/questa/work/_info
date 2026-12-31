@@ -1,0 +1,882 @@
+m255
+K4
+z2
+Z0 !s12c _opt
+Z1 !s99 nomlopt
+Z2 !s12c _opt2
+Z3 !s99 mlopt
+Z4 !s12c _opt1
+R1
+R0
+R1
+R2
+R1
+R4
+R1
+R0
+R1
+R2
+R1
+R4
+R1
+R0
+R1
+R2
+R1
+R4
+R1
+R0
+R1
+!s11f MIXED_VERSIONS
+!s11e vcom 2024.3 2024.09, Sep 10 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z5 dC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa
+T_opt
+!s110 1798674136
+Vg_6coA[NMi^6gITcXHz?C2
+04 13 4 work tb_lab2_bonus fast 0
+=1-d8bbc1b3c671-6b3596d7-1eb-6658
+R1
+Z6 !s12f OEM100
+Z7 !s12b OEM100
+!s124 OEM10U18 
+Z8 !s135 nogc
+Z9 o-quiet -auto_acc_if_foreign -work work +acc
+Z10 tCvgOpt 0
+n@_opt
+Z11 OL;O;2024.3;79
+T_opt1
+!s110 1798674130
+Vc?Y_^lcKi>U;n^k0H?UN:1
+04 11 4 work tb_lab2_ex5 fast 0
+=1-d8bbc1b3c671-6b3596d1-1d5-5cac
+R1
+R6
+R7
+!s124 OEM10U12 
+R8
+R9
+R10
+n@_opt1
+R11
+R5
+T_opt2
+!s110 1798674132
+VGbgcVc22:dIIDh:>W@0d01
+04 11 4 work tb_lab2_ex6 fast 0
+=1-d8bbc1b3c671-6b3596d3-274-4f7c
+R3
+R6
+R7
+!s124 OEM10U16 
+R8
+R9
+R10
+n@_opt2
+R11
+R5
+valu4
+Z12 2C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/hex7seg.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/alu4.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/d_latch.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/dff_async.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/dff_sync.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/reg_en.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/tick_gen.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/bcd_counter.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/knight_rider.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/lfsr8.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/bcd_down_counter.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/pwm8.v
+Z13 !s110 1798674104
+!i10b 1
+!s100 :IUI7=kGY4o7]3c[>i9aU3
+IhAGCF8PB2P_dO?z8VcRVB2
+R5
+Z14 w1798652629
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/alu4.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/alu4.v
+!i122 1
+L0 12 51
+Z15 VDg1SIo80bB@j0V0VzS_@n1
+Z16 OL;L;2024.3;79
+r1
+!s85 0
+31
+Z17 !s108 1798674104.000000
+Z18 !s107 C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/pwm8.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/bcd_down_counter.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/lfsr8.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/knight_rider.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/bcd_counter.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/tick_gen.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/reg_en.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/dff_sync.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/dff_async.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/d_latch.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/alu4.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/hex7seg.v|
+Z19 !s90 -work|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/work|-lint|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/hex7seg.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/alu4.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/d_latch.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/dff_async.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/dff_sync.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/reg_en.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/tick_gen.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/bcd_counter.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/knight_rider.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/lfsr8.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/bcd_down_counter.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/pwm8.v|
+!i113 0
+Z20 o-work C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/work -lint -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R10
+vbcd_counter
+R12
+R13
+!i10b 1
+!s100 oa8BT0j>bh>zFSO`zo82X0
+IQk`Ud?mEWJOS][ofNRzU]1
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/bcd_counter.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/bcd_counter.v
+!i122 1
+L0 4 18
+R15
+R16
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 0
+R20
+R10
+Ebcd_counter_vhd
+Z21 w1798652200
+Z22 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z23 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z24 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 0
+R5
+Z25 8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/bcd_counter_vhd.vhd
+Z26 FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/bcd_counter_vhd.vhd
+l0
+L7 1
+Vk5BdNgFAS]DjgH;F;eF0g0
+!s100 <;9kZU@:IYRE:O9]?Me160
+Z27 OL;C;2024.3;79
+33
+R13
+!i10b 1
+R17
+Z28 !s90 -work|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/work|-2008|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/bcd_counter_vhd.vhd|
+Z29 !s107 C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/bcd_counter_vhd.vhd|
+!i113 0
+Z30 o-work C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/work -2008
+Z31 tExplicit 1 CvgOpt 0
+Artl
+R22
+R23
+R24
+Z32 DEx4 work 15 bcd_counter_vhd 0 22 k5BdNgFAS]DjgH;F;eF0g0
+!i122 0
+l23
+L21 23
+VWP1zPJ8UE^OMR3>07kFI71
+!s100 >V0CgdmJ_2Ki_9LKJVBnd3
+R27
+33
+R13
+!i10b 1
+R17
+R28
+R29
+!i113 0
+R30
+R31
+vbcd_down_counter
+R12
+R13
+!i10b 1
+!s100 54=]BHYme`ZUZ=]oZceKC1
+I7ZaW3o^]K@5EaAzj`FmNi2
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/bcd_down_counter.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/bcd_down_counter.v
+!i122 1
+Z33 L0 4 23
+R15
+R16
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 0
+R20
+R10
+vd_latch
+R12
+R13
+!i10b 1
+!s100 EOdYNAdP<mgRjmH17_DZl2
+I]kYn5DB83Y]?WRKezaR:[3
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/d_latch.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/d_latch.v
+!i122 1
+L0 5 7
+R15
+R16
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 0
+R20
+R10
+vdff_async
+R12
+R13
+!i10b 1
+!s100 [aRfVd>obNfT5ZQ4K8@?m2
+IG6jFEE[F9=9mL`a@SMN4?1
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/dff_async.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/dff_async.v
+!i122 1
+Z34 L0 3 9
+R15
+R16
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 0
+R20
+R10
+vdff_sync
+R12
+R13
+!i10b 1
+!s100 ZiT^_3<HldGj23DEKEbYZ2
+IYQ73@<k]h5JG8PmW;5X@]1
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/dff_sync.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/dff_sync.v
+!i122 1
+R34
+R15
+R16
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 0
+R20
+R10
+vhex7seg
+R12
+R13
+!i10b 1
+!s100 A^kV<G^gRj:0=oed6aaEC1
+I1k8Ed;65D]UFKzJYRc>fS2
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/hex7seg.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/hex7seg.v
+!i122 1
+L0 4 24
+R15
+R16
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 0
+R20
+R10
+vknight_rider
+R12
+R13
+!i10b 1
+!s100 binenI<nSCOT^HPJ88UA52
+IkE7Cg7Vf22kT<nR?J9]li0
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/knight_rider.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/knight_rider.v
+!i122 1
+Z35 L0 4 30
+R15
+R16
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 0
+R20
+R10
+vlab2_bonus_countdown
+Z36 2C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex1.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex2.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex4.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex5.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex6.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_bonus_countdown.v
+R13
+!i10b 1
+!s100 DKmFEAWSoZBe7ThaJ_DJb0
+IN_[QnQ[cIH;5UKFO@77JR3
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_bonus_countdown.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_bonus_countdown.v
+!i122 2
+L0 6 79
+R15
+R16
+r1
+!s85 0
+31
+R17
+Z37 !s107 C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_bonus_countdown.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex6.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex5.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex4.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex2.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex1.v|
+Z38 !s90 -work|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/work|-lint|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex1.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex2.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex4.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex5.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex6.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_bonus_countdown.v|
+!i113 0
+R20
+R10
+vlab2_ex1
+R36
+R13
+!i10b 1
+!s100 2MA6LhLSkkHN7YEbRKSgY0
+I2W3m2kcSaQmHT4TU;9a8P0
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex1.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex1.v
+!i122 2
+L0 5 30
+R15
+R16
+r1
+!s85 0
+31
+R17
+R37
+R38
+!i113 0
+R20
+R10
+vlab2_ex2
+R36
+R13
+!i10b 1
+!s100 l<X;Z6cBH@bOl7DeV:A_F0
+IlkW]7W=noN28P@UI8Xi`d0
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex2.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex2.v
+!i122 2
+R35
+R15
+R16
+r1
+!s85 0
+31
+R17
+R37
+R38
+!i113 0
+R20
+R10
+vlab2_ex3
+R36
+R13
+!i10b 1
+!s100 WQ1eUMM<LTG>;aDC<>dj01
+Ik>WYFo?W?`4N5aTI0RSEc1
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex3.v
+!i122 2
+L0 5 32
+R15
+R16
+r1
+!s85 0
+31
+R17
+R37
+R38
+!i113 0
+R20
+R10
+vlab2_ex4
+R36
+R13
+!i10b 1
+!s100 S=MZfaZVNhT@^aVCF_`P01
+IHQ[OBZFm^9eMzk>3EXB1f0
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex4.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex4.v
+!i122 2
+L0 5 48
+R15
+R16
+r1
+!s85 0
+31
+R17
+R37
+R38
+!i113 0
+R20
+R10
+vlab2_ex5
+R36
+R13
+!i10b 1
+!s100 5EY[lD;7AWXMloFCS]?gg0
+I?Hk2>c74>4MjAQ7ZdVA`o0
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex5.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex5.v
+!i122 2
+L0 5 40
+R15
+R16
+r1
+!s85 0
+31
+R17
+R37
+R38
+!i113 0
+R20
+R10
+vlab2_ex6
+R36
+R13
+!i10b 1
+!s100 O_[@D`?NG94C>?m?nonD22
+IBfzlXB]S7TbkEZdezVV?53
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex6.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/fpga/lab2_ex6.v
+!i122 2
+L0 4 42
+R15
+R16
+r1
+!s85 0
+31
+R17
+R37
+R38
+!i113 0
+R20
+R10
+vlfsr8
+R12
+R13
+!i10b 1
+!s100 Ec`Db^27A^JIcJ<gY2naU0
+Icn8ToTI43I=mT6l<YU7eO0
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/lfsr8.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/lfsr8.v
+!i122 1
+L0 4 14
+R15
+R16
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 0
+R20
+R10
+vpwm8
+R12
+R13
+!i10b 1
+!s100 ;n:mjH9`oH[<I3zoa7je71
+IU>O;HJ?L[oS15Y@EOc=2d1
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/pwm8.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/pwm8.v
+!i122 1
+L0 4 13
+R15
+R16
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 0
+R20
+R10
+vreg_en
+R12
+R13
+!i10b 1
+!s100 QVa1Hjm;;heo?2dgAE7A`0
+I2<9ja7RdRGI@Oc_62[bFD0
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/reg_en.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/reg_en.v
+!i122 1
+L0 3 11
+R15
+R16
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 0
+R20
+R10
+vtb_alu4
+Z39 2C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_hex7seg.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_alu4.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_storage.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_tick_bcd.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_shift_lfsr.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex1.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex2.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex3.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex4.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex5.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex6.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_bonus.v
+Z40 !s110 1798674105
+!i10b 1
+!s100 ]cILmmlZd=CmX:[=:?DoD2
+I62b5TCgL];>N9Z7^5ZeES0
+R5
+Z41 w1798652347
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_alu4.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_alu4.v
+!i122 4
+L0 3 88
+R15
+R16
+r1
+!s85 0
+31
+Z42 !s108 1798674105.000000
+Z43 !s107 C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_bonus.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex6.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex5.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex4.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex3.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex2.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex1.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_shift_lfsr.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_tick_bcd.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_storage.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_alu4.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_hex7seg.v|
+Z44 !s90 -work|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/work|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_hex7seg.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_alu4.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_storage.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_tick_bcd.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_shift_lfsr.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex1.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex2.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex3.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex4.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex5.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex6.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_bonus.v|
+!i113 0
+Z45 o-work C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R10
+Etb_bcd_counter_vhd
+R41
+R22
+R23
+R24
+!i122 3
+R5
+Z46 8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_bcd_counter_vhd.vhd
+Z47 FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_bcd_counter_vhd.vhd
+l0
+L6 1
+V9n<5LOgcnLHCE;b8D^n]K3
+!s100 SNEoc?Z0cNR<4S=2@98<Y1
+R27
+33
+R40
+!i10b 1
+R17
+Z48 !s90 -work|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/work|-2008|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_bcd_counter_vhd.vhd|
+Z49 !s107 C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_bcd_counter_vhd.vhd|
+!i113 0
+R30
+R31
+Asim
+R32
+R22
+R23
+R24
+DEx4 work 18 tb_bcd_counter_vhd 0 22 9n<5LOgcnLHCE;b8D^n]K3
+!i122 3
+l17
+L9 72
+VYT:be6PL4o7=NN^n7XI:00
+!s100 jIG1XiJfT5`9D_=n@3dSk0
+R27
+33
+R40
+!i10b 1
+R17
+R48
+R49
+!i113 0
+R30
+R31
+vtb_hex7seg
+R39
+R40
+!i10b 1
+!s100 Xdz2ZK1ZoL77gF]@KbVnj2
+I79;b?;9hdk2B0cE51Ja@N3
+R5
+R41
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_hex7seg.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_hex7seg.v
+!i122 4
+L0 3 40
+R15
+R16
+r1
+!s85 0
+31
+R42
+R43
+R44
+!i113 0
+R45
+R10
+vtb_lab2_bonus
+R39
+R40
+!i10b 1
+!s100 Z;EMJA^l2:MF7Mb@]bLT<1
+I39S;Zg9DSSgTaWA]Yc<4H1
+R5
+Z50 w1798652434
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_bonus.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_bonus.v
+!i122 4
+L0 3 95
+R15
+R16
+r1
+!s85 0
+31
+R42
+R43
+R44
+!i113 0
+R45
+R10
+vtb_lab2_ex1
+R39
+R40
+!i10b 1
+!s100 >IgPm@eP0OXgAJ`;n0XOZ0
+I2ad>5Gm<6ogfeGU6@Z1ER3
+R5
+w1798652433
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex1.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex1.v
+!i122 4
+L0 5 65
+R15
+R16
+r1
+!s85 0
+31
+R42
+R43
+R44
+!i113 0
+R45
+R10
+vtb_lab2_ex2
+R39
+R40
+!i10b 1
+!s100 S3;R^fJ:k;McZ5O?OIE983
+ImBbJ2`dAf><?11m9NOA<[2
+R5
+R50
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex2.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex2.v
+!i122 4
+L0 3 63
+R15
+R16
+r1
+!s85 0
+31
+R42
+R43
+R44
+!i113 0
+R45
+R10
+vtb_lab2_ex3
+R39
+R40
+!i10b 1
+!s100 `Yj8E_[DWP1gb7c4H^`OG2
+IHHVIEG85:ioIi7oe;E4__1
+R5
+R50
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex3.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex3.v
+!i122 4
+L0 3 67
+R15
+R16
+r1
+!s85 0
+31
+R42
+R43
+R44
+!i113 0
+R45
+R10
+vtb_lab2_ex4
+R39
+R40
+!i10b 1
+!s100 TFTAQLWnmB]mP5QELlRe62
+Ih87=NZ28nLCLgT[dMIHV43
+R5
+R50
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex4.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex4.v
+!i122 4
+L0 3 83
+R15
+R16
+r1
+!s85 0
+31
+R42
+R43
+R44
+!i113 0
+R45
+R10
+vtb_lab2_ex5
+R39
+R40
+!i10b 1
+!s100 WZ7jO7_G]YXW6a:LR=RnL0
+I^TZ:43ggJ>cUBlzdRf4C@1
+R5
+Z51 w1798652575
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex5.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex5.v
+!i122 4
+L0 3 72
+R15
+R16
+r1
+!s85 0
+31
+R42
+R43
+R44
+!i113 0
+R45
+R10
+vtb_lab2_ex6
+R39
+R40
+!i10b 1
+!s100 ^?`=D^H?Vm`EI2o5@ch<82
+INNd>Qzi9iFlf?N5^Md6no2
+R5
+R50
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex6.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex6.v
+!i122 4
+L0 3 68
+R15
+R16
+r1
+!s85 0
+31
+R42
+R43
+R44
+!i113 0
+R45
+R10
+vtb_shift_lfsr
+R39
+R40
+!i10b 1
+!s100 3ghQ8z87Ci5gR>D0WIOiK3
+I@=ZG>JPHWI7edbacmOKH61
+R5
+R41
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_shift_lfsr.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_shift_lfsr.v
+!i122 4
+L0 3 82
+R15
+R16
+r1
+!s85 0
+31
+R42
+R43
+R44
+!i113 0
+R45
+R10
+vtb_storage
+R39
+R40
+!i10b 1
+!s100 Xj1;VGRAiSETQA;k]cjM22
+IWD?cj]V[`ZWd5gJUc8Z<J2
+R5
+R41
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_storage.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_storage.v
+!i122 4
+L0 3 78
+R15
+R16
+r1
+!s85 0
+31
+R42
+R43
+R44
+!i113 0
+R45
+R10
+vtb_tick_bcd
+R39
+R40
+!i10b 1
+!s100 @CYVD<H`]QhUNImV`S3;90
+ISi>C`Lo5oefhD_O]RgjKO0
+R5
+R51
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_tick_bcd.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_tick_bcd.v
+!i122 4
+L0 4 53
+R15
+R16
+r1
+!s85 0
+31
+R42
+R43
+R44
+!i113 0
+R45
+R10
+vtick_gen
+R12
+R13
+!i10b 1
+!s100 e<;Q0<d;4YH:4MQni52OM0
+IGO>nEk7h3g6N5MkF5U6kV2
+R5
+R14
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/tick_gen.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/src/tick_gen.v
+!i122 1
+R33
+R15
+R16
+r1
+!s85 0
+31
+R17
+R18
+R19
+!i113 0
+R20
+R10

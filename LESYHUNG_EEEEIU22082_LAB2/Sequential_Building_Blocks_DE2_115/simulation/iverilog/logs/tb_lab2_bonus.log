@@ -1,0 +1,7 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+VCD info: dumpfile lab2_bonus.vcd opened for output.
+tb_lab2_bonus: Countdown timer borrow, alarm flash, and PWM dimmer verified, 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\tb\tb_lab2_bonus.v:95: $finish called at 11406000 (1ps)
+

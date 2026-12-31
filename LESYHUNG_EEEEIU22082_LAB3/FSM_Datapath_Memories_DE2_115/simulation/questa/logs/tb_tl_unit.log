@@ -1,0 +1,15 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/waveforms/tb_tl_unit.wlf work.tb_tl_unit 
+# Start time: 06:42:28 on Dec 31,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vopt-143) Recognized 1 FSM in module "tl_fsm(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_tl_unit(fast)
+# Loading work.tick_gen(fast)
+# Loading work.tl_timer(fast)
+# Loading work.tl_fsm(fast)
+# tl_unit: 22-tick full cycle, lamp safety, and pedestrian edge cases verified, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_tl_unit.v(80)
+#    Time: 1536 ns  Iteration: 0  Instance: /tb_tl_unit
+# Break in Module tb_tl_unit at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_tl_unit.v line 80
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_tl_unit.v line 80

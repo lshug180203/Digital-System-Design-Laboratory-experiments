@@ -1,0 +1,7 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+VCD info: dumpfile seq1011.vcd opened for output.
+seq1011: 11-bit manual + 256-bit random Moore/Mealy equivalence verified, 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\tb\tb_seq1011.v:67: $finish called at 5356000 (1ps)
+

@@ -1,0 +1,8 @@
+=== bug4_scroller_wrap_off1 (src/scroller.v) COMPILE rc=0 ===
+
+=== RUN rc=0 ===
+VCD info: dumpfile rom_scroller.vcd opened for output.
+ERROR scroller wrap at LEN=28 failed: addr_o=28
+rom_scroller: sync 1-cycle ROM latency + Student ID 00022082 + 28-char wrap verified, 1 errors -> FAIL
+c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\tb/tb_rom_scroller.v:65: $finish called at 586000 (1ps)
+

@@ -1,0 +1,6 @@
+
+State Machine - |lab3_ex5|recorder:u_recorder|st
+Name st.REC st.PLAY st.WRITE 
+st.REC 0 0 0 
+st.WRITE 1 0 1 
+st.PLAY 1 1 0 

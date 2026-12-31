@@ -1,0 +1,26 @@
+=== bug3_bcd_carry_no_en (src/bcd_counter.v) COMPILE rc=0 ===
+
+=== RUN rc=0 ===
+VCD info: dumpfile tick_bcd.vcd opened for output.
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR: co0 asserted while tick=0 (missing en gating!)
+ERROR co0_pulses=24 (expected exactly 6 single-clock pulses)
+tick_bcd: 60-second wrap + 1-clock carry pulse verified, 20 errors -> FAIL
+c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\tb/tb_tick_bcd.v:54: $finish called at 2996000 (1ps)
+

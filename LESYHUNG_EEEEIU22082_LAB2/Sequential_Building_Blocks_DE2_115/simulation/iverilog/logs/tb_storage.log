@@ -1,0 +1,7 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+VCD info: dumpfile storage.vcd opened for output.
+storage: d_latch, dff_async, dff_sync, reg_en verified, 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\tb\tb_storage.v:78: $finish called at 94000 (1ps)
+

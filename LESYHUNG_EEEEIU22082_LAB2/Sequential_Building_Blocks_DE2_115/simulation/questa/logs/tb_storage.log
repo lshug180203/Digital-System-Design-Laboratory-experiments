@@ -1,0 +1,15 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/waveforms/tb_storage.wlf work.tb_storage 
+# Start time: 06:41:50 on Dec 31,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_storage(fast)
+# Loading work.d_latch(fast)
+# Loading work.dff_async(fast)
+# Loading work.dff_sync(fast)
+# Loading work.reg_en(fast)
+# storage: d_latch, dff_async, dff_sync, reg_en verified, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_storage.v(78)
+#    Time: 94 ns  Iteration: 0  Instance: /tb_storage
+# Break in Module tb_storage at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_storage.v line 78
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_storage.v line 78

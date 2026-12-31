@@ -1,0 +1,9 @@
+=== bug1_key_pulse_level (src/key_pulse.v) COMPILE rc=0 ===
+
+=== RUN rc=0 ===
+VCD info: dumpfile key_pulse.vcd opened for output.
+ERROR Press #1 produced 10 pulses (expected 1)
+ERROR Press #2 total pulses=14 pressed=0
+key_pulse: 2-FF sync & 1-clock falling-edge pulse verified, 2 errors -> FAIL
+c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\tb/tb_key_pulse.v:56: $finish called at 511000 (1ps)
+

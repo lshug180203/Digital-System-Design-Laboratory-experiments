@@ -1,0 +1,7 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+VCD info: dumpfile lab3_ex4.vcd opened for output.
+tb_lab3_ex4: HELLO + Student ID 00022082 + pause/resume + wrap verified, 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\tb\tb_lab3_ex4.v:59: $finish called at 5090000 (1ps)
+

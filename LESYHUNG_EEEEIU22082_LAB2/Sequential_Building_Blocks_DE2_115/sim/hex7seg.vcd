@@ -1,0 +1,237 @@
+$date
+	Thu Dec 31 06:41:47 2026
+$end
+$version
+	Questa Intel Starter FPGA Edition Version 2024.3
+$end
+$timescale
+	1ps
+$end
+
+$scope module tb_hex7seg $end
+$var reg 4 ! hex [3:0] $end
+$var wire 1 " seg [6] $end
+$var wire 1 # seg [5] $end
+$var wire 1 $ seg [4] $end
+$var wire 1 % seg [3] $end
+$var wire 1 & seg [2] $end
+$var wire 1 ' seg [1] $end
+$var wire 1 ( seg [0] $end
+$var reg 7 ) exp_seg [6:0] $end
+$var integer 32 * i $end
+$var integer 32 + errors $end
+
+$scope function ref_seg $end
+$var reg 7 , ref_seg [6:0] $end
+$var reg 4 - h [3:0] $end
+$upscope $end
+
+$scope module dut $end
+$var wire 1 . hex [3] $end
+$var wire 1 / hex [2] $end
+$var wire 1 0 hex [1] $end
+$var wire 1 1 hex [0] $end
+$var reg 7 2 seg [6:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b0 !
+b1000000 )
+b1000000 2
+b1000000 ,
+b0 -
+b0 *
+b0 +
+0(
+0'
+0&
+0%
+0$
+0#
+1"
+01
+00
+0/
+0.
+$end
+#5000
+b1 *
+b1 !
+b1 -
+b1111001 ,
+b1111001 )
+11
+b1111001 2
+1(
+1%
+1$
+1#
+#10000
+b10 *
+b10 !
+b10 -
+b100100 ,
+b100100 )
+01
+10
+b100100 2
+0(
+1&
+0%
+0$
+0"
+#15000
+b11 *
+b11 !
+b11 -
+b110000 ,
+b110000 )
+11
+b110000 2
+0&
+1$
+#20000
+b100 *
+b100 !
+b100 -
+b11001 ,
+b11001 )
+01
+00
+1/
+b11001 2
+1(
+1%
+0#
+#25000
+b101 *
+b101 !
+b101 -
+b10010 ,
+b10010 )
+11
+b10010 2
+0(
+1'
+0%
+#30000
+b110 *
+b110 !
+b110 -
+b10 ,
+b10 )
+01
+10
+b10 2
+0$
+#35000
+b111 *
+b111 !
+b111 -
+b1111000 ,
+b1111000 )
+11
+b1111000 2
+0'
+1%
+1$
+1#
+1"
+#40000
+b1000 *
+b1000 !
+b1000 -
+b0 ,
+b0 )
+01
+00
+0/
+1.
+b0 2
+0%
+0$
+0#
+0"
+#45000
+b1001 *
+b1001 !
+b1001 -
+b10000 ,
+b10000 )
+11
+b10000 2
+1$
+#50000
+b1010 *
+b1010 !
+b1010 -
+b1000 ,
+b1000 )
+01
+10
+b1000 2
+1%
+0$
+#55000
+b1011 *
+b1011 !
+b1011 -
+b11 ,
+b11 )
+11
+b11 2
+1(
+1'
+0%
+#60000
+b1100 *
+b1100 !
+b1100 -
+b1000110 ,
+b1000110 )
+01
+00
+1/
+b1000110 2
+0(
+1&
+1"
+#65000
+b1101 *
+b1101 !
+b1101 -
+b100001 ,
+b100001 )
+11
+b100001 2
+1(
+0'
+0&
+1#
+0"
+#70000
+b1110 *
+b1110 !
+b1110 -
+b110 ,
+b110 )
+01
+10
+b110 2
+0(
+1'
+1&
+0#
+#75000
+b1111 *
+b1111 !
+b1111 -
+b1110 ,
+b1110 )
+11
+b1110 2
+1%
+#80000
+b10000 *

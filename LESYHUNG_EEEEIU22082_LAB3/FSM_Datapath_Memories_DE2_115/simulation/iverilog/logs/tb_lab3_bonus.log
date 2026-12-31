@@ -1,0 +1,7 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+VCD info: dumpfile lab3_bonus.vcd opened for output.
+tb_lab3_bonus: switch debouncer, 2082 unlock, reprogramming, and 3-strike alarm verified, 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\tb\tb_lab3_bonus.v:109: $finish called at 7360000 (1ps)
+

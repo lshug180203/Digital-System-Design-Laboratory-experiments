@@ -1,0 +1,8 @@
+=== bug1_hex7seg_digit_b (src/hex7seg.v) COMPILE rc=0 ===
+
+=== RUN rc=0 ===
+VCD info: dumpfile hex7seg.vcd opened for output.
+ERROR hex=b: seg=0000000 (expected 0000011)
+hex7seg: 16 exhaustive digits, 1 errors -> FAIL
+c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\tb/tb_hex7seg.v:40: $finish called at 80000 (1ps)
+

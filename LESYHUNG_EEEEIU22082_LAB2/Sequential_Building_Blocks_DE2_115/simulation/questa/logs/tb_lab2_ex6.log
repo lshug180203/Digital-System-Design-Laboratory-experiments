@@ -1,0 +1,22 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/waveforms/tb_lab2_ex6.wlf work.tb_lab2_ex6 
+# Start time: 06:42:11 on Dec 31,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_lab2_ex6(fast)
+# Loading work.lab2_ex6(fast)
+# Loading work.tick_gen(fast)
+# Loading work.tick_gen(fast__1)
+# Loading work.hex7seg(fast)
+# Loading work.hex7seg(fast__1)
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.numeric_std(body)
+# Loading work.bcd_counter_vhd(rtl)#1
+# Loading work.bcd_counter_vhd(rtl)#2
+# tb_lab2_ex6: Verilog top + 4x VHDL bcd_counter_vhd verified, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex6.v(68)
+#    Time: 366536 ns  Iteration: 0  Instance: /tb_lab2_ex6
+# Break in Module tb_lab2_ex6 at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex6.v line 68
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_ex6.v line 68

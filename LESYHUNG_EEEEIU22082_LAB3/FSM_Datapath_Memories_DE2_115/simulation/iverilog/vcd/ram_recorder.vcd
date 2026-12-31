@@ -1,0 +1,67 @@
+$date
+	Thu Dec 31 06:42:18 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_ram_recorder $end
+$var wire 8 ! dout [7:0] $end
+$var reg 1 " clk $end
+$var reg 8 # din [7:0] $end
+$var reg 4 $ r_addr [3:0] $end
+$var reg 1 % we $end
+$var integer 32 & errors [31:0] $end
+$scope module u_ram $end
+$var wire 4 ' addr [3:0] $end
+$var wire 1 " clk $end
+$var wire 8 ( din [7:0] $end
+$var wire 1 % we $end
+$var reg 8 ) dout [7:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx )
+b111100 (
+b0 '
+b0 &
+1%
+b0 $
+b111100 #
+0"
+bx !
+$end
+#5000
+1"
+#6000
+0%
+#10000
+0"
+#15000
+b111100 !
+b111100 )
+1"
+#16000
+1%
+b10100101 #
+b10100101 (
+#20000
+0"
+#25000
+1"
+#26000
+0%
+#30000
+0"
+#35000
+b10100101 !
+b10100101 )
+1"
+#36000

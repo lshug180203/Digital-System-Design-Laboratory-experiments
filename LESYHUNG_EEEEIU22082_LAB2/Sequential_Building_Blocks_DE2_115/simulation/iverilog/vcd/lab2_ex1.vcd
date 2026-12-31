@@ -1,0 +1,279 @@
+$date
+	Thu Dec 31 06:41:41 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_lab2_ex1 $end
+$var wire 9 ! LEDG [8:0] $end
+$var wire 18 " LEDR [17:0] $end
+$var wire 7 # HEX7 [6:0] $end
+$var wire 7 $ HEX6 [6:0] $end
+$var wire 7 % HEX5 [6:0] $end
+$var wire 7 & HEX4 [6:0] $end
+$var wire 7 ' HEX3 [6:0] $end
+$var wire 7 ( HEX2 [6:0] $end
+$var wire 7 ) HEX1 [6:0] $end
+$var wire 7 * HEX0 [6:0] $end
+$var reg 18 + SW [17:0] $end
+$var integer 32 , errors [31:0] $end
+$scope function seg_of $end
+$var reg 4 - x [3:0] $end
+$upscope $end
+$scope module dut $end
+$var wire 1 . CLOCK_50 $end
+$var wire 4 / KEY [3:0] $end
+$var wire 9 0 LEDG [8:0] $end
+$var wire 18 1 LEDR [17:0] $end
+$var wire 18 2 SW [17:0] $end
+$var wire 7 3 s3 [6:0] $end
+$var wire 7 4 s2 [6:0] $end
+$var wire 7 5 s1 [6:0] $end
+$var wire 7 6 s0 [6:0] $end
+$var wire 7 7 HEX7 [6:0] $end
+$var wire 7 8 HEX6 [6:0] $end
+$var wire 7 9 HEX5 [6:0] $end
+$var wire 7 : HEX4 [6:0] $end
+$var wire 7 ; HEX3 [6:0] $end
+$var wire 7 < HEX2 [6:0] $end
+$var wire 7 = HEX1 [6:0] $end
+$var wire 7 > HEX0 [6:0] $end
+$var parameter 16 ? STUDENT_ID $end
+$scope module h0 $end
+$var wire 4 @ hex [3:0] $end
+$var reg 7 A seg [6:0] $end
+$upscope $end
+$scope module h1 $end
+$var wire 4 B hex [3:0] $end
+$var reg 7 C seg [6:0] $end
+$upscope $end
+$scope module h2 $end
+$var wire 4 D hex [3:0] $end
+$var reg 7 E seg [6:0] $end
+$upscope $end
+$scope module h3 $end
+$var wire 4 F hex [3:0] $end
+$var reg 7 G seg [6:0] $end
+$upscope $end
+$scope module h4 $end
+$var wire 4 H hex [3:0] $end
+$var reg 7 I seg [6:0] $end
+$upscope $end
+$scope module h5 $end
+$var wire 4 J hex [3:0] $end
+$var reg 7 K seg [6:0] $end
+$upscope $end
+$scope module h6 $end
+$var wire 4 L hex [3:0] $end
+$var reg 7 M seg [6:0] $end
+$upscope $end
+$scope module h7 $end
+$var wire 4 N hex [3:0] $end
+$var reg 7 O seg [6:0] $end
+$upscope $end
+$upscope $end
+$scope task check_hex4 $end
+$var reg 1 P blank $end
+$var reg 16 Q exp_sw_hex [15:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b10000010000010 ?
+$end
+#0
+$dumpvars
+bx Q
+xP
+b100100 O
+b10 N
+b1000000 M
+b0 L
+b0 K
+b1000 J
+b100100 I
+b10 H
+b1000000 G
+b0 F
+b1000000 E
+b0 D
+b1000000 C
+b0 B
+b1000000 A
+b0 @
+b1000000 >
+b1000000 =
+b1000000 <
+b1000000 ;
+b100100 :
+b0 9
+b1000000 8
+b100100 7
+b1000000 6
+b1000000 5
+b1000000 4
+b1000000 3
+b0 2
+b0 1
+b0 0
+b1111 /
+0.
+bx -
+b0 ,
+b0 +
+b1000000 *
+b1000000 )
+b1000000 (
+b1000000 '
+b100100 &
+b0 %
+b1000000 $
+b100100 #
+b0 "
+b0 !
+$end
+#10000
+b11001 *
+b11001 >
+b110000 )
+b110000 =
+b100100 (
+b100100 <
+b1111001 '
+b1111001 ;
+b11001 6
+b11001 A
+b110000 5
+b110000 C
+b100100 4
+b100100 E
+b1111001 3
+b1111001 G
+b100 @
+b11 B
+b10 D
+b1 F
+b1001000110100 "
+b1001000110100 1
+b1001000110100 +
+b1001000110100 2
+b0 -
+0P
+b0 Q
+#20000
+b100001 *
+b100001 >
+b1000110 )
+b1000110 =
+b11 (
+b11 <
+b1000 '
+b1000 ;
+b100001 6
+b100001 A
+b1000110 5
+b1000110 C
+b11 4
+b11 E
+b1000 3
+b1000 G
+b1101 @
+b1100 B
+b1011 D
+b1010 F
+b1010101111001101 "
+b1010101111001101 1
+b1010101111001101 +
+b1010101111001101 2
+b100 -
+b1001000110100 Q
+#30000
+b10 *
+b10 >
+b10000 )
+b10000 =
+b1110 (
+b1110 <
+b1000000 '
+b1000000 ;
+b10 6
+b10 A
+b10000 5
+b10000 C
+b1110 4
+b1110 E
+b1000000 3
+b1000000 G
+b110 @
+b1001 B
+b1111 D
+b0 F
+b111110010110 "
+b111110010110 1
+b111110010110 +
+b111110010110 2
+b1101 -
+b1010101111001101 Q
+#40000
+b100001 6
+b100001 A
+b1000110 5
+b1000110 C
+b11 4
+b11 E
+b1000 3
+b1000 G
+b1111111 *
+b1111111 >
+b1111111 )
+b1111111 =
+b1111111 (
+b1111111 <
+b1111111 '
+b1111111 ;
+b1101 @
+b1100 B
+b1011 D
+b1010 F
+b101010101111001101 "
+b101010101111001101 1
+b101010101111001101 +
+b101010101111001101 2
+b110 -
+b111110010110 Q
+#50000
+b100100 6
+b100100 A
+b0 5
+b0 C
+b1000000 4
+b1000000 E
+b100100 3
+b100100 G
+b100100 *
+b100100 >
+b0 )
+b0 =
+b1000000 (
+b1000000 <
+b100100 '
+b100100 ;
+b10 @
+b1000 B
+b0 D
+b10 F
+b10000010000010 "
+b10000010000010 1
+b10000010000010 +
+b10000010000010 2
+b10 -
+1P
+b1010101111001101 Q
+#60000
+b10 -
+0P
+b10000010000010 Q

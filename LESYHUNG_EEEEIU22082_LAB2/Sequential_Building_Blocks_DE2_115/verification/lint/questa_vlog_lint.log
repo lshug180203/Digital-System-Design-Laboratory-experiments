@@ -1,0 +1,48 @@
+$ vcom -2008 bcd_counter_vhd.vhd (rc=0)
+Questa Intel Starter FPGA Edition-64 vcom 2024.3 Compiler 2024.09 Sep 10 2024
+Start time: 00:54:37 on Dec 31,2026
+vcom -work C:\Users\ADMIN\AppData\Local\Temp\tmpcdypcxym\work -2008 c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\src/bcd_counter_vhd.vhd 
+-- Loading package STANDARD
+-- Loading package TEXTIO
+-- Loading package std_logic_1164
+-- Loading package NUMERIC_STD
+-- Compiling entity bcd_counter_vhd
+-- Compiling architecture rtl of bcd_counter_vhd
+End time: 00:54:37 on Dec 31,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+
+$ vlog -lint -pedanticerrors (rc=0)
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+Start time: 00:54:37 on Dec 31,2026
+vlog -work C:\Users\ADMIN\AppData\Local\Temp\tmpcdypcxym\work -lint -pedanticerrors c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\src/hex7seg.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\src/alu4.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\src/d_latch.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\src/dff_async.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\src/dff_sync.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\src/reg_en.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\src/tick_gen.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\src/bcd_counter.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\src/knight_rider.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\src/lfsr8.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\src/bcd_down_counter.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\src/pwm8.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\fpga/lab2_ex1.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\fpga/lab2_ex2.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\fpga/lab2_ex3.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\fpga/lab2_ex4.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\fpga/lab2_ex5.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\fpga/lab2_ex6.v c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB2\Sequential_Building_Blocks_DE2_115\fpga/lab2_bonus_countdown.v 
+-- Compiling module hex7seg
+-- Compiling module alu4
+-- Compiling module d_latch
+-- Compiling module dff_async
+-- Compiling module dff_sync
+-- Compiling module reg_en
+-- Compiling module tick_gen
+-- Compiling module bcd_counter
+-- Compiling module knight_rider
+-- Compiling module lfsr8
+-- Compiling module bcd_down_counter
+-- Compiling module pwm8
+-- Compiling module lab2_ex1
+-- Compiling module lab2_ex2
+-- Compiling module lab2_ex3
+-- Compiling module lab2_ex4
+-- Compiling module lab2_ex5
+-- Compiling module lab2_ex6
+-- Compiling module lab2_bonus_countdown
+
+Top level modules:
+	lab2_ex1
+	lab2_ex2
+	lab2_ex3
+	lab2_ex4
+	lab2_ex5
+	lab2_ex6
+	lab2_bonus_countdown
+End time: 00:54:37 on Dec 31,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0
+

@@ -1,0 +1,7 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+VCD info: dumpfile tl_unit.vcd opened for output.
+tl_unit: 22-tick full cycle, lamp safety, and pedestrian edge cases verified, 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\tb\tb_tl_unit.v:80: $finish called at 1536000 (1ps)
+

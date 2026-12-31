@@ -1,0 +1,9 @@
+lab3_ex1 - lab3_ex1
+
+1. Open lab3_ex1.qpf in Quartus.
+2. Confirm Device EP4CE115F29C7 and Top-Level Entity lab3_ex1.
+3. Processing -> Start Compilation.
+4. Review Analysis & Synthesis messages, Flow Summary and TimeQuest Fmax.
+5. Only after successful compilation, program output_files/lab3_ex1.sof via USB-Blaster (JTAG); board RUN/PROG switch must be RUN.
+
+DE2-115 note: verify JP6/JP7 jumper positions / bank voltage for KEY, SW and HEX I/O before programming.

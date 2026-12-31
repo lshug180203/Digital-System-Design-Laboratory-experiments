@@ -1,0 +1,7 @@
+=== COMPILE (rc=0) ===
+
+=== RUN (rc=0) ===
+VCD info: dumpfile ram_recorder.vcd opened for output.
+ram_recorder: 16x8 M9K synchronous read-first semantics verified, 0 errors -> PASS
+C:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\tb\tb_ram_recorder.v:44: $finish called at 36000 (1ps)
+

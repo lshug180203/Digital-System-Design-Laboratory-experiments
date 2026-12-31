@@ -1,0 +1,7 @@
+=== bug3_tl_no_short_guard (src/tl_fsm.v) COMPILE rc=0 ===
+
+=== RUN rc=0 ===
+VCD info: dumpfile tl_unit.vcd opened for output.
+ERROR watchdog timeout: traffic light stuck in state=0 t=2 req=1
+c:\Users\ADMIN\Documents\DSD_lab\LESYHUNG_EEEEIU22082_LAB3\FSM_Datapath_Memories_DE2_115\tb/tb_tl_unit.v:38: $finish called at 10000000 (1ps)
+

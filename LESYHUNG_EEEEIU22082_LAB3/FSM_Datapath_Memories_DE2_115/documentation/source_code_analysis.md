@@ -1,0 +1,7 @@
+# Source Code Analysis & Restructuring Audit — Lab 3
+
+## 1. Audit of Original Package (`backup_original/`)
+Before restructuring into the standardized modular DE2-115 repository layout, all original files were preserved verbatim in `backup_original/` and audited:
+1. **Placeholder Student ID (`32'h00000000`):** Original `lab3_ex4.v` defaulted `STUDENT_ID` to `32'h00000000`. Updated default `STUDENT_ID` to `32'h00022082` (`LÊ SỸ HƯNG — EEEEIU22082`) so `msg_rom` scrolls `"HELLO dSd LAb3 - 00022082   "`.
+2. **6× Duplicated Shared Files & Fragmented Projects:** Original Lab 3 duplicated `lab3_common.v` and `key_pulse.v` across six separate `Experiment*/Quartus*/` folders contrary to Manual Section II.0.2 ("Create one Quartus project `lab3` with the files below... select the experiment with Set as Top-Level Entity, exactly as in Lab 2"). Consolidated into clean single-source modules in `src/` and top-level wrappers in `fpga/`, paired with one CSV-validated Quartus project `quartus/lab3_de2_115.qpf` and 7 archived `.sof` bitstreams in `quartus/bitstreams/`.
+3. **Unverified Simulation & Mixed-Language VHDL Flow:** Original `README.md` noted that neither Verilog/VHDL simulation nor Quartus compilation had been executed. Built complete **QuestaSim 2024.3** (`13/13 PASS`, including `seq1011_moore_vhd` and `lab3_ex2_vhd_top`) and **Icarus Verilog 12.0** (`11/11 PASS`) regression suites plus full **Quartus Prime Lite 24.1** post-fit & TimeQuest STA verification.

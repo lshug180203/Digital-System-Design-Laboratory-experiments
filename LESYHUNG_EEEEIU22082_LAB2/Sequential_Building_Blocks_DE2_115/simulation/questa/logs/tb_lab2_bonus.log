@@ -1,0 +1,19 @@
+# vsim -modelsimini C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/modelsim.ini -voptargs=""+acc"" -wlf C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/simulation/questa/waveforms/tb_lab2_bonus.wlf work.tb_lab2_bonus 
+# Start time: 06:42:14 on Dec 31,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.tb_lab2_bonus(fast)
+# Loading work.lab2_bonus_countdown(fast)
+# Loading work.tick_gen(fast)
+# Loading work.tick_gen(fast__1)
+# Loading work.tick_gen(fast__2)
+# Loading work.bcd_down_counter(fast)
+# Loading work.bcd_down_counter(fast__1)
+# Loading work.pwm8(fast)
+# Loading work.hex7seg(fast)
+# tb_lab2_bonus: Countdown timer borrow, alarm flash, and PWM dimmer verified, 0 errors -> PASS
+# ** Note: $finish    : C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_bonus.v(95)
+#    Time: 11406 ns  Iteration: 0  Instance: /tb_lab2_bonus
+# Break in Module tb_lab2_bonus at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_bonus.v line 95
+# Stopped at C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB2/Sequential_Building_Blocks_DE2_115/tb/tb_lab2_bonus.v line 95

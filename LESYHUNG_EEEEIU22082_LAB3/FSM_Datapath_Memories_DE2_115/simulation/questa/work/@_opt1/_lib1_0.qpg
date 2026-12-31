@@ -1,0 +1,717 @@
+m255
+K4
+z2
+Z0 !s12c _opt1
+Z1 !s99 nomlopt
+Z2 !s12c _opt
+R1
+Z3 !s12c _opt2
+Z4 !s99 mlopt
+R0
+R1
+R2
+R1
+R3
+R1
+R0
+R1
+R2
+R1
+R3
+R1
+R0
+R1
+R2
+R1
+!s11f MIXED_VERSIONS
+!s11e vcom 2024.3 2024.09, Sep 10 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z5 dC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa
+T_opt
+!s110 1798674163
+Vlzz36K?`Sjl9nkA0e4V1J0
+04 11 4 work tb_lab3_ex3 fast 0
+=1-d8bbc1b3c671-6b3596f2-2f4-67bc
+R1
+Z6 !s12f OEM100
+Z7 !s12b OEM100
+Z8 !s124 OEM10U9 
+Z9 !s135 nogc
+Z10 o-quiet -auto_acc_if_foreign -work work +acc
+Z11 tCvgOpt 0
+n@_opt
+Z12 OL;O;2024.3;79
+R5
+T_opt1
+!s110 1798674165
+VTaAXz8H3IQ:zWack]TlTR2
+04 11 4 work tb_lab3_ex4 fast 0
+=1-d8bbc1b3c671-6b3596f4-343-10d8
+R1
+R6
+R7
+!s124 OEM10U8 
+R9
+R10
+R11
+n@_opt1
+R12
+T_opt2
+!s110 1798674160
+V?mO7MCkOH4Nk91TYhf]J:1
+04 15 4 work tb_lab3_ex2_vhd fast 0
+=1-d8bbc1b3c671-6b3596ef-260-4548
+R4
+R6
+R7
+R8
+R9
+R10
+R11
+n@_opt2
+R12
+R5
+vcombo_lock
+Z13 2C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/hex7seg.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/tick_gen.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/key_pulse.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/seq1011_moore.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/seq1011_mealy.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/tl_timer.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/tl_fsm.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/msg_rom.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/scroller.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/ram16x8.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/recorder.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/sw_debounce.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/combo_lock.v
+Z14 !s110 1798674141
+!i10b 1
+!s100 hNXO3gGV`^I>lliB?m37[0
+Il4MIR;ZoLXSeBKGnUDe732
+R5
+Z15 w1798652716
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/combo_lock.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/combo_lock.v
+!i122 1
+L0 5 118
+Z16 VDg1SIo80bB@j0V0VzS_@n1
+Z17 OL;L;2024.3;79
+r1
+!s85 0
+31
+!i113 0
+Z18 o-work C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/work -lint -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R11
+vhex7seg
+R13
+R14
+!i10b 1
+!s100 A^kV<G^gRj:0=oed6aaEC1
+IeX82zjaIijlhcRQ4kHUT=2
+R5
+Z19 w1798652714
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/hex7seg.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/hex7seg.v
+!i122 1
+L0 4 24
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R18
+R11
+vkey_pulse
+R13
+R14
+!i10b 1
+!s100 UHICAzDg0lYZ_P^7;7k^>3
+IgnL5UClg9[j[o7NzB85kY3
+R5
+R19
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/key_pulse.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/key_pulse.v
+!i122 1
+L0 5 22
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R18
+R11
+vlab3_bonus_lock
+Z20 2C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex1.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2_vhd_top.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex3.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex4.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex5.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_bonus_lock.v
+R14
+!i10b 1
+!s100 _oK^?U^M?]bfzjGS9iFa31
+IX0<Ihd>GG:j12oOZ59X5I1
+R5
+Z21 w1798653046
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_bonus_lock.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_bonus_lock.v
+!i122 2
+L0 6 45
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R18
+R11
+vlab3_ex1
+R20
+R14
+!i10b 1
+!s100 YPV2KPBzE]SY>7WeW7UHY2
+IJk=Ka77QiP`=0mMJ8zkFm0
+R5
+Z22 w1798652792
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex1.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex1.v
+!i122 2
+Z23 L0 5 46
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R18
+R11
+vlab3_ex2
+R20
+R14
+!i10b 1
+!s100 jo?2SkoL?[W;SY`nbOKbA2
+I@MSScW]dA;meiAPAh@@^60
+R5
+R22
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2.v
+!i122 2
+R23
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R18
+R11
+vlab3_ex2_vhd_top
+R20
+R14
+!i10b 1
+!s100 JNa;876EDm1G>EQ5P=0ei0
+I2R=B5[DiWOz]fEej2JNd`1
+R5
+Z24 w1798652793
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2_vhd_top.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex2_vhd_top.v
+!i122 2
+L0 3 46
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R18
+R11
+vlab3_ex3
+R20
+R14
+!i10b 1
+!s100 W]W2H22ZjOZ[;ke=<iD]h2
+Ic::naide01I6:]CkfhKZb3
+R5
+R24
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex3.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex3.v
+!i122 2
+L0 5 41
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R18
+R11
+vlab3_ex4
+R20
+R14
+!i10b 1
+!s100 NSFBYkcMnP<5APnZalOiV3
+IHe0oFUa1[]B_0MOFR;k5b0
+R5
+R24
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex4.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex4.v
+!i122 2
+L0 5 34
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R18
+R11
+vlab3_ex5
+R20
+R14
+!i10b 1
+!s100 L`1WAgBKAJ4GHdm3J^8FX0
+I:8Q9Y2BYk_cAmmHRY>zRz3
+R5
+R21
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex5.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/fpga/lab3_ex5.v
+!i122 2
+L0 5 43
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R18
+R11
+vmsg_rom
+R13
+R14
+!i10b 1
+!s100 ;U;2Wl[kbm5V0_la7h9YY0
+I^>mDzSS83LB5cnQD[1B`N3
+R5
+Z25 w1798652715
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/msg_rom.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/msg_rom.v
+!i122 1
+L0 4 59
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R18
+R11
+vram16x8
+R13
+R14
+!i10b 1
+!s100 a[X<z3Z@W_nc`_UQ=ajWb0
+I2g5fS;bP5JPYei3Zo2a;H0
+R5
+R15
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/ram16x8.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/ram16x8.v
+!i122 1
+L0 4 12
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R18
+R11
+vrecorder
+R13
+R14
+!i10b 1
+!s100 kJl9ZfGZ3gek0Ih:h1YoT2
+IQaW6`ld4ILakUZW8bc11P3
+R5
+R15
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/recorder.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/recorder.v
+!i122 1
+L0 4 63
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R18
+R11
+vscroller
+R13
+R14
+!i10b 1
+!s100 ejzi0]63Ta]1L@?KA`V:Z2
+IX:?=FVWMLbWXzHWS0T0i33
+R5
+R25
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/scroller.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/scroller.v
+!i122 1
+L0 3 27
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R18
+R11
+vseq1011_mealy
+R13
+R14
+!i10b 1
+!s100 ]GUiX?AZBkjSNQCSa3kn11
+Ia43Smd50IM^RTPQ;l=ZhK0
+R5
+R25
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/seq1011_mealy.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/seq1011_mealy.v
+!i122 1
+L0 4 31
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R18
+R11
+vseq1011_moore
+R13
+R14
+!i10b 1
+!s100 Z>3^HO_USE9UBPY=4Z3=F2
+I<njHCYWM^_[zhJ]Mzh0O82
+R5
+R25
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/seq1011_moore.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/seq1011_moore.v
+!i122 1
+L0 4 32
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R18
+R11
+Eseq1011_moore_vhd
+R25
+Z26 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z27 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z28 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 0
+R5
+Z29 8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/seq1011_moore_vhd.vhd
+Z30 FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/seq1011_moore_vhd.vhd
+l0
+L7 1
+VF2zn7VW5n7]5c5nY<D6hO3
+!s100 F[HZI=n[PUf3O:;N>5gEJ1
+Z31 OL;C;2024.3;79
+33
+Z32 !s110 1798674140
+!i10b 1
+!i113 0
+Z33 o-work C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/work -2008
+Z34 tExplicit 1 CvgOpt 0
+Artl
+R26
+R27
+R28
+Z35 DEx4 work 17 seq1011_moore_vhd 0 22 F2zn7VW5n7]5c5nY<D6hO3
+!i122 0
+l21
+L18 34
+VXYN5H31_ekddHaDUJTl<@0
+!s100 2c;Y45=L3J]jB=9LEMOYg2
+R31
+33
+R32
+!i10b 1
+!i113 0
+R33
+R34
+vsw_debounce
+R13
+R14
+!i10b 1
+!s100 >_C?Ti[MTfo@ziSIOUKQC0
+IP7UDl]Wf:0P=g9kiK1HIH0
+R5
+R15
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/sw_debounce.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/src/sw_debounce.v
+!i122 1
+L0 4 36
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R18
+R11
+vtb_key_pulse
+Z36 2C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_key_pulse.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_seq1011.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_tl_unit.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_rom_scroller.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_ram_recorder.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex1.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex2.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex2_vhd.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex3.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex4.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex5.v|C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_bonus.v
+R14
+!i10b 1
+!s100 Tan8^b5M5KdajQbj`5:X?0
+I[[EZ<UZ71XMemg7?M4ecZ2
+R5
+Z37 w1798652911
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_key_pulse.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_key_pulse.v
+!i122 4
+L0 3 56
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+Z38 o-work C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/simulation/questa/work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R11
+vtb_lab3_bonus
+R36
+R14
+!i10b 1
+!s100 TV?77ED7=a:06>3T<Gk0@3
+I3BnAN01Y5`?bco318ZGT[1
+R5
+Z39 w1798652913
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_bonus.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_bonus.v
+!i122 4
+L0 3 109
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R38
+R11
+vtb_lab3_ex1
+R36
+R14
+!i10b 1
+!s100 T0XbECQ@TlOM3CW>5d2mf2
+IL`zoB6j9fDzBVmL2bTXVY0
+R5
+Z40 w1798652912
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex1.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex1.v
+!i122 4
+L0 3 67
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R38
+R11
+vtb_lab3_ex2
+R36
+R14
+!i10b 1
+!s100 ;0^hWIE<_S:HZJGlN6QKR1
+IHlE4UiGJ8f:[kk53[4bfL1
+R5
+R40
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex2.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex2.v
+!i122 4
+L0 3 60
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R38
+R11
+vtb_lab3_ex2_vhd
+R36
+R14
+!i10b 1
+!s100 G;?JM`BaHUK;n0>S]h];f1
+ICV8]1giWCREMmGk9=H_Mi2
+R5
+R40
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex2_vhd.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex2_vhd.v
+!i122 4
+L0 3 53
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R38
+R11
+vtb_lab3_ex3
+R36
+R14
+!i10b 1
+!s100 1Y]mRKF:Sb<1kon@3TQ_g0
+I4Cgl23e`miN:z[J^VT::]1
+R5
+R39
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex3.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex3.v
+!i122 4
+Z41 L0 3 81
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R38
+R11
+vtb_lab3_ex4
+R36
+R14
+!i10b 1
+!s100 mJ[l6OzGbVR;F0jGLI[e?0
+I0j8:fRAL[7h54hKKcMaE40
+R5
+R39
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex4.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex4.v
+!i122 4
+L0 4 58
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R38
+R11
+vtb_lab3_ex5
+R36
+R14
+!i10b 1
+!s100 QEOkM6Rc=>jT;aGTegP0F1
+IjMB1Bj<OG7lBmGVe1HH@P0
+R5
+R39
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex5.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_lab3_ex5.v
+!i122 4
+R41
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R38
+R11
+vtb_ram_recorder
+R36
+R14
+!i10b 1
+!s100 MBGW_aU_;US:9]7FX5bCZ2
+If@IjDRIfSl<]fNC@HRf]C3
+R5
+R40
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_ram_recorder.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_ram_recorder.v
+!i122 4
+L0 3 44
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R38
+R11
+vtb_rom_scroller
+R36
+R14
+!i10b 1
+!s100 e[aiBKmiGQ66SX>gV1KkQ1
+I=DEl100=>n472UUZKHb1a1
+R5
+R40
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_rom_scroller.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_rom_scroller.v
+!i122 4
+L0 3 65
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R38
+R11
+vtb_seq1011
+R36
+R14
+!i10b 1
+!s100 efa@7_EU3DDh53=6<<oc23
+I0?@@7QPHMf1Shf3d9d_2l2
+R5
+R37
+8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_seq1011.v
+FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_seq1011.v
+!i122 4
+L0 4 66
+R16
+R17
+r1
+!s85 0
+31
+!i113 0
+R38
+R11
+Etb_seq1011_moore_vhd
+R37
+R26
+R27
+R28
+!i122 3
+R5
+Z42 8C:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_seq1011_moore_vhd.vhd
+Z43 FC:/Users/ADMIN/Documents/DSD_lab/LESYHUNG_EEEEIU22082_LAB3/FSM_Datapath_Memories_DE2_115/tb/tb_seq1011_moore_vhd.vhd
+l0
+L6 1
+VL^H;4]P5>TM09?0QYKmDO0
+!s100 SYFMjCAIXkO^?lHd`?NA;3
+R31
+33
+R14
+!i10b 1
+!i113 0
+R33
+R34
+Asim
+R35
+R26
+R27
+R28
+DEx4 work 20 tb_seq1011_moore_vhd 0 22 L^H;4]P5>TM09?0QYKmDO0
+!i122 3
+l17
+L9 53
+Vak4]HfQ:UhHPlcDkW3KS=1
+!s100 ^gg=^>hR0_G78<gD_Nec40
+R31
+33
+R14
+!i10b 1
+!i113 0
+R33
+R34
+vtb_tl_unit
+R36
+R14
+!i10b 1
